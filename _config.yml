@@ -1,6 +1,6 @@
 # Dependencies
 markdown:         kramdown
-pygments:         true
+highlighter:      rouge 
 
 # Permalinks
 permalink:        /:title
@@ -23,3 +23,6 @@ version:          1.0
 github:           
   repo:           https://github.com/funvill/funvill.github.io
 
+prose:
+  media:          'public/uploads'
+  

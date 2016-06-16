@@ -2,9 +2,10 @@
 layout: page
 title: Blog Archives
 ---
-
-## Posts
-
+<ul>
 {% for post in site.posts %}
-  * {{ post.date | date_to_string }} &raquo; [ {{ post.title }} ]({{ post.url }})
+ {% if post.title != null %}
+ <li>{{ post.date | date_to_string }} <a href="{{ post.url }}">{{ post.title }}</a></li>
+ {% endif %}
 {% endfor %}
+</ul>
