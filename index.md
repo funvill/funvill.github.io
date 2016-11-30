@@ -4,15 +4,27 @@ title: Home
 published: true
 ---
 
-This is the main page. This should have some introduction about what I do and some directions on where to go next..
+# Welcome
+I make things, sometimes they are awesome things. 
 
-## Projects
+## <i class="fa fa-file" aria-hidden="true"></i> Recent posts
+
+<ul>
+{% for post in site.posts limit: 7 %}
+ {% if post.title != null %}
+ <li>{{ post.date | date_to_string }} <a href="{{ post.url }}">{{ post.title }}</a></li>
+ {% endif %}
+{% endfor %}
+<li><a href="/archive">More...</a></li>
+</ul>
+
+## <i class="fa fa-cubes" aria-hidden="true"></i> Projects
 
 <ul>
 {% for project in site.pages reversed %}
  {% if project.title != null %}
   {% if project.layout == "project" %}
-   <li><a href="{{ project.url }}">{{ project.title }}</a> 
+   <li><a href="{{ project.url }}">{{ project.title }}</a>
    {% if project.excerpt != null %}
    - {{project.excerpt}}
    {% endif %}
@@ -20,10 +32,12 @@ This is the main page. This should have some introduction about what I do and so
   {% endif %}
  {% endif %}
 {% endfor %}
+<li><a href="/projects">More...</a></li>
 </ul>
 
-## [Instagram](instagram.com/funvill) 
+## <i class="fa fa-instagram"></i> [Instagram](https://instagram.com/funvill)
 
 <!-- SnapWidget -->
 <script src="https://snapwidget.com/js/snapwidget.js"></script>
-<iframe src="https://snapwidget.com/embed/189896" class="snapwidget-widget" allowTransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:100%; "></iframe>
+<iframe src="https://snapwidget.com/embed/189896" class="snapwidget-widget" allowTransparency="true" frameborder="0" scrolling="no" style="border:none; overflow:hidden; width:38rem; "></iframe>
+<a href='https://instagram.com/funvill'>More...</a>
