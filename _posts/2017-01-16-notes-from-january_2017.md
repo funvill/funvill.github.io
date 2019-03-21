@@ -1,9 +1,9 @@
 ---
-published: true
-layout: post
+layout: single
 title: Notes from January 2017
 date: '2017-01-16 00:01'
-author: funvill
+categories: bookmarks
+toc: true
 ---
 
 Some of the things that I have found interesting in January 2017.

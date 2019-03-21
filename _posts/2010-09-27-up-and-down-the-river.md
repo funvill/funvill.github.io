@@ -1,10 +1,8 @@
 ---
-layout: post
+layout: single
 title: Up and Down the River
 date: 2010-09-27 18:57
-author: funvill
-comments: true
-categories: [Cards, Cards, drinking, game, Games, Games]
+categories: Cards Drinking Games
 ---
 Up and Down the River is a drinking game.
 

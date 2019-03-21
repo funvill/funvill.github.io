@@ -1,10 +1,8 @@
 ---
-layout: post
+layout: single
 title: Wishing Well
 date: 2010-10-25 19:31
-author: funvill
-comments: true
-categories: [Dice, Dice, game, Games, Games]
+categories: Dice Games
 ---
 Wishing Well is a dice game also known as Help Your Neighbor.
 

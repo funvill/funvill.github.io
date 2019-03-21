@@ -1,10 +1,9 @@
 ---
-layout: post
+layout: single
 title: Cakephp - Using the same view for multiple controler functions 
 date: 2009-11-19 12:05
-author: funvill
-comments: true
-categories: [cakephp, controler, php, render, snippit, template, view, Web development]
+categories: Development
+tags: cakephp controler php render snippit template Development
 ---
 <strong>Question:</strong>
 I have a Cakephp project the controller has several different methods.

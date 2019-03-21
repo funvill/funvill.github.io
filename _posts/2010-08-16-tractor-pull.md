@@ -1,10 +1,8 @@
 ---
-layout: post
+layout: single
 title: Tractor Pull
 date: 2010-08-16 16:06
-author: funvill
-comments: true
-categories: [drinking, game, Games, Games]
+categories: Drinking Games
 ---
 Tractor Pull is a drinking game.
 

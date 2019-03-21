@@ -1,10 +1,8 @@
 ---
-layout: post
+layout: single
 title: Paper, Rock, Scissors Ultimate
 date: 2010-02-08 15:59
-author: funvill
-comments: true
-categories: [drinking, game, Games, Games, hands]
+categories: Drinking Games
 ---
 Paper, Rock, Scissors Ultimate is a drinking game.
 

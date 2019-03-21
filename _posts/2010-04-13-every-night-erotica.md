@@ -1,10 +1,8 @@
 ---
-layout: post
+layout: single
 title: Every Night Erotica
 date: 2010-04-13 21:17
-author: funvill
-comments: true
-categories: [News]
+categories: News
 ---
 <a href="http://www.everynighterotica.com/" target="_blank"><span style="font-family: Georgia; color: #0000ff; font-size: small;"><span style="text-decoration: underline;">Every Night Erotica</span></span></a><span style="font-family: Georgia; font-size: small;"> online magazine launching May 1<sup>st</sup> 2010. </span>
 
@@ -12,7 +10,9 @@ categories: [News]
 
 <span style="font-family: Georgia; font-size: small;">All genres of erotica will be accepted; stories may be up to 2000 words in length and are meant for a mature audience, 18years+.</span>
 
-<span style="font-family: Georgia; font-size: small;"> €œUse your adverbs and adjectives wisely and you&quot;re welcome to open the door to sex, raunchy details and explicit lovemaking,€ says Jennifer Case, ENE Editor, €œAnd while we&quot;re well aware that reality stimulates creativity, we&quot;re only looking for your fictional tales.€</span>
+<span style="font-family: Georgia; font-size: small;"> "
+Use your adverbs and adjectives wisely and you&quot;re welcome to open the door to sex, raunchy details and explicit lovemaking," says Jennifer Case, ENE Editor, "
+And while we&quot;re well aware that reality stimulates creativity, we&quot;re only looking for your fictional tales."</span>
 
 <span style="font-family: Georgia; font-size: small;">For more information on the writing guidelines, submissions process and compensation, visit the Submit a story page at </span><a href="http://www.everynighterotica.com/submit-story/" target="_blank"><span style="font-family: Georgia; color: #0000ff; font-size: small;"><span style="text-decoration: underline;">http://www.everynighterotica.com/submit-story/</span></span></a><span style="font-family: Georgia; font-size: small;"> .</span>
 
