@@ -4,6 +4,7 @@ excerpt: A deck of playing cards featuring photos of birds from around Vancouver
 post_date: 2021-01-01 00:00:00
 header:
   teaser: /public/uploads/2021/2021-bird-playing-cards-teaser.png
+toc: true
 ---
 
 ## Idea
@@ -19,6 +20,55 @@ I decided to make a deck of playing cards with photos of local Vancouver birds. 
 There are approximately [200 different species of birds](https://www.inaturalist.org/observations?d1=2020-01-01&d2=2021-01-01&place_id=27530&subview=table&view=species&iconic_taxa=Aves) that are found in Vancouver. Some on their migration north or south and others that call Vancouver home year around. 75 of them are common while the rest are rarer to see. Plenty of birds species to make a deck of 52 cards +2 jokers
 
 The next step is to get good, print quality, photos of all the birds. I have been uploading photos of the birds to a project on [iNaturalist](https://www.inaturalist.org/projects/2021-vancouver-steven-and-lori-). It also has a running tally of the different species of birds I photographed so far. I have been posting the best photos on my Instagram feed ([@funvill](https://www.instagram.com/funvill/)). Follow me to keep up to date with this project.
+
+## Photographing birds
+
+It took me 76 days (February - April) to collect 52 print-quality photos of different species for the deck of cards. During this time I took 17,190 photos, of 93 species, over 960 observations. That's approximately ~220 photos a day of ~12 different species.
+
+From the calendar, you can see that took most of my photos on the weekends when I visited bird sanctuary and other specific bird locations.
+
+![Calendar of bird photos](/public/uploads/2021/2021-birdPlayingCards-photo-calendar.png "Calendar of bird photos")
+
+This is a map of locations that took photos of birds. Most of the photos that I took were located in Mount pleasant in Vancouver near my house and bird sanctuary.
+
+- [Maplewood Flats](https://www.vancouvertrails.com/trails/maplewood-flats/)
+- [Colony Farm Regional Park](http://www.metrovancouver.org/services/parks/parks-greenways-reserves/colony-farm-regional-park)
+- [Deas Island Regional Park](http://www.metrovancouver.org/services/parks/parks-greenways-reserves/deas-island-regional-park)
+- [West Dyke Trail](https://www.richmond.ca/parks/trails/trails-map/westdyke.htm)
+- [Iona Beach Regional Park](http://www.metrovancouver.org/services/parks/parks-greenways-reserves/iona-beach-regional-park)
+- [Reifel Migratory Bird Sanctuary](https://www.reifelbirdsanctuary.com/)
+- [Richmond Nature Park](https://www.richmond.ca/parks/parks/naturepark/about.htm)
+- [Burnaby Lake](https://www.vancouvertrails.com/trails/burnaby-lake/)
+
+![Map of bird photos](/public/uploads/2021/2021-birdPlayingCards-photo-map.png "Map of bird photos")
+
+My top ten most photographed birds: [Song Sparrow](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=9100), [American Crow](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=8021), [American Robin](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=12727), [Bald Eagle](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=5305), [Black-capped Chickadee](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=144815), [Northern Flicker](https://www.naturalist.org/observations?user_id=funvill&taxon_id=18236), [Anna's Hummingbird](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=6317), [House Finch](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=199840), [Mallard](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=6930), [Great Blue Heron](https://www.inaturalist.org/observations?user_id=funvill&taxon_id=4956)
+
+This list not surprisingly matches up with [top bird species in Vancouver, observed on iNatural](https://www.inaturalist.org/observations?place_id=27530&quality_grade=research&subview=table&view=species&iconic_taxa=Aves)
+
+Most of my best photos can be found on my instagram page.
+
+- [Red-naped Sapsucker, and a Red-breasted Sapsucker](https://www.instagram.com/p/CNOK5xssXJh/)
+- [Lots of 'red headed' house finch](https://www.instagram.com/p/CM8zz4WsZmz/) down at the river district
+- [Bakers dozen or downy woodpecker](https://www.instagram.com/p/CM0wTrHMPdk/) at south arm park
+- [White-winged crossbill](https://www.instagram.com/p/CMeCIV9M1rE/)
+- [Birds staring me down](https://www.instagram.com/p/CML4gXcMALh/)
+- [My first trip to Rifel bird sanctuary](https://www.instagram.com/p/CMJcBBYMRG_/). We got 35 species including Sand hill cranes, dozens of herons, Northern shovelers, red wing black birds, American coots, and white faced goose,among many others
+- [Downy woodpecker](https://www.instagram.com/p/CMFc3jbBjnt/)
+- [Golden crowned Kinglet](https://www.instagram.com/p/CL8ewIFhDkx/). He is searching for insect eggs in the moss on a tree
+- [Cooper's hawk, Northern harrier, red tailed Hawk](https://www.instagram.com/p/CL57e5yBpgG/), house finch, and a bunch of northern Flicker
+- [Playing with crows](https://www.instagram.com/p/CLvsLU1hQar/)
+- [Smooth backgrounds](https://www.instagram.com/p/CLs68ITB2Zd/)
+- [Great blue heron in flight](https://www.instagram.com/p/CLnsK_5hx5d/) jumping between rocks
+- [Cloudy rainy day at Fraser River Park](https://www.instagram.com/p/CLne5F0BZnR/), got a few good shots of birds playing in the rain
+- Snowy day at [Maplewood flats conservation area](https://www.instagram.com/p/CLYCz61hGN9/). Found a Cooper's hawk, dozens of friendly spotted towhee, and a few hungry birds
+- [Northern Flicker](https://www.instagram.com/p/CLOMlz_BWaa/) sticking his tongue out and eating some bugs
+- [Hooded Merganser](https://www.instagram.com/p/CLGs7gdBKcT/) flying away with a fish.
+- [Juvenile baled eagles](https://www.instagram.com/p/CLEJZMhhKBU/) learning to hunt ducks at crescent Beach
+- [Northern Flicker](https://www.instagram.com/p/CK3CJpLh9Tg/), American Robin, hooded Merganser, Barrow's Goldeneye
+- [Pelagic Cormorants](https://www.instagram.com/p/CK2_K9EhCP_/) catching a fish and a crab
+- [American Robin's and American wigeon](https://www.instagram.com/p/CKu5sKThUTX/)
+- [Belted kingfishers](https://www.instagram.com/p/CKakMBtsPZl/), Eagles, blue herons, hooded merganser, American dipper, bufflehead
 
 ## Design
 
@@ -45,7 +95,83 @@ I spent a lot of time trying out many different layouts of cards. I am no design
 
 ![Quick sketch of the design of the playing cards](/public/uploads/2021/playingcard-design-first.png "Quick sketch of the design of the playing cards")![Playing cards design 2](/public/uploads/2021/playingcard-design-2.png "Playing cards design 2")![Playing cards design 3](/public/uploads/2021/playingcard-design-3.png "Playing cards design 3")![Playing cards design 4](/public/uploads/2021/playingcard-design-4.png "Playing cards design 4")![Playing cards design 5](/public/uploads/2021/playingcard-design-5.png "Playing cards design 5")![Playing cards design 6](/public/uploads/2021/playingcard-design-6.png "Playing cards design 6")![Playing cards design 7](/public/uploads/2021/playingcard-design-7.png "Playing cards design 7")![Playing cards design 8](/public/uploads/2021/playingcard-design-8.png "Playing cards design 8")![Playing cards design 9](/public/uploads/2021/playingcard-design-9.png "Playing cards design 9")
 
-## Bird photos
+### Version 1
+
+This is the first version of the hearts suit. I wanted to get something on paper to be able to solicit feedback early from my peer group before making more iterations.
+
+![Version 1 layout of Hearts](/public/uploads/2021/2021-birdPlayingCards-v1_w900.png "Version 1 layout of Hearts")
+
+This is some of the feedback and issues I see with this version.
+
+#### Horizontal rotation of some birds and not others
+
+This was the main criticism of this design. I wasn't thinking of the orientation when I was taking photos of the birds. Some of my best photos are originated horizontal instead of vertical.
+
+Most waterbirds (ducks) are on the water are orientated horizontally. If I try to put them in a vertical photo the background will take up most of the space of the photo. The bird will look physically small.
+
+I am still trying to figure out what to do here.
+
+#### Size of the photo frame
+
+The frame for the photo is just the amount of space that was available on the card. I didn't give it much thought about the ratio of the photo frame. It's not 3x4 or the [golden ratio](https://en.wikipedia.org/wiki/Golden_ratio) or any other magic designer ratio.
+
+it feels too tall for the card and I might change the frame to be more traditional sized.
+
+#### Scaling of birds
+
+The scale of the birds in 3♥, Q♥ looks odd compared to the rest of the suit because the bird is so much bigger in the frame than the rest of the photos.
+
+I think this problem only really an issue when all the cards are laid out on a single sheet. When playing with the cards I don't think this will be an issue. Either way, in the next iteration I will try to get all the birds to take up the same amount of space in the frame as possible.
+
+#### Additional information
+
+In this version, I removed the Latin name, diet, and other information about the bird from the cards. I did this to reduce the noise from the card but it sounds like many people liked the extra context.
+
+#### Wingspan and bird size
+
+The only information besides the bird name on the cards is the wingspan range. I left this information on the card to give some context to the order that I arranged the cards. Smallest to largest wingspan in a suite.
+
+It was suggested that I should either remove this or show iconography for the size of the bird instead. Maybe even include a banana for scale. Very small, Small, Banana size, Large, Larger, Very large
+
+#### Jokers
+
+It was suggested that the jokers with fictional birds or extinct birds.
+
+The theme of these cards is photos of birds that I took while in Vancouver. Fictional birds or extinct birds are much harder to take photos of.
+
+The plan is to use photos of me and my partner with common birds on our heads. I have a photo of a red-wing blackbird on my head for the red joker and a chickadee on my partner's head for the black joker.
+
+#### 10
+
+The only double-digit number in the set. While I like the font the extra space that the 10 takes up edges dangerously close to the "Safe area" where it could be cut off during manufacturing.
+
+I think this is one of though things where I need to get a proof printed to see what it looks like before I make the large order.
+
+#### Wingspan font
+
+I wanted the wingspan font to be smaller and different from the bird name font. I don't like how gray it turned out when looking at the print preview. I think I need to try out a few different iterations.
+
+#### ♥ King
+
+I used a photo of a Varied Thrush for the king. The issue with this photo is that the background isn't blurred out or a solid color. This makes the bird look darker than it is. I need to find a better photo of this bird.
+
+### Version 2
+
+After reviewing the advice I got form Version 1, I added all the bird photos to the latest design.
+
+A few of the photos I took were unusable in a vertical orientation and I had to remove them. I am hoping to find these birds again and take new photos. Missing birds are in yellow.
+
+I have printed this version out and found a few issues that I will need to fix in the next version.
+
+![Version 2 layout](/public/uploads/2021/2021-birdPlayingCards-v2_w900.png "Version 2 layout")
+
+#### Alignment of the Suite, Rank, Bird Name Text
+
+<img style='float: left; margin: 0px 15px 15px 0px;' src="/public/uploads/2021/2021-birdPlayingCards-v2_Alignment-issue.png" alt="Alignment of the Suite, Rank, Bird Name Text"> The suite and rank were designed in a single font object, but the font that I selected wasn’t fixed width and the rank are sometimes oddly shaped. When I aligned the suite and rank it caused the suite to sometimes be slightly (10px) off center.
+
+I aligned the bird name text off the first card that I designed “A♥” then updated the text on all the other cards without realigning the text. Because of the odd shape of the “A” on the first card it caused some weird issues on all the other cards making the font look off center.
+
+It's a minor detail but is very visible when you print the cards out.
 
 ## Printing and shipping
 
