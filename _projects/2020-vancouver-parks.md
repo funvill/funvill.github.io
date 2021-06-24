@@ -100,6 +100,8 @@ Point gray road park, Spanish Banks West park, Hadden Park, Kitsilano Beach Park
 
 ![Photos of parks in Vancouver page 35](/public/uploads/2020/2020-page35_930x.png "Photos of parks in Vancouver page 35")
 
+Pandora Park, Alice Townley Park, Momiji Garden, Mosaic Creek Park
+
 ![Photos of parks in Vancouver page 36](/public/uploads/2020/2020-page36_930x.png "Photos of parks in Vancouver page 36")
 
 ![Photos of parks in Vancouver page 37](/public/uploads/2020/2020-page37_930x.png "Photos of parks in Vancouver page 37")
@@ -138,5 +140,6 @@ Barclay Heritage Square , Komagata Maru Memorial, Arbutus Greenway Park , Harbou
 
 **Press:**
 
-- [Vancouver Is Awesome](https://www.vancouverisawesome.com/vancouver-news/local-couple-visits-over-250-vancouver-parks-in-adorable-photoblog-photos-3247223)
-- [Daily Hive](https://dailyhive.com/vancouver/couple-visits-250-parks-vancouver)
+- [Local couple creates adorable photoblog visiting over 250 Vancouver parks (PHOTOS)](https://www.vancouverisawesome.com/vancouver-news/local-couple-visits-over-250-vancouver-parks-in-adorable-photoblog-photos-3247223) (Vancouver Is Awesome)
+- [Couple documents their pandemic visits to over 250 Vancouver parks (PHOTOS)](https://dailyhive.com/vancouver/couple-visits-250-parks-vancouver) (Dailyhive)
+- [This couple visited 250 parks in Vancouver during COVID. These are their 5 faves](https://dailyhive.com/vancouver/couples-visits-vancouver-parks-favourites) (Dailyhive)
