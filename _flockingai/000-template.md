@@ -8,7 +8,7 @@ categories: FlockingAI
 tags: FlockingAI Birds MidJourney 
 header      :
   teaser    : /public/uploads/flockingai/000-NAME.png
-prompt: XXXXXXXXXX style of a cute bird
+prompt: XXXXXXXXXX
 midjourney: https://www.midjourney.com/app/jobs/
 instagram: 
 twitter: 
