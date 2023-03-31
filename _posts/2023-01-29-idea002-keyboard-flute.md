@@ -7,7 +7,7 @@ tags: electronics music pdb projects ideas
 excerpt: Electronic Flute PCB - A product for music lovers and DIY enthusiasts alike. This PCB is designed to be a customizable electronic flute that uses a tiny mems microphone and several buttons to create sound
 ---
 
-> This post is part of [the 100 project ideas](https://blog.abluestar.com/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
+> This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
 ## One Line Pitch
 
@@ -55,12 +55,12 @@ Settings will be stored on a file on the SC card. The PCB also includes a series
 What has already been done in this field, where can I draw ideas from,
 
 - [Picoplanet](https://www.tindie.com/products/bleeptrack/picoplanet/) has a procedurally generated touch pad, that looks similar.
-
-- [Zelda “Ocarina of time”](https://www.youtube.com/watch?v=w84tT7SJ3PY )
+- [haxophone](https://github.com/jcard0na/haxo-hw) - [HackADay](https://hackaday.com/2023/03/14/mechanical-keyboard-as-travel-saxophone/) post
+- [Zelda “Ocarina of time”](https://www.youtube.com/watch?v=w84tT7SJ3PY)
 
 ## Market
 
-Keyboard fetishes, synthesizer nut jobs, geeks, macro pad enthusiasts. 
+Keyboard fetishes, synthesizer nut jobs, geeks, macro pad enthusiasts.
 I don’t think the market size is that large as it is a very specialized product. Maybe in the few hundred people level.
 
 ## Feedback
