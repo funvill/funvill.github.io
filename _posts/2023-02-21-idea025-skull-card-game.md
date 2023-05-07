@@ -1,9 +1,9 @@
 ---
 layout: single
-title: Idea 25 - Skull card game
+title: Idea 025 - Skull card game
 date: '2023-02-21 00:25'
-categories: ideas
-tags: puzzles projects ideas
+categories: ideas YearOfIdeas
+tags: game art projects ideas
 excerpt: Laser cut or PCB fancy versions of the Skull card game
 ---
 

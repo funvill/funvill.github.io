@@ -1,8 +1,8 @@
 ---
 layout: single
-title: Idea 30 - Chatbot Journaling
+title: Idea 030 - Chatbot Journaling
 date: '2023-02-26 00:30'
-categories: ideas
+categories: ideas YearOfIdeas
 tags: costums projects ideas
 excerpt: A chatbot that gives you writing prompts for daily journaling. Ask follow up questions for clarity. Builds a web of knowledge about you and gives feedback
 ---
@@ -47,6 +47,7 @@ I would be surprised if this was a new idea, but the creation of the knowledge w
 
 - [idea-10-journaling-chatbot](https://medium.com/idailies/idea-10-journaling-chatbot-1d596c656835)
 - [How Artificial Intelligence and Journaling Make Us More Aware of Our Emotions](https://writingcooperative.com/how-artificial-intelligence-and-journaling-make-us-more-aware-of-our-emotions-d7a32ef34ede)
+- [Woe Bot Health](https://woebothealth.com/adult-mental-health/) - chatbot
 
 ## Market
 

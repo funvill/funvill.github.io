@@ -1,8 +1,8 @@
 ---
 layout: single
 title: Idea 084 - Pressed lotus flower lamp
-date: '2023-04-20 01:31'
-categories: ideas
+date: '2023-04-20 01:24'
+categories: ideas YearOfIdeas
 tags: flowers art installtion projects ideas
 excerpt: A lamp made of acrylic shards of pressed flowers in the shape of a lotus flower
 ---
