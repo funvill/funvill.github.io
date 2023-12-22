@@ -1,10 +1,15 @@
 ---
-layout: single
-title: CakePHP - Search bar 
-date: 2009-12-09 14:16
-categories: Development
-Tags: cakephp search 
+title: "CakePHP - Search bar"
+date: 2009-12-09 14:16:00
+categories:
+- Development
+tags:
+- cakephp
+- search
+slug: cakephp-search-bar
+
 ---
+
 This code snippet will create a search box that uses can use to search for text in the database.
 The control creates a query to search certain fields of published stories
 

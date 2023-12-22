@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Sevens Out
-date: 2010-05-10 14:36
-categories: Dice Games
+title: "Sevens Out"
+date: 2010-05-10 14:36:00
+categories:
+- Dice
+- Games
+slug: sevens-out
+
 ---
+
 Sevens Out is a dice game.
 
 <strong>What You Need to Play</strong>

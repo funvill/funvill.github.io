@@ -1,9 +1,11 @@
 ---
-layout: single
-title: Wood working in vancouver
-date: '2017-02-20 00:01'
-categories: Uncategorized
+title: "Wood working in vancouver"
+date: 2017-02-20 00:01:00
+categories:
+- Uncategorized
 toc: true
+slug: woodworking-in-vancouver
+
 ---
 
 # Wood working in Vancouver

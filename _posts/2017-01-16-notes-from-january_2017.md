@@ -1,9 +1,11 @@
 ---
-layout: single
-title: Notes from January 2017
-date: '2017-01-16 00:01'
-categories: bookmarks
+title: "Notes from January 2017"
+date: 2017-01-16 00:01:00
+categories:
+- bookmarks
 toc: true
+slug: notes-from-january_2017
+
 ---
 
 Some of the things that I have found interesting in January 2017.

@@ -1,8 +1,10 @@
 ---
-layout: single
-title: Day 96 - This is a not bomb
-date: 2015-09-22 01:36
-categories: YearOfMaking
+title: "Day 96 - This is a not bomb"
+date: 2015-09-22 01:36:00
+categories:
+- YearOfMaking
+slug: day-96-this-is-a-not-bomb
+
 ---
 
 WARNING THIS IS NOT A BOMB

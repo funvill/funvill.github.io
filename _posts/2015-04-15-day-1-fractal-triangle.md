@@ -1,8 +1,10 @@
 ---
-layout: single
-title: Day 1 - Fractal Triangle
-date: 2015-04-15 00:01
-categories: YearOfMaking
+title: "Day 1 - Fractal Triangle"
+date: 2015-04-15 00:01:00
+categories:
+- YearOfMaking
+slug: day-1-fractal-triangle
+
 ---
 
 ![](/public/uploads/2015/11123890_1440957399529991_594106365_n.jpg)

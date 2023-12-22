@@ -1,9 +1,14 @@
 ---
-layout: single
-title: Simplified Craps
-date: 2010-05-31 15:31
-categories: Dice Gambling Games
+title: "Simplified Craps"
+date: 2010-05-31 15:31:00
+categories:
+- Dice
+- Gambling
+- Games
+slug: simplified-craps
+
 ---
+
 Simplified Craps is a dice game.
 This is a simplified version of craps that is often played on the street of New York.
 

@@ -1,10 +1,18 @@
 ---
-layout: single
-title: Idea 070 - CNC Pointillism
-date: '2023-04-07 01:10'
-categories: ideas YearOfIdeas
-tags: art cnc robots projects ideas
+title: "Idea 070 - CNC Pointillism"
+date: 2023-04-07 01:10:00
+categories:
+- ideas
+- YearOfIdeas
+tags:
+- art
+- cnc
+- robots
+- projects
+- ideas
 excerpt: Use a CNC to make paint dot paintings one dot at a time
+slug: idea070-cnc-pointillism
+
 ---
 
 > This post is part of [the 100 project ideas](https://blog.abluestar.com/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.

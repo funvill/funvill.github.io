@@ -1,10 +1,13 @@
 ---
-layout: single
-title: Website theme update
-date: '2019-03-16 00:01'
-categories: website
-tags: jekyll markdown history screenshots
-
+title: "Website theme update"
+date: 2019-03-16 00:01:00
+categories:
+- website
+tags:
+- jekyll
+- markdown
+- history
+- screenshots
 gallery:
   - url: /public/uploads/2003_website_screenshot.PNG
     image_path: /public/uploads/2003_website_screenshot.PNG
@@ -46,6 +49,8 @@ gallery:
     image_path: /public/uploads/2019_website_screenshot.PNG
     alt: "2019 abluestar.com screenshot"
     title: "2019 abluestar.com screenshot"
+slug: website-theme-update
+
 ---
 
 ## What is Jekyll

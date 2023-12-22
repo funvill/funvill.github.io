@@ -1,9 +1,11 @@
 ---
-layout: single
-title: 3D printing in vancouver
-date: '2017-02-13 00:01'
-categories: Uncategorized
+title: "3D printing in vancouver"
+date: 2017-02-13 00:01:00
+categories:
+- Uncategorized
 toc: true
+slug: 3d-printing-in-vancouver
+
 ---
 
 # 3D printing in Vancouver  

@@ -1,8 +1,10 @@
 ---
-layout: single
-title:  System Information for Windows
-date: 2007-04-21 09:00
-categories: Utility
+title: "System Information for Windows"
+date: 2007-04-21 09:00:00
+categories:
+- Utility
+slug: system-information-for-windows
+
 ---
 
 <p style="text-align: center"><img src="/public/uploads/2007/04/siw.jpg" alt="System Information for Windows" /></p>

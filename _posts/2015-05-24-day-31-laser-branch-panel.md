@@ -1,8 +1,10 @@
 ---
-layout: single
-title: Day 31 - Laser branch panel
-date: 2015-05-26 00:31
-categories: YearOfMaking
+title: "Day 31 - Laser branch panel"
+date: 2015-05-26 00:31:00
+categories:
+- YearOfMaking
+slug: day-31-laser-branch-panel
+
 ---
 
 Full size

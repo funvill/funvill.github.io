@@ -1,9 +1,12 @@
 ---
-layout: single
-title: Getting started with Raspberry PI - Wednesday Sep 11th, 2013 @VHS
-date: 2013-09-07 12:16
-categories: News
+title: "Getting started with Raspberry PI - Wednesday Sep 11th, 2013 @VHS"
+date: 2013-09-07 12:16:00
+categories:
+- News
+slug: getting-started-with-raspberry-pi-wednesday-sep-11th-2013-vhs
+
 ---
+
 I am running another <a href="https://vancouver.hackspace.ca/wp/2013/09/07/getting-started-with-raspberry-pi-wednesday-sep-11th-2013/">intro to Raspberry PI night at VHS</a> this week.
 Join us
 

@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Beat The Barman
-date: 2009-06-22 10:16
-categories: Drinking Games
+title: "Beat The Barman"
+date: 2009-06-22 10:16:00
+categories:
+- Drinking
+- Games
+slug: beat-the-barman
+
 ---
+
 Beat the Barman is a Drinking game
 
 <strong>What you need to play</strong>

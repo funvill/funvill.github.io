@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Vancouver Scavenger Hunts
-date: 2011-11-12 15:50
-categories: Uncategorized Vancouver
+title: "Vancouver Scavenger Hunts"
+date: 2011-11-12 15:50:00
+categories:
+- Uncategorized
+- Vancouver
+slug: vancouver-scavenger-hunts
+
 ---
+
 I have mentioned <a href="/parks-scavenger-hunt/">vancouver scavenger hunts</a> before but it was mainly for Vancouver's parks and I wanted one that is more geared towards Vancouver its self. I tried searching Google and yahoo but failed to find anything worth while so I created my own list.
 
 Set up a scavenger hunt with your family and friends to see who can find the most items the fastest. Please do not take or disturb any of the items that you find use a camera to take a picture and help keep our city looking great.

@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Vegetable
-date: 2010-10-04 19:06
-categories: Drinking Games
+title: "Vegetable"
+date: 2010-10-04 19:06:00
+categories:
+- Drinking
+- Games
+slug: vegetable
+
 ---
+
 Vegetable is a word drinking game.
 
 <strong>How to Play the Game</strong>

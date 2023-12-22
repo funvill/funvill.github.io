@@ -1,10 +1,20 @@
 ---
-layout: single
-title: Idea 085 - Carved wooden postcards
-date: '2023-04-21 01:25'
-categories: ideas YearOfIdeas
-tags: postcards art cnc wood installtion projects ideas
+title: "Idea 085 - Carved wooden postcards"
+date: 2023-04-21 01:25:00
+categories:
+- ideas
+- YearOfIdeas
+tags:
+- postcards
+- art
+- cnc
+- wood
+- installtion
+- projects
+- ideas
 excerpt: Sending a Baltic birch plywood postcard via the Canadian post of every mammal in BC
+slug: idea085-carved-wooden-postcards
+
 ---
 
 > This post is part of [the 100 project ideas](https://blog.abluestar.com/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.

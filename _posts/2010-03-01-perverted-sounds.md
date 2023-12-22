@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Perverted Sounds
-date: 2010-03-01 16:32
-categories: Drinking Games
+title: "Perverted Sounds"
+date: 2010-03-01 16:32:00
+categories:
+- Drinking
+- Games
+slug: perverted-sounds
+
 ---
+
 Perverted Sounds is a drinking word game.
 
 <strong>What you need to play</strong>

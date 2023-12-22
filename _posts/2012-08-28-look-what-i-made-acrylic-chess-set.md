@@ -1,10 +1,22 @@
 ---
-layout: single
-title: Look what I made - Acrylic chess set
-date: 2012-08-28 17:22
-categories: Projects
-tags: projects acrylic Chess Games Laser lasercutter News projects VHS
+title: "Look what I made - Acrylic chess set"
+date: 2012-08-28 17:22:00
+categories:
+- Projects
+tags:
+- projects
+- acrylic
+- Chess
+- Games
+- Laser
+- lasercutter
+- News
+- projects
+- VHS
+slug: look-what-i-made-acrylic-chess-set
+
 ---
+
 &nbsp;
 
 <img class="alignright size-medium wp-image-2813" title="IMG_4789" src="/public/uploads/2012/08/IMG_4789-300x225.jpg" alt="" width="300" height="225" />

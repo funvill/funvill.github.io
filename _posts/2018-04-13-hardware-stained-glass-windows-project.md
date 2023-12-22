@@ -1,10 +1,11 @@
 ---
-layout: single
-title: Hardware - Stained glass windows project
-date: '2018-04-13 00:01'
-categories: 
-    - projects
-    - stainedglass
+title: "Hardware - Stained glass windows project"
+date: 2018-04-13 00:01:00
+categories:
+- projects
+- stainedglass
+slug: hardware-stained-glass-windows-project
+
 ---
 
 This post is part of a series on the [stained glass windows project](/projects/2018-stained-glass-window). 

@@ -1,9 +1,13 @@
 ---
-layout: single
-title: Paper, Rock, Scissors Ultimate
-date: 2010-02-08 15:59
-categories: Drinking Games
+title: "Paper, Rock, Scissors Ultimate"
+date: 2010-02-08 15:59:00
+categories:
+- Drinking
+- Games
+slug: paper-rock-scissors-ultimate
+
 ---
+
 Paper, Rock, Scissors Ultimate is a drinking game.
 
 <strong>What you need to play</strong>

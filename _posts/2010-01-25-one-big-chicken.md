@@ -1,9 +1,13 @@
 ---
-layout: single
-title: One Big Chicken
-date: 2010-01-25 15:49
-categories: Drinking Games
+title: "One Big Chicken"
+date: 2010-01-25 15:49:00
+categories:
+- Drinking
+- Games
+slug: one-big-chicken
+
 ---
+
 One Big Chicken is a drinking game.
 
 <strong>What you need to play</strong>

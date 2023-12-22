@@ -1,11 +1,17 @@
 ---
-layout: single
-title: Tech Demo - Stained glass windows project
-date: '2018-04-11 00:01'
-categories: 
-    - projects
-    - stainedglass
-tags: techdemo paper tape acrylic laser 
+title: "Tech Demo - Stained glass windows project"
+date: 2018-04-11 00:01:00
+categories:
+- projects
+- stainedglass
+tags:
+- techdemo
+- paper
+- tape
+- acrylic
+- laser
+slug: techdemo-stained-glass-windows-project
+
 ---
 
 This post is part of a series on the [stained glass windows project](/projects/2018-stained-glass-window).
