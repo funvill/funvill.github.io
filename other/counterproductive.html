@@ -1,0 +1,141 @@
+<!--
+Version: 2025-Apr-02
+-->
+<html>
+
+<head>
+  <title>CounterProductive - Report</title>
+</head>
+
+<body>
+  <h1>CounterProductive</h1>
+  <p>The current report from the 2025 <a
+      href='https://blog.abluestar.com/projects/2025-counterproductive/'>Counterproductive</a> art project. <br>
+    Value are pulled from <a
+      href='https://gist.github.com/funvill/95b658729c105829aec9ea0e33cfafdb/'>counterproductive-report.html</a> Github
+    Gist using javascript</p>
+
+  
+  <div id="report">
+  </div>
+
+  <div id="heartbeat"></div>
+  <div id="heartbeatStatus"></div>
+
+
+
+  <script>
+    const username = 'funvill';
+    const gistId = '95b658729c105829aec9ea0e33cfafdb';
+    const gistFile = 'counterproductive-report.html';
+    const bustCache = `?t=${Date.now()}`; // Add a timestamp to force fresh fetch
+    const url = `https://gist.githubusercontent.com/${username}/${gistId}/raw/${gistFile}${bustCache}`;
+
+    let updateTimersInterval = null;
+
+    function UpdateTimers() {
+      // Search the report for a div with id of "LastUpdated", the format for this is: 2025-04-04, 4:48:30 p.m.
+      const lastUpdatedDiv = document.getElementById('LastUpdated');
+
+      // Calulate the time since the last update
+      const lastUpdatedText = lastUpdatedDiv.innerText.replace(',', '').replace('p.m.', 'PM').replace('a.m.', 'AM');
+      const lastUpdated = new Date(lastUpdatedText);
+      const now = new Date();
+      const timeSinceLast = Math.floor((now - lastUpdated) / 1000); // in seconds
+      const timeRemaining = 24 * 60 * 60 - timeSinceLast; // in seconds
+      const formatGap = (s) => {
+        const hours = Math.floor(s / 3600);
+        const minutes = Math.floor((s % 3600) / 60);
+        const seconds = s % 60;
+        return `${String(hours).padStart(2, '0')}h ${String(minutes).padStart(2, '0')}m ${String(seconds).padStart(2, '0')}s `;
+      };
+      document.getElementById('timeSinceLastSpan').innerHTML = `<strong>${formatGap(timeSinceLast)}</strong>`;
+      document.getElementById('timeRemainingSpan').innerHTML = `<strong>${formatGap(timeRemaining)}</strong>`;
+    }
+
+    function getUpdates() {
+      fetch(url)
+        .then(response => response.text()) // Convert response to plain text (HTML)
+        .then(html => {
+          document.getElementById('report').innerHTML = html;
+
+          // Stop the previous interval if it exists
+          if (updateTimersInterval) {
+            clearInterval(updateTimersInterval);
+          }
+          updateTimersInterval = setInterval(UpdateTimers, 1000 * 1); // Update every 1 seconds
+        })
+        .catch(err => console.error('Error fetching data:', err));
+    }
+
+    // There is an external costs to checking this value.
+    // We don't want to blow our API call limit with Gitlab. 
+    // Only check once every 60 seconds.
+    getUpdates(); // Initial fetch
+    setInterval(getUpdates, 1000 * 60);
+
+
+    // The heatbeat string should change once every min. 
+    // If the heatbeat string doesn't change in 5 mins, something has gone wrong. 
+    // We want to report it to the user that the heatbeat is dead. 
+
+    let oldHeartbeatValue = "";
+    let timeHeartbeatValueUpdated = Date.now();
+    let heatBeatChangeCount = 0;
+
+    // Fetch the heartbeat.json file from the gist
+    function fetchHeartbeat() {
+      const gistFile = 'heartbeat.json';
+      const bustCache = `?t=${Date.now()}`; // Add a timestamp to force fresh fetch
+      const url = `https://gist.githubusercontent.com/${username}/${gistId}/raw/${gistFile}${bustCache}`;
+
+      fetch(url)
+        .then(response => response.text()) // Convert response to plain text (JSON)
+        .then(response => {
+          if(!response ) {
+            return ;
+          }
+          const responseJSON = JSON.parse(response);
+          const newHeartbeatValue = responseJSON.timeRemaining;
+
+          // Update the heartbeat value and timestamp if it has changed
+          if (newHeartbeatValue !== oldHeartbeatValue) {
+            oldHeartbeatValue = newHeartbeatValue;
+            timeHeartbeatValueUpdated = Date.now();
+            heatBeatChangeCount++;
+          }
+        })
+        .catch(err => console.error('Error fetching heartbeat:', err));
+    }
+
+    // There is an external costs to checking this value.
+    // We don't want to blow our API call limit with Gitlab. 
+    // Only check once every 60 seconds.
+    fetchHeartbeat();
+    setInterval(fetchHeartbeat, 1000 * 60); 
+
+    // Function to check if the heartbeat is dead
+    function checkHeartbeat() {
+      const now = Date.now();
+      const timeSinceLastUpdate = (now - timeHeartbeatValueUpdated) / 1000; // in seconds
+      const heartbeatStatusDiv = document.getElementById('heartbeatStatus');
+
+      const MIN_HEATBEATS_BEFORE_OKAY = 2;
+
+      if (heatBeatChangeCount < MIN_HEATBEATS_BEFORE_OKAY) {
+        heartbeatStatusDiv.innerHTML = `⏳ Waiting on ${MIN_HEATBEATS_BEFORE_OKAY - heatBeatChangeCount} more heatbeats before showing status... <i>${oldHeartbeatValue}</i>`;
+      } else if (timeSinceLastUpdate > 300) { // 5 minutes = 300 seconds
+        heartbeatStatusDiv.innerHTML = `<strong style="color: red;">⚠️ Heartbeat is dead! Last updated ${Math.floor(timeSinceLastUpdate / 60)} minutes ago.</strong>`;
+      } else {
+        heartbeatStatusDiv.innerHTML = `<strong style="color: green;" title='${oldHeartbeatValue}'>❤️ Heartbeat is alive. Age ${Math.floor(timeSinceLastUpdate)}s</strong> (Count: ${heatBeatChangeCount})`;
+      }
+    }
+    // No external cost to keep checking this might as well be fast
+    checkHeartbeat();
+    setInterval(checkHeartbeat, 1000 * 1); 
+
+  </script>
+
+</body>
+
+</html>
