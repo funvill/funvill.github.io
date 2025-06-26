@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Medallion Hunt</title>
+  <meta name="description" content="Learn about the Medallion Hunt project." />
+  <meta property="og:title" content="About - Medallion Hunt" />
+  <meta property="og:description" content="Discover how the hunt works and how data is used." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="img/logo.png" />
+  <meta property="og:url" content="https://blog.abluestar.com/other/medallion/" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+  <!-- Leaflet JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <!-- Leaflet.MarkerCluster CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+  <!-- Leaflet.MarkerCluster JavaScript -->
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+  <script src="tailwind.config.js"></script>
+  <!-- External Dependencies -->
+  <!-- marked is markdown render-->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body class="bg-blue-50 min-h-screen flex flex-col">
+  <!-- Header Section -->
+  <header class="bg-white shadow-md py-4 mb-4">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center">
+        <div class="text-center flex-grow">
+          <h1 class="text-4xl font-bold text-black mb-1"><a href='..'>Medallion Hunt</a></h1>
+          <p class="text-xl text-blue-600">About</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-grow container mx-auto px-4">
+    <div id="faq" class="bg-white rounded-lg shadow-md p-6 mb-8">
+      <h2 class="text-2xl font-bold text-blue-600 mb-4">FAQ</h2>
+    </div>
+
+
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+      <h2 class="text-2xl font-bold text-blue-600 mb-4">Image Attributions</h2>
+
+      <div class="space-y-6">
+        <!-- Mountain Goat -->
+        <div class="border-b pb-6">
+          <p>Attribution-NonCommercial-ShareAlike 4.0 International license.</p>
+          <p>Silhouette images are by;</p>
+          <p>An Ignorant Atheist (Phocidae); Andy Wilson (Odocoileus virginianus); Anthony
+            Caravaggi (Oryctolagus cuniculus, Vulpes vulpes); Chloé Schmidt (Tamias striatus); Chris huh (Balaenoptera
+            novaeangliae, Balaenoptera robusta, Lagenorhynchus obliquidens, Orcinus orca, Phocoena phocoena); Cristian
+            Osorio & Paula Carrera, Proyecto Carnivoros Australes (www.carnivorosaustrales.org) (Puma concolor puma);
+            Ferran Sayol (Rattus rattus, Sciurus vulgaris); François-Louis PELISSIER (Canis lupus italicus); Gabriela
+            Palomo-Munoz (Canis latrans, Martes americana, Ovis canadensis, Taxidea taxus); Kyle Finn (Cryptomys
+            hottentotus mahali); Lukasiniho (Bos bison); Margot Michaud (Callorhinus ursinus, Eptesicus fuscus, Lontra
+            canadensis, Lynx pardinus, Lynx rufus, Mephitis mephitis, Neogale vison, Ochotona princeps, Pekania
+            pennanti); Mason McNair (Rangifer tarandus); Sarah E. Haworth (Oreamnos americanus); Sarah Werning
+            (Caenolestes fuliginosus); Soledad Miranda-Rottmann (Mus musculus); Steven Traver (Gulo gulo gulo); T.
+            Michael Keesey (Marmota monax); Tracy A. Heath (Canis lupus monstrabilis, Ursus americanus ssp. emmonsii);
+            Xavier Giroux-Bougard (Alces alces, Delphinapterus leucas); mystica (Rangifer tarandus); xgirouxb (Ursus
+            arctos horribilis); and others (Castor canadensis, Cervus canadensis, Erethizon dorsatum, Eumetopias
+            jubatus, Felis silvestris catus, Mustela putorius, Myodes glareolus, Nyctereutes procyonoides, Ondatra
+            zibethicus).</p>
+
+          <p>Source: <a
+              href="https://www.phylopic.org/permalinks/010dbb14fe3f7b0ee06b3fa0cf10e766f6d4dcf520ebea2b7d9d3039a7e2f6f9"
+              class="text-blue-600 hover:underline" target="_blank">PhyloPic</a></p>
+        </div>
+
+        <!-- Add more attributions here as needed -->
+      </div>
+    </div>
+
+    <div class="bg-white rounded-lg shadow-md p-6 mb-8">
+      <h2 class="text-2xl font-bold mb-4">Privacy &amp; Terms</h2>
+      <p class="mb-2">This site uses simple analytics and local storage to improve your experience and track progress.</p>
+      <p class="mb-2">By using this site you agree to these practices.</p>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-blue-600 text-white shadow-md py-4 mt-4">
+    <div class="container mx-auto px-4 text-center">
+      <p class="text-blue-100">© 2024 Medallion Hunt. All rights reserved.</p>
+      <p class="text-blue-100 text-sm mt-1">Version: 2025-June-11 @12:30am</p>
+      <a href="index.html" class="text-yellow-300 hover:text-white underline mt-2 inline-block">Back to Home</a>
+    </div>
+  </footer>
+
+  <script>
+    async function loadPages() {
+      const faqDiv = document.getElementById('faq');
+      try {
+        const response = await fetch('./faq.md');
+        if (!response.ok) {
+          throw new Error(`HTTP error! status: ${response.status}`);
+        }
+        const markdown = await response.text();
+        const html = marked.parse(markdown);
+
+        faqDiv.innerHTML = html;
+      } catch (error) {
+        console.error('Error loading faq.md. Error:', error);
+      }
+    }
+    document.addEventListener('DOMContentLoaded', async () => {
+      await loadPages();
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medallion Hunt</title>
+    <meta name="description" content="Interactive map-based adventure to find hidden medallions." />
+    <meta property="og:title" content="Medallion Hunt" />
+    <meta property="og:description"
+        content="Embark on a fun hunt for medallions and track progress with local storage." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="img/logo.png" />
+    <meta property="og:url" content="https://blog.abluestar.com/other/medallion/" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <!-- Leaflet.MarkerCluster CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" />
+    <!-- Leaflet.MarkerCluster JavaScript -->
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+
+    <script src="tailwind.config.js"></script>
+
+
+    <!-- External Dependencies -->
+    <!-- marked is markdown render-->
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+
+<body class="bg-blue-50 min-h-screen flex flex-col">
+    <!-- Header Section -->
+    <header class="bg-white shadow-md py-4 mb-4 relative">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between w-full">
+                <a href='./?'><img src="img/logo.png" alt="Logo" class="h-20 w-auto mr-4" style="max-height: 4rem;"></a>
+                <div class="flex-1 flex justify-center">
+                    <h1 class="text-4xl font-bold text-black text-center mb-1">Medallion Hunt</h1>
+                </div>
+                <button id="menuButton" class="p-2 hover:bg-blue-100 rounded-lg focus:outline-none ml-4">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <!-- Progress Bar -->
+        <div id="medallion-progress-bar" class="w-full absolute left-0 bottom-0 h-3 flex z-10">
+            <!-- Progress bar segments will be injected here -->
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <div id="navMenu" class="fixed inset-0 bg-gray-800 bg-opacity-50 z-50 hidden">
+        <div
+            class="bg-white h-full w-64 shadow-lg transform transition-transform duration-300 ease-in-out -translate-x-full">
+            <div class="p-4 border-b">
+                <div class="flex justify-between items-center">
+                    <h2 class="text-xl font-bold">Navigation</h2>
+                    <button id="closeMenu" class="p-2 hover:bg-blue-100 rounded-lg focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M6 18L18 6M6 6l12 12"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <nav class="p-2">
+                <ul class="space-y-2 list-none">
+                    <li>
+                        <a href="#medallion-info"
+                            class="block p-3 hover:bg-green-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-green-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Medallion Information</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#project-info"
+                            class="block p-3 hover:bg-blue-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-blue-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">About This Project</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#animal-info"
+                            class="block p-3 hover:bg-indigo-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-indigo-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                                </path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Animal Information</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#story"
+                            class="block p-3 hover:bg-violet-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-violet-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                                </path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Story</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#medallion-map"
+                            class="block p-3 hover:bg-red-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-red-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7">
+                                </path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Medallion Map</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#medallions-index"
+                            class="block p-3 hover:bg-gray-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-blue-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2">
+                                </path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Medallions Index</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#medallion-stats"
+                            class="block p-3 hover:bg-yellow-100 rounded-lg flex items-center transition-colors duration-200 border border-transparent hover:border-gray-200">
+                            <svg class="w-5 h-5 mr-3 text-yellow-600" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                                </path>
+                            </svg>
+                            <span class="text-gray-700 font-medium">Medallion Stats</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+
+    <main class="flex-grow container mx-auto px-4">
+        <!-- Two-column layout for Medallion Info and About Project -->
+        <div class="flex flex-col md:flex-row gap-4 mb-4">
+            <!-- Medallion Information -->
+            <div id="medallion-info" class="collapsible-section bg-white rounded-lg shadow-md flex-1"
+                data-section="medallion-info">
+                <div
+                    class="section-header bg-green-100 text-green-800 flex justify-between items-center p-2 cursor-pointer">
+                    <h2 class="text-2xl font-bold pl-2 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        Medallion Information
+                    </h2>
+                    <button class="toggle-section p-2 hover:bg-green-100 rounded-full">
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="section-content p-4">
+                    <div id="result" class="space-y-1">
+                    </div>
+                    <div id="medallionDetails" class="mt-2 space-y-2">
+                        <!-- Detailed medallion information will be populated here -->
+                    </div>
+
+                    <div class="mt-3">
+                        <h3 class="text-lg font-semibold mb-2">✅ Discovered Medallion</h3>
+                        <div id="found-medallion-list" class="">loading Discovered medallions...</div>
+                    </div>
+
+                    <div class="mt-3">Go to the <a href="#medallion-map"
+                            class="inline-block px-3 py-1 m-1 rounded border border-gray-400 bg-blue-50 text-black font-semibold shadow hover:scale-105 transition-transform cursor-pointer"
+                            title="Map">🗺️ Map</a> or <a href="#medallions-index"
+                            class="inline-block px-3 py-1 m-1 rounded border border-gray-400 bg-blue-50 text-black font-semibold shadow hover:scale-105 transition-transform cursor-pointer"
+                            title="Clues">🔎 Clues</a> sections to find more medallions.</div>
+                </div>
+            </div>
+
+            <!-- Project Information -->
+            <div id="project-info" class="collapsible-section bg-white rounded-lg shadow-md flex-1"
+                data-section="project-info">
+                <div
+                    class="section-header bg-blue-100 text-blue-800 flex justify-between items-center p-2 cursor-pointer">
+                    <h2 class="text-2xl font-bold pl-2 flex items-center">
+                        <svg class="w-6 h-6 mr-2 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                        About This Project
+                    </h2>
+                    <button class="toggle-section p-2 hover:bg-blue-100 rounded-full">
+                        <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                            viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="section-content p-4">
+                    <div id="projectInfo" class="prose max-w-none">
+                        <!-- Project information will be loaded here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Animal Information -->
+        <div id="animal-info" class="collapsible-section bg-white rounded-lg shadow-md mb-4" data-section="animal-info">
+            <div
+                class="section-header bg-indigo-100 text-indigo-800 flex justify-between items-center p-2 cursor-pointer">
+                <h2 class="text-2xl font-bold pl-2 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                        </path>
+                    </svg>
+                    Animal Information
+                </h2>
+                <button class="toggle-section p-2 hover:bg-indigo-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-4">
+                <div id="animalInfo" class="space-y-2">
+                    <!-- Animal information will be loaded here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Story -->
+        <div id="story" class="collapsible-section bg-white rounded-lg shadow-md mb-4" data-section="story">
+            <div
+                class="section-header bg-violet-100 text-violet-800 flex justify-between items-center p-2 cursor-pointer">
+                <h2 class="text-2xl font-bold pl-2 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+                        </path>
+                    </svg>
+                    Story
+                </h2>
+                <button class="toggle-section p-2 hover:bg-violet-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-4">
+                <div id="storyChapters" class="space-y-2">
+                    <!-- Story chapters will be populated here -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Medallion Map -->
+        <div id="medallion-map" class="collapsible-section bg-white rounded-lg shadow-md mb-4"
+            data-section="medallion-map">
+            <div class="section-header bg-red-100 text-red-800 flex justify-between items-center p-2 cursor-pointer">
+                <h2 class="text-2xl font-bold pl-2 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-red-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7">
+                        </path>
+                    </svg>
+                    Medallion Map
+                </h2>
+                <button class="toggle-section p-2 hover:bg-red-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-4">
+                <div class="relative">
+                    <div id="medallionMap" class="h-[300px] sm:h-[400px] md:h-[500px] rounded-lg"></div>
+                    <button id="fullscreenButton"
+                        class="absolute top-2 right-2 bg-white p-2 rounded-lg shadow-md hover:bg-red-100 focus:outline-none z-[1000]">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5v-4m0 4h-4m4 0l-5-5">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="mt-4 flex items-center justify-center space-x-4">
+                    <div class="flex items-center">
+                        <div class="w-4 h-4 bg-green-500 rounded-full mr-2"></div>
+                        <span>Discovered</span>
+                    </div>
+                    <div class="flex items-center">
+                        <div class="w-4 h-4 bg-blue-500 rounded-full mr-2"></div>
+                        <span>Available</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Discovered Medallions -->
+        <div id="Medallions index" class="collapsible-section bg-white rounded-lg shadow-md mb-4"
+            data-section="Medallions index">
+            <div
+                class="section-header bg-orange-100 text-orange-800 flex justify-between items-center p-2 cursor-pointer">
+                <h2 class="text-2xl font-bold pl-2 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2">
+                        </path>
+                    </svg>
+                    Medallions index
+                </h2>
+                <button class="toggle-section p-2 hover:bg-orange-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-4">
+                <div class="pb-4">
+                    <h2>✅ Discovered</h2>
+                    <p>Medallions you have scanned and added to your collection</p>
+                    <div id="found-medallion-list2" class="">Loading discovered medallions...</div>
+                </div>
+
+                <div>
+                    <h2>🔍 Available</h2>
+                    <p>Medallions that you have found clues about, but have not found and scanned.</p>
+                    <div id="available-medallion-list" class="">Loading available medallions...</div>
+                </div>
+
+                <div>
+                    <h2>🔒 Locked</h2>
+                    <p>Medallions that you have not found any clues about to unlock</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Medallion Stats -->
+        <div id="medallion-stats" class="collapsible-section bg-white rounded-lg shadow-md mb-4"
+            data-section="medallion-stats">
+            <div
+                class="section-header bg-yellow-100 text-yellow-800 flex justify-between items-center p-2 cursor-pointer">
+                <h2 class="text-2xl font-bold pl-2 flex items-center">
+                    <svg class="w-6 h-6 mr-2 text-yellow-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z">
+                        </path>
+                    </svg>
+                    Medallion Stats
+                </h2>
+                <button class="toggle-section p-2 hover:bg-yellow-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-4">
+                <div id="stats" class="space-y-1">
+                    <!-- Stats will be populated here -->
+                </div>
+                <div class="mt-4 flex justify-end">
+                    <button id="resetStorage"
+                        class="bg-red-600 hover:bg-red-700 text-white font-bold py-2 px-4 rounded">
+                        Reset Progress
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Diagnostic Dialog -->
+        <div class="collapsible-section bg-yellow-50 border-2 border-yellow-200 rounded-lg shadow-md mb-8"
+            data-section="diagnostic">
+            <div
+                class="section-header bg-indigo-100 text-indigo-800 flex justify-between items-center p-4 cursor-pointer">
+                <h2 class="text-xl font-bold text-yellow-800">Diagnostic Information (Development Only)</h2>
+                <button class="toggle-section p-2 hover:bg-indigo-100 rounded-full">
+                    <svg class="w-6 h-6 transform transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="section-content p-8">
+                <div class="bg-white p-4 rounded">
+                    <h3 class="font-semibold mb-2">Local Storage Contents:</h3>
+                    <pre id="storageDisplay" class="text-sm font-mono whitespace-pre-wrap break-all"></pre>
+                    <div id="availableLinks" class="mt-4">
+                        <h3 class="font-semibold mb-2">Available Medallions:</h3>
+                        <div class="grid grid-cols-2 gap-2" id="availableList">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-blue-600 text-white shadow-md py-4 mt-4">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-blue-100 text-sm mt-1">Version: 2025-June-18 @09:04</p>
+            <div class="mt-2 space-x-4">
+                <a href="about.html" class="text-yellow-300 hover:text-white underline">About</a>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JN7MW2BV0C"></script>
+<script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-JN7MW2BV0C');
+</script>
+
+<script type="module">
+    import { DataManager } from './js/dataManager.js';
+
+    // Report some stats to google analytics
+    (async () => {
+
+        try {
+
+            // Get the Slug ID
+            const urlParams = new URLSearchParams(window.location.search);
+            const currentSlugId = urlParams.get('id');
+            if (!currentSlugId) return;
+
+            // Get the database
+            const medallionMap = await DataManager.loadMedallionMap();
+
+            // Get the saved Medallion Slugs
+            const visitedMedallions = DataManager.getVisitedMedallions();
+
+            const userID = DataManager.getUserID();
+
+            // Is this a new medallion?
+            // This might not work, as another part of the project adds the 
+            // currentSlugId to the visited visitedMedallion on page load. 
+            const isNew = !visitedMedallions.includes(currentSlugId);
+
+            // Get the animal name
+            const currentMedallion = DataManager.getMedallionBySlugId(medallionMap, currentSlugId);
+            let animalName = 'Unknown Animal';
+            if (currentMedallion && currentMedallion.animal) {
+                animalName = currentMedallion.animal;
+            }
+
+            // Animal Scanned
+            console.log(`Event: Scanned ${animalName}`);
+            gtag('event', `Scanned ${animalName}`);
+
+            // Events
+            const eventData = {
+                'total-collected-medallions': visitedMedallions.length + (isNew ? 1 : 0),
+                'animal': animalName,
+                'isNew': isNew,
+                'user-id': userID
+            }
+            console.log('Event: ' + JSON.stringify(eventData));
+            gtag('event', `total-collected-medallions-` + eventData['total-collected-medallions']);
+            gtag('event', `user-id-` + eventData['user-id']);
+            if (eventData['isNew']) {
+                gtag('event', `isNew`);
+            }
+
+            // gtag('event', eventData);
+        } catch (e) {
+            console.log("Error while reporting GA events. Error: ", e);
+        }
+    })();
+</script>
+
+</html>
