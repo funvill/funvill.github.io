@@ -1,18 +1,16 @@
 ---
 title: "Idea 041 - BioPunks Garden"
 date: 2023-03-09 00:41:00
-categories:
-- Ideas
-- YearOfIdeas
-tags:
-- games
-- Projects
-- Ideas
-excerpt: Youre a Biopunk building their garden by selectively breeding for DNA markers in plants
 slug: idea041-biopunks-garden
-
+categories:
+  - Year of Ideas
+tags:
+  - ideas
+  - security
+  - flowers
+  - tutorial
+excerpt: "Youre a Biopunk building their garden by selectively breeding for DNA markers in plants"
 ---
-
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
 ## One Line Pitch
@@ -108,6 +106,7 @@ Stackable SVG images for with different attributes, CSS classes for colors,
 ### Unsorted ideas
 
 <img src="/public/uploads/2023/biopunk6.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
+
 - The gene order could be randomized on start up. This means the user will need to breed to figure out what gene connects with what physical trait. This might be too advanced for most people.
 - Radiation, you can scramble the regressive gene. Randomizing it.
 - A gene that prevents the plant from breeding.

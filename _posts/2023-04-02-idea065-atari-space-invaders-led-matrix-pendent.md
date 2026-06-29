@@ -1,21 +1,18 @@
 ---
 title: "Idea 065 - Atari Space Invaders LED Matrix pendent"
 date: 2023-04-02 01:05:00
-categories:
-- Ideas
-- YearOfIdeas
-tags:
-- led
-- wearables
-- electonics
-- pcb
-- Projects
-- Ideas
-excerpt: A necklace penchant that has a LED matrix that displays Atari Space Invaders animations
 slug: idea065-atari-space-invaders-led-matrix-pendent
-
+categories:
+  - Year of Ideas
+tags:
+  - led
+  - fabric
+  - pcb
+  - ideas
+  - 3d-printing
+  - coins
+excerpt: "A necklace penchant that has a LED matrix that displays Atari Space Invaders animations"
 ---
-
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
 👉 **Done!** I gave away a bunch of these at [2023 teardown](https://www.crowdsupply.com/teardown/portland-2023/)
@@ -38,6 +35,7 @@ Instead of a coin cell holder, wires could be connected to the battery leads and
 
 ## Prior art
 <img src='\public\uploads\2023\e-aster.png' alt='e-aster.png' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+
 - [e-aster](https://www.tindie.com/products/warmbit/e-aster/?pt=ac_prod_search) - a beautiful 48mm circular disc with 61 WS2812B-2020 RGB LEDs
 - [Fibonacci64 RGB LED Disc with inner and outer Voronoi](https://www.youtube.com/watch?v=lkAKGvGanKs) by [Evil Genius Labs](https://www.evilgeniuslabs.org/). Also see the [Lux Lavalier](https://www.evilgeniuslabs.org/lux-lavalier)
 
