@@ -11,7 +11,7 @@ tags:
   - birds
   - photo
   - journal
-excerpt: "A list of my current tooks that I am using in 2021"
+excerpt: "The software, gadgets and gear Steven uses day to day in 2021, and what changed since 2018 after the move to working from home."
 ---
 Everyday I use a series of tools that make my life easier. These tool change and morph each year. This is my most up-to-date list of recommended tools and equipment.
 
@@ -47,10 +47,10 @@ I use [Calendly](https://calendly.com/) to schedule meetings with customers.
 
 ## What software do you use?
 
-- [Visual Studio Code](https://code.visualstudio.com/) - A Extensible and customizable text editor. I tend to use this text editor more than I use Visual studio's these days. It's Free and extensible.
+- [Visual Studio Code](https://code.visualstudio.com/) - An Extensible and customizable text editor. I tend to use this text editor more than I use Visual studio's these days. It's Free and extensible.
 - [Visual Studio](https://www.visualstudio.com/vs/community/) - A fully-featured, extensible IDE and compiler for CSharp, C/C++, etc...
 - [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) - Linux subsystem for windows (AKA Ubuntu bash on Windows). I user this every single day.
-- [GitLab](https://about.gitlab.com/) - A alternative to Github. git repo, issue tracker, CI, etc...
+- [GitLab](https://about.gitlab.com/) - An alternative to Github. git repo, issue tracker, CI, etc...
 - [GitKraken](https://www.gitkraken.com/) - A Git client. Paid app.
 - [Beyond Compare 4](http://www.scootersoftware.com/) - A file/folder comparison tool.
 - [Wireshark](https://www.wireshark.org/) - A widely-used network protocol analyzer. I use this every single day.

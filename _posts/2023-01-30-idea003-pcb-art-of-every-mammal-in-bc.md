@@ -11,7 +11,7 @@ tags:
   - art
   - furniture
   - vancouver
-excerpt: "A series of PCB art badges, one for each of the 130 mammals in BC, with LED eyes and an SAO connector for an art show display."
+excerpt: "Idea: a series of PCB art badges, one for each of the 130 mammals in BC, with LED eyes and an SAO connector for an art show display."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -213,4 +213,4 @@ Art lovers, Electrons enthoists, anyone who loves animals.
 
 ## Feedback
 
-> Rather than the attiny, I would choose one of the chinese chips like [WCH(Jiangsu Qin Heng) CH32V203C8T6](https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_WCH-Jiangsu-Qin-Heng-CH32V203C8T6_C3001172.html) ($0.55) lots more capability. 64KB Flash, RISC-V 20KB RAM, 144MHz, 16 TouchKeys, 8 UART, Analog, and digitial pins.
+> Rather than the attiny, I would choose one of the chinese chips like [WCH(Jiangsu Qin Heng) CH32V203C8T6](https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_WCH-Jiangsu-Qin-Heng-CH32V203C8T6_C3001172.html) ($0.55) lots more capability. 64KB Flash, RISC-V 20KB RAM, 144MHz, 16 TouchKeys, 8 UART, Analog, and digital pins.

@@ -11,7 +11,7 @@ tags:
   - conference
   - hackspace
   - tutorial
-excerpt: "A guide to 3D printing in Vancouver: where to get prints done, what printer to buy, where to find models, and which shop to skip."
+excerpt: "A guide to 3D printing in Vancouver: where to get prints done, what printer to buy, where to find models, and which shop to avoid."
 toc: true
 ---
 # 3D printing in Vancouver
@@ -22,7 +22,7 @@ If you are a beginner, that wants to get into the craft of 3D printing, or are l
 
 A 3D printing services is useful, If you are looking for a local 3D printing service and want the end product without having to do the work yourself.
 
-- [3D Hubs](https://www.3dhubs.com/3dprint#?place=Vancouver,%20Canada&latitude=49.262&longitude=-123.0923&shipsToCountry=CA&shipsToState=BC) is a online market of people with 3D printers that can print your object for you. Normally it takes about 48 hour to print and deliver the 3D printed object. Sometimes you can even meetup with these people and work together to get your product perfect.
+- [3D Hubs](https://www.3dhubs.com/3dprint#?place=Vancouver,%20Canada&latitude=49.262&longitude=-123.0923&shipsToCountry=CA&shipsToState=BC) is an online market of people with 3D printers that can print your object for you. Normally it takes about 48 hour to print and deliver the 3D printed object. Sometimes you can even meetup with these people and work together to get your product perfect.
 
 - [Maker Labs](http://www.makerlabs.com/) is local maker space with lots of different kinds of 3D printers. Their staff can either teach you how to use the 3D printer or print the object for you. They are a great group of knowledgeable people. 780 East Cordova Street,Vancouver. Open 12-9 PM, 778.984.7299
 
@@ -30,7 +30,7 @@ A 3D printing services is useful, If you are looking for a local 3D printing ser
 
 ## Buying a 3D printer
 
-The 3D printing industry is rapidly changing with new technologies and 3D printers being released everyday. Its hard to recommend a single company or printer because of how fast things are changing. I have found this from guide from 3DHubs on [what 3D printer to buy](https://www.3dhubs.com/best-3d-printer-guide) to be one of the best resources for selecting a printer. Their [3D printer index](https://www.3dhubs.com/3d-printers) is updated constantly based on the feedback from the 3DHubs comunity.
+The 3D printing industry is rapidly changing with new technologies and 3D printers being released everyday. Its hard to recommend a single company or printer because of how fast things are changing. I have found this from guide from 3DHubs on [what 3D printer to buy](https://www.3dhubs.com/best-3d-printer-guide) to be one of the best resources for selecting a printer. Their [3D printer index](https://www.3dhubs.com/3d-printers) is updated constantly based on the feedback from the 3DHubs community.
 
 I personally use a [Wanhao Duplicator i3](https://www.3dhubs.com/3d-printers/wanhao-duplicator-i3). Its a cheap, workhorse of a printer that has served me for ~1200 hours without too much problems. I also can highly recommend the [Ultimaker 2+](https://www.3dhubs.com/3d-printers/ultimaker-2-plus) and [Tinkerine Ditto Pro](http://store-ca.tinkerine.com/products/ditto-pro). They cost more, but they are as close as plug in play as you can get. 
 
@@ -49,7 +49,7 @@ After you know how to use a 3D printer, the next thing is to join a community an
 ## Where do you get 3D printable models?
 
 - [Yobi3D](https://www.yobi3d.com/) - 3D model search engine.  It has a viewer to show search results in 3D.
-- [Pinshape](https://pinshape.com/) - A online catalog of 3D printer models. Paid and free.
+- [Pinshape](https://pinshape.com/) - An online catalog of 3D printer models. Paid and free.
 - [MyMiniFactory](https://www.myminifactory.com/) - A decent selection of curiated 3D-printable models.
 - [ThingiVerse](http://www.thingiverse.com) - The original online catalog of 3D printer models.
 - [YouMagine](https://www.youmagine.com/) - Open source designs and 3D-printable models.

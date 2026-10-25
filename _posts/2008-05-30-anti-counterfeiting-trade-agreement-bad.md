@@ -14,7 +14,7 @@ excerpt: "A 2008 rant against ACTA and what it would mean for Canadian traveller
 Have you heard about the €˜Anti-Counterfeiting Trade Agreement,&quot;
 <blockquote>The agreement is being structured much like the North American Free Trade Agreement (NAFTA) except it will create rules and regulations regarding private copying and copyright laws.
 Federal trade agreements do not require parliamentary approval.
-The deal would create a international regulator that could turn border guards and other public security personnel into copyright police. The security officials would be charged with checking laptops, iPods and even cellular phones for content that "infringes" on copyright laws, such as ripped CDs and movies.
+The deal would create an international regulator that could turn border guards and other public security personnel into copyright police. The security officials would be charged with checking laptops, iPods and even cellular phones for content that "infringes" on copyright laws, such as ripped CDs and movies.
 The guards would also be responsible for determining what is infringing content and what is not.
 The agreement proposes any content that may have been copied from a DVD or digital video recorder would be open for scrutiny by officials - even if the content was copied legally.
 
@@ -22,7 +22,7 @@ The agreement proposes any content that may have been copied from a DVD or digit
 Its being structured like a trade agreement so it won&quot;t have to be put in front of Parliament.
 What this means is that when you cross the board the boarder guards will have the right to inspect your electronic equipment for IP such as MP3s, DVDs, home movies.
 
-If you data is encrypted (like most of mine) they have the right to ask for the password to your data. If you refuse then you will not be allowed in the country. Just imagine if you are trying to catch a flight, you have 30 mins to get there but they have to make a copy of all your data, inspect if for IP infringements ect.
+If you data is encrypted (like most of mine) they have the right to ask for the password to your data. If you refuse then you will not be allowed in the country. Just imagine if you are trying to catch a flight, you have 30 mins to get there but they have to make a copy of all your data, inspect if for IP infringements etc.
 
 Most of my music is rips of Legitimate CDs that I own, PODcasts, and Creative Commons music.
 How is a boarder guard suppose to identify what I have rightly purchased and what I haven&quot;t?

@@ -9,7 +9,7 @@ tags:
   - led
   - code
   - fabric
-excerpt: "A series of color changing clouds for Asics New York popup shop."
+excerpt: "Color-changing fluffy clouds hung over the crowd at the Asics New York pop-up shop in August 2017, built with HFour Studios."
 header:
   teaser: /uploads/teaser_2017_asics_color_changing_cloud.png
 ---
@@ -17,6 +17,6 @@ Working with [HFour Studios](http://hfour.ca/) Steven was asked to help create a
 
 HFour studios is a Vancouver based group of talented artist that create immersive experiences for environments, venues, public spaces, and performance events. They specialise in the intersection of art, design, technology, and interaction, providing a unique understanding of everyone’s innate desire for engagement.
 
-Steven was invited to help with this project, for last minute equipment, and programing of the color change clouds that hung above the crowd of people in the Asics pop up store.
+Steven was invited to help with this project, for last minute equipment, and programming of the color change clouds that hung above the crowd of people in the Asics pop up store.
 
 <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vS3y-Y11F7W2zxPLS7gliCpbCX4CcYWFzHFkTWAbqD6ju0b85PaI39aCxuH2BLQ4gj56ZmJ2rKNaESw/embed?start=true&loop=true&delayms=3000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>

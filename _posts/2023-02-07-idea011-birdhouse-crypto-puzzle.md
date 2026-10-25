@@ -11,7 +11,7 @@ tags:
   - painting
   - security
   - flowers
-excerpt: "Homes for birds, and puzzles for humans"
+excerpt: "Idea: birdhouses that double as cryptographic puzzles for humans to solve."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -97,7 +97,7 @@ Z = 26 | ⬜🟩⬜🟩🟩
 
 ### Example 1 - Bushtit
 
-Each one of these columns would be a different bird house. On each bird house there would be a letter on the left and a index on the right
+Each one of these columns would be a different bird house. On each bird house there would be a letter on the left and an index on the right
 
 <img src="/public/uploads/2023/example-bushtit.png" alt="example bushtit" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 

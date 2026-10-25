@@ -15,7 +15,7 @@ tags:
   - art
   - flowers
   - photo
-excerpt: "All the bad one liner ideas that wont get developed into anything"
+excerpt: "A dump of 36 throwaway one-line ideas, posted on idea day 69 to clear the backlog."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -54,7 +54,7 @@ Starting with the Sexy ones because this is the 69th idea post.
 - **Calendar from the future** - Certain calendar years match up with past and future calendar years. For example you can use the 2007 calendar in 2019 and 2029. The days of the week will line up, the holidays will be on the same days, etc... A list of future and past [Years with Same Calendar](https://www.timeanddate.com/calendar/repeating.html?year=2018%5C). The ideas is to make a calendar for the upcoming year that has the date of the future year. Then fill it with futuristic stuff. Like a found story from the future. “Andy: With references to future history, strange new holidays” The fall meme of instagram of 2025 - Apromitily 50,000 people dead in a new meme where people were taking pictures ("Selfies) of themselves falling from great heights. It started out falling on to beds, or while rock climbing with safety equipment. It quickly escalated from there as people tried to one up each other. By the end of the first year over 50,000 people had died from attempting this meme... Its considered the first mass suicide meme.
 One of the most epic versions of this meme was a couple that fell into an active volcano while live streaming their descent. Their photo is shown above.
 - **Smarter clothes hangers** - We add scroll wheel dates. When you put your clothes on the hangers you set the date so you know when you last wore it. If greater the x toss it during spring cleaning
-- **Paper mache skull** - A Skull made Paper mache. Dirt and a fast growing plant on the inside. Maybe wax coating on the inside. As the plant gorws then explodes from the shell and grows up. The casing is biodegradable and joins the plant overtime.
+- **Paper mache skull** - A Skull made Paper mache. Dirt and a fast growing plant on the inside. Maybe wax coating on the inside. As the plant grows then explodes from the shell and grows up. The casing is biodegradable and joins the plant overtime.
 
 ### Services
 

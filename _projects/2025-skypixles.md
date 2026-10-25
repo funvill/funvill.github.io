@@ -9,7 +9,7 @@ tags:
   - painting
   - code
   - photo
-excerpt: "Snapshot of the sky"
+excerpt: "A timeline of the sky's average color from web cams around the world, sampled every 5 minutes."
 header:
   teaser: /uploads/2025/skypixels-header.png
 toc: false
@@ -66,7 +66,7 @@ Using the output from the analyze step, this NodeJS application creates several 
 
 Currently there are two layouts; Evenly spaced spiral, and Vogel spiral.
 
-## Ploting and Pating
+## Plotting and Pating
 
 Once enough data is collected (1 Month, 6 months, 1 year), the layouts are printed to canvas using a plotter.
 

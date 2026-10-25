@@ -9,7 +9,7 @@ tags:
   - security
   - coins
   - vancouver
-excerpt: "A mystery letter is delivered filled with puzzles that need to be solved in order to give directions to a meeting place for the start of an adventure."
+excerpt: "Idea: a mystery letter full of puzzles whose solution gives directions to a meeting place where an adventure starts."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -19,7 +19,7 @@ A mystery letter is delivered filled with puzzles that need to be solved in orde
 
 ## Description
 
-<img src="/public/uploads/2023/pigpen.png " alt="pigpen" style="float: right;margin: 10px; border: 1px solid black; padding: 5px"/>Create a letter that has a call to action “You have been chosen” to describe a scenario where they are needed to right a wrong that has happened in the world. Then say “To ensure that this letter has been delivered to the the right person, you must solve these problems three”
+<img src="/public/uploads/2023/pigpen.png " alt="pigpen" style="float: right;margin: 10px; border: 1px solid black; padding: 5px"/>Create a letter that has a call to action “You have been chosen” to describe a scenario where they are needed to right a wrong that has happened in the world. Then say “To ensure that this letter has been delivered to the right person, you must solve these problems three”
 
 Where, When, Password
 

@@ -18,7 +18,7 @@ excerpt: "How to find your Raspberry Pi's MAC address and rename its hostname so
 ---
 <a href="/public/uploads/2013/02/Raspi-PGB001.png"><img class="size-thumbnail wp-image-3183 alignright" alt="Raspi-PGB001" src="/public/uploads/2013/02/Raspi-PGB001-150x150.png" width="150" height="150" /></a>We have been running Raspbberry PI nights at VHS the last few weeks and they have been going really well.
 <ul>
-	<li><a href="http://vancouver.hackspace.ca/wp/2013/02/14/using-the-raspberry-pi-to-control-a-arduino-thursday-feb-21st-2013-730pm/">Using the Raspberry PI to control a Arduino</a></li>
+	<li><a href="http://vancouver.hackspace.ca/wp/2013/02/14/using-the-raspberry-pi-to-control-a-arduino-thursday-feb-21st-2013-730pm/">Using the Raspberry PI to control an Arduino</a></li>
 	<li><a href="http://vancouver.hackspace.ca/wp/2013/02/04/raspberry-pi-python-webide-gpio-pins-blink-sketch-tuesday-feb-5th/">Raspberry PI + Python + WebIDE + GPIO pins = Blink sketch</a></li>
 </ul>
 We are running the Raspberry PIs headless (no keyboard or mouse, using SSH) because VHS only has one device capable of being used as a display (out projector) and asking people to bring in their monitors as well as their Raspberry PIs would be bothersome.
@@ -45,4 +45,4 @@ CTRL+X" then "
 Y" to quit) 
 sudo nano /etc/hosts and replace raspberry with the hostname you chose above
 sudo /etc/init.d/hostname.sh start (to enable the changes).</pre>
-Instead of typing the IP address of your Rapsberry PI you can use the host name to connect to your device.
+Instead of typing the IP address of your Raspberry PI you can use the host name to connect to your device.

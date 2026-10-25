@@ -15,7 +15,7 @@ excerpt: "Notes from Vancouver Mini Maker Faire 2011: sign posts, a spin-art box
 ---
 <strong>* I found this post in my drafts, unfinished, lost and forgotten. I decided to post it, unfinished instead of deleting it. * </strong>
 
-What a Amazing, fun, aw-inspiring event. Thank you everyone that put on this event, <a href="http://bluemollusc.com/">Emily</a> <a href="http://www.bigsight.org/dallas_luther">Dallas</a>, Jenny, all the volunteers, <a href="http://makerfaire.ca/makers/">makers</a> and <a href="http://makerfaire.ca/sponsorship/">sponsors</a>. Thank you for putting on a fantastic event.
+What an Amazing, fun, aw-inspiring event. Thank you everyone that put on this event, <a href="http://bluemollusc.com/">Emily</a> <a href="http://www.bigsight.org/dallas_luther">Dallas</a>, Jenny, all the volunteers, <a href="http://makerfaire.ca/makers/">makers</a> and <a href="http://makerfaire.ca/sponsorship/">sponsors</a>. Thank you for putting on a fantastic event.
 
 When I heard about this even a few months ago at <a href="http://vancouver.hackspace.ca">VHS</a>. I decide to build a RGB LED POV Globe, The same one that I have been talking about on this blog for the past few weeks. After working very hard on it with lots of help from friends, I was unable to get it working in time for Maker Faire Vancouver. Very sad but I will keep working on it and should have it ready for <a href="http://www.burningman.com/">burning man</a> this year.
 
@@ -27,7 +27,7 @@ Instead I made a few smaller projects just in time for Vancouver mini Maker Fair
 There is no way I could catalog all the interesting things that I saw over the weekend so here are some of the highlights.
 
 <strong>Luke Detheridge milk jug dragon
-</strong>Built with milk jugs, wire, rivits, and a hell of a lot of creativity.  This project was hidden away in the <a href="http://www.containr.com/">ContainR</a> project instead of the dark spaces witch is too bad as a lot of people didn't get a chance to see it. I lent him the RGB LED strip lighting to make the whole thing glow and change color.
+</strong>Built with milk jugs, wire, rivits, and a hell of a lot of creativity.  This project was hidden away in the <a href="http://www.containr.com/">Container</a> project instead of the dark spaces witch is too bad as a lot of people didn't get a chance to see it. I lent him the RGB LED strip lighting to make the whole thing glow and change color.
 
 httpv://www.youtube.com/watch?v=xAQjGT3_-6Y
 

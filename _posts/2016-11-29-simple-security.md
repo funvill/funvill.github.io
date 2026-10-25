@@ -8,7 +8,7 @@ tags:
   - web
   - security
   - journal
-excerpt: "Plain-language notes on picking a threat model and the low to high effort tools I actually use to defend against it."
+excerpt: "Plain-language notes on picking a threat model and the low to high effort tools used to defend against it."
 ---
 Disclaimer: I am not a security expert, I will probably never be one. These people are [security experts](https://www.tripwire.com/state-of-security/security-awareness/information-security-podcast-roundup-2016-edition/) go trust them.
 
@@ -35,7 +35,7 @@ I personally try to defend against my local government, as well as do some of th
 
 ## Tools
 
-I have arranged this section from the easiest tools/practices that will have a low-high impact on your life. Do the low hanging fruit (Easy stuff) first and work your way up as you get more confortable.
+I have arranged this section from the easiest tools/practices that will have a low-high impact on your life. Do the low hanging fruit (Easy stuff) first and work your way up as you get more comfortable.
 
 ### Low impact on your life
 

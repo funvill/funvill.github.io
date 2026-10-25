@@ -12,7 +12,7 @@ tags:
 excerpt: "A PHP script that auto-generates 79,206 timezone-comparison pages for cities like Vancouver, Paris, and New York."
 ---
 Have you ever ask yourself what is the current time is it in <a href="http://www.abluestar.com/utilities/timezones/zoneinfo/Asia/Hong_Kong">HongKong</a>, <a href="http://www.abluestar.com/utilities/timezones/zoneinfo/America/Vancouver">Vancouver</a>?
-I work with people all over this planet, I'm constantly asking myself what time is its where they are?, can I phone them? ect...
+I work with people all over this planet, I'm constantly asking myself what time is its where they are?, can I phone them? etc...
 
 So I created this simple PHP script to show the current local time of all the major cites around the world.
 <a href="http://www.abluestar.com/utilities/timezones/zoneinfo/">What is the local time in different cities</a>
@@ -26,7 +26,7 @@ What is the time difference between <a href="http://www.abluestar.com/utilities/
 
 The problem with these pages is that they don't have a lot of content on them, and google treats them as worthless pages. So my next step is to find auto generated content for locations for each of these locatons, about 300 words pre page should do it.
 
-My first thought was to scrape news feeds for content, show a excerpt of the post (first 50 words) on the post and include a link back to the original content.  but that does not provide too much value to the regular readers of the site.
+My first thought was to scrape news feeds for content, show an excerpt of the post (first 50 words) on the post and include a link back to the original content.  but that does not provide too much value to the regular readers of the site.
 
 I got few ideas on how to get free content, But none of them are that good, any suggestions?
 <ul>

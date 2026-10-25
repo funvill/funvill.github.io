@@ -31,17 +31,17 @@ Disallow: /blog/feed/
 User-agent: duggmirror
 Disallow: /</pre>
 <strong>Line 01: 'sitemap: http://www.abluestar.com/sitemap.xml'</strong>
-I included a link to my site map, this is for Google Site map utility. Google Site map utility lets you define your site map in your robots.tst file or on there webmasters configuration page. I use both just incase.
+I included a link to my site map, this is for Google Site map utility. Google Site map utility lets you define your site map in your robots.tst file or on there webmasters configuration page. I use both just in case.
 
 <strong>Line 02: 'User-agent:  *'</strong>
 This tell search engines that the following rules apply to all robots and everyone should follow it.
 
 <strong> Line 03: 'Disallow: /img/'</strong>
-This line tells the search engines that I don't want them to index my /img/ folder. The folder mainly contains pictures of my family and friends. There is no reason for robots to search this directory, infact I don't want pictures of my family showing up randomly on the internet.
+This line tells the search engines that I don't want them to index my /img/ folder. The folder mainly contains pictures of my family and friends. There is no reason for robots to search this directory, in fact I don't want pictures of my family showing up randomly on the internet.
 
 <strong>Line 04: 'Disallow: /blog/wp-admin/'
 Line 05: 'Disallow: /blog/wp-includes/'</strong>
-These two lines tell robots to say out of the Wordpress softwares application data, most of these files are password protected and there is no reason for a robot to go here.
+These two lines tell robots to say out of the Wordpress software application data, most of these files are password protected and there is no reason for a robot to go here.
 
 <strong>Line 06: 'Disallow: /blog/category/'
 Line 07: 'Disallow: /blog/feed/'</strong>
@@ -49,7 +49,7 @@ These two lines are important for SEO. Most search engines will penalize you for
 
 <strong>Line 08: 'User-agent: duggmirror'
 Line 09: 'Disallow: /'</strong>
-These two lines tells a specific robot <a href="http://www.duggmirror.com/">duggmirror robot</a> that I don't want them indexing any of my site. The duggmirror is used by digg.com to make copies of your website before posting it on digg. On slow servers this is a good idea it prevents your site from falling over because of the massive amount of traffic that these social bookmark sites can produce. Instead of the traffic going to your site it goes to this mirror site and everone gets a chance to see your content. Sounds like a good thing right?.. The problem is that you don't get the traffic, your ads don't get clicked on and you cant see the traffic stats. I host this site on a server that can take all the traffic that digg/fark/slashdot/stumble upon can thou at it so there is no reason for someone else to mirror my site, so I disable this robot from crawling any of my site.
+These two lines tells a specific robot <a href="http://www.duggmirror.com/">duggmirror robot</a> that I don't want them indexing any of my site. The duggmirror is used by digg.com to make copies of your website before posting it on digg. On slow servers this is a good idea it prevents your site from falling over because of the massive amount of traffic that these social bookmark sites can produce. Instead of the traffic going to your site it goes to this mirror site and everone gets a chance to see your content. Sounds like a good thing right?.. The problem is that you don't get the traffic, your ads don't get clicked on and you can't see the traffic stats. I host this site on a server that can take all the traffic that digg/fark/slashdot/stumble upon can thou at it so there is no reason for someone else to mirror my site, so I disable this robot from crawling any of my site.
 
 I hope you found this article useful, if you have any suggestions for other rules that might be handy.
 Feel free to comment.

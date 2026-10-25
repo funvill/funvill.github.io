@@ -11,7 +11,7 @@ tags:
   - led
   - maps
   - tutorial
-excerpt: "Constellation map PCB made with overlapping LEDs"
+excerpt: "Idea: a constellation star map PCB made with overlapping LEDs."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -31,7 +31,7 @@ The brightness of the star could also be represented if I have brightness contro
 
 The LED slowly fades out one by one between each constellation, then fades in with the new constellation to make a pleasing twinkling animation.
 
-I see these panels mostly as art installations, but they could also be used as flashcards for constellations where you need to guess the name of the constellation before it switches to the next one. Or it could be a movie prop in a science fiction show. The manual backup star map for incase the main computers go down.
+I see these panels mostly as art installations, but they could also be used as flashcards for constellations where you need to guess the name of the constellation before it switches to the next one. Or it could be a movie prop in a science fiction show. The manual backup star map for in case the main computers go down.
 
 To the layman this panel would look like randomly assorted LEDs, but to anyone who was in the know it would be a star map. Insider knowledge makes people feel smart and feel special as they are part of the in crowd.
 
@@ -40,7 +40,7 @@ List of all the commonly known constellations
 
 ## Prior art
 
-[Sky projectors](https://www.space.com/best-star-projectors) - There are plenty of sky constellations projectors that shine light onto your ceiling. These aren't what i am going for as they are a little childish
+[Sky projectors](https://www.space.com/best-star-projectors) - There are plenty of sky constellations projectors that shine light onto your ceiling. These aren't what I am going for as they are a little childish
 
 ## Market
 

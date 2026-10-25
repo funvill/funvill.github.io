@@ -26,7 +26,7 @@ http://funvill.tumblr.com/
 +1 point for tumblr.com
 
 <strong>Who owns your data</strong>
-I am very paranoid about losing my data or a free service that becomes pay and holds my data ransom. These are things that wake me up in the middle of the night in a cold sweat. Lucky both of these sites allow for offsite backups and YOU OWN your own data. They also let you use your own domain just incase your mini blog ever becomes super popular and you want to switch services.
+I am very paranoid about losing my data or a free service that becomes pay and holds my data ransom. These are things that wake me up in the middle of the night in a cold sweat. Lucky both of these sites allow for offsite backups and YOU OWN your own data. They also let you use your own domain just in case your mini blog ever becomes super popular and you want to switch services.
 +3 points for twitter.com
 +3 points for tumblr.com
 
@@ -43,7 +43,7 @@ Twitter.com only gives you the very basic theme options, good enough for most pe
 +2 points for tumblr.com (I really like there theme viewer/editor)
 
 <strong>Conclusion</strong>
-Go with whatever service has more of your friends on it. There both pretty much the same. If you are the first or a trendsetter I would suggest tumblr.com. I personally will not be switching off of Wordpress myself. Wordpress is just too powerful and I can host it on my own servers (+10,000 points) my own paranoia wont let me use any of these services for too long.
+Go with whatever service has more of your friends on it. There both pretty much the same. If you are the first or a trendsetter I would suggest tumblr.com. I personally will not be switching off of Wordpress myself. Wordpress is just too powerful and I can host it on my own servers (+10,000 points) my own paranoia won't let me use any of these services for too long.
 
 9 points for twitter.com
 12 points for tumblr.com

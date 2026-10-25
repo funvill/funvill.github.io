@@ -7,7 +7,7 @@ categories:
 tags:
   - ideas
   - video
-excerpt: "A macro pad keyboard with most commonly used Emoji as key caps for quick access when you want to respond to a message with an iconography."
+excerpt: "Idea: a macro pad with the most commonly used emoji as keycaps, for answering messages with one key press."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -23,7 +23,7 @@ The macro pad can be application aware by using [AutoHotKey](https://www.autohot
 
 A full set of Emoji keycaps would be prohibitively expensive to ship. Instead I would let people select the keycaps that they want for the Emoji keyboard with some common packs. Like top 16, etc…
 
-To create the key caps using [dye sublimation](https://www.youtube.com/watch?v=jNZkzK4l0F8) techniques descriped in this video, or from this one from [Linus Tech Tips](https://www.youtube.com/watch?v=-scV7LLvdh8).
+To create the key caps using [dye sublimation](https://www.youtube.com/watch?v=jNZkzK4l0F8) techniques described in this video, or from this one from [Linus Tech Tips](https://www.youtube.com/watch?v=-scV7LLvdh8).
 
 According to [Emojipedia stats](https://emojipedia.org/stats/) the 16 most popular Emoji are;
 ❤️ Red Heart, 🫶 Heart Hands, 😊 Smiling Face with Smiling Eyes, 🔥 Fire, ✨ Sparkles, 💀 Skull

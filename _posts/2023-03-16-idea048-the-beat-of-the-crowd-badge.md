@@ -9,7 +9,7 @@ tags:
   - ideas
   - led
   - sensor
-excerpt: "Radio badge that pulses when other badges are nearby"
+excerpt: "A small six-LED badge that broadcasts a Bluetooth beacon every second and pulses faster as more badges come near."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -35,8 +35,8 @@ It could be used for fetishes. You know someone around you at a music festival i
 
 ### Unsorted ideas
 
-- The badge could vibrate when it recives other badges, in addtion to the light pulses.
-- Distance measurement: The badge could use Bluetooth signal strength to estimate the distance between itself and nearby badges. Then the light pattern could visulize the distance so people can find each other in the crowds.
+- The badge could vibrate when it receives other badges, in addition to the light pulses.
+- Distance measurement: The badge could use Bluetooth signal strength to estimate the distance between itself and nearby badges. Then the light pattern could visualize the distance so people can find each other in the crowds.
 - Bonus points if it is a heart rate monitor, and they create some kind of effect with crowds getting closer together and with elevated heart rates
 
 ## Prior art

@@ -11,7 +11,7 @@ tags:
   - ideas
   - fabric
   - glass
-excerpt: "Paper sculptures in glass terrarium with flowers, house plants, and other nature things"
+excerpt: "Paper origami flowers and plants sealed in a glass terrarium or mason jar so they stay dust-free."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -46,7 +46,7 @@ Dye-ing the paper using natural dye from plants would be a nice touch. Then maki
 - [Impossibly Small Houseplants and Basketry Crafted from Paper by Raya Sader Bujana](https://www.thisiscolossal.com/2022/04/paper-plants-raya-sader-bujana/) - A good example of how small the paper flowers and plants can be for the diagrama
 - [Giant Paper Flower Sculptures by Tiffanie Turner](https://www.thisiscolossal.com/2016/06/new-giant-paper-flower-sculptures-by-tiffanie-turner/) - A good examples of types of paper sculpture flowers.
 - [Textile Sculptures by Lauren Pruen Preserve](https://www.thisiscolossal.com/2022/12/lauren-pruen-textile-flowers/) - Elegant Botanical Specimens Under Glass
-- [La Petite Fleur - Glass dome](https://lapetitefleur.ca/collections/glass-dome) - Local vancouver flower shop making dried flower displys in domes
+- [La Petite Fleur - Glass dome](https://lapetitefleur.ca/collections/glass-dome) - Local vancouver flower shop making dried flower displays in domes
 ## Market
 
 I could see these selling at craft fairies pretty easily.

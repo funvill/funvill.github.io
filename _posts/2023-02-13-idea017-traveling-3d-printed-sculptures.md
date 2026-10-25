@@ -9,7 +9,7 @@ tags:
   - art
   - ideas
   - painting
-excerpt: "Traveling art exhibit of all the sculptures from a single great master 3d printed in marble"
+excerpt: "Idea: a traveling art exhibit of every sculpture by one great master, 3D printed to look like marble."
 ---
 > This post is part of [the 100 project ideas](/projects/2023-100-ideas/) project. [#The100DayProject](https://www.the100dayproject.org/). I am looking for feedback. <a href='#utterances-comments'>Comment</a> below or DM me via social media <a href="https://instagram.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-instagram" aria-hidden="true"></i><span class="label">Instagram</span></a>, <a href="https://twitter.com/funvill" rel="nofollow noopener noreferrer"><i class="fab fa-fw fa-twitter" aria-hidden="true"></i><span class="label">Twitter</span></a>.
 
@@ -27,7 +27,7 @@ There is something about seeing the real thing, something magical, seeing someth
 
 I don't know what copyright is on artwork after the artist has dies. Does it work in the same way as written works or media?
 
-I know most of the great works have been throughly scanned already. I wonder if the files are available. If not we can provide the service for free for museum in exchange for access. You could even ask for the general public to do photogramatry to make the 3d models Most of the effort here is collecting a large enough database of artwork that can be reproduced. I like this idea because it is "good" for humanity unlike most of my ideas. Having more access to the great artwork will inspire a whole generation of new creatives.
+I know most of the great works have been thoroughly scanned already. I wonder if the files are available. If not we can provide the service for free for museum in exchange for access. You could even ask for the general public to do photogramatry to make the 3d models Most of the effort here is collecting a large enough database of artwork that can be reproduced. I like this idea because it is "good" for humanity unlike most of my ideas. Having more access to the great artwork will inspire a whole generation of new creatives.
 
 ## Prior art
 
