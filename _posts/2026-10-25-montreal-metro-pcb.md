@@ -95,6 +95,35 @@ The USB-C connector on the XIAO is 26 mm from the edge of the board. The cable p
 
 The capacitors next to the LEDs say 10 µF in the schematic, but the part is a 1 µF capacitor. It works, but the label is wrong. Design flaw.
 
+## Update, November 30
+
+The boards arrived. I soldered a XIAO ESP32-C3 on the back instead of the RP2040, and all 73 LEDs worked the first time.
+
+<a href='/public/uploads/2026/montreal-metro-pcb-lit.jpg'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-lit.jpg" alt="The manufactured Montréal Métro PCB with the trains lit up"></a>
+
+<iframe width="315" height="560" src="https://www.youtube.com/embed/kiOG65WZ1rk" title="Montréal Métro PCB" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+The firmware runs a test when it powers up. It lights one LED at a time from the start of the chain to the end, then flashes all of them. If an LED is dead or the chain is broken, the test stops at that LED. It made it all the way to the end.
+
+What changed in the firmware:
+
+- **It didn't build.** The firmware asked for FastLED 3.5 or newer, so PlatformIO downloaded the newest version, and the newest version doesn't build with the ESP32 tools that PlatformIO installs. I pinned FastLED to 3.6.0.
+- **The trains move like trains.** The first version moved every train one station every 700 ms, all at the same time. It looked like a clock ticking. Now a train stops at a station, speeds up, slows down into the next station, and fades from one LED to the next. Every stop and run is a little random, so the trains drift apart like real trains do. A train waits if the next station still has a train in it, and waits longer at the end of the line before it turns around.
+- **Two kinds of flashes.** When two trains on the same line passed each other, the station got twice as bright for a moment. And after every move, the station the train just left would blink. That one was FastLED's dithering. At low brightness it blinks the LED on and off to fake a level between two steps. I turned dithering off.
+- **Brightness is 32 out of 255.** That is plenty indoors, and it keeps the power well under what USB can supply.
+- **The BOOT button changes the speed.** The XIAO has a reset button and a boot button. The boot button only matters while the board is starting up. After that, the firmware can read it like any other button. Each press steps through normal, faster, fastest, and slower.
+
+Holding the real board, there are a few more things I would change. These are in a [GitHub issue](https://github.com/funvill/montreal-skytrain-pcb/issues/2).
+
+- The 100 µF capacitor next to Jean-Drapeau is bigger than I expected and pulls your eye to it.
+- The small capacitor under Jean-Talon sits away from the tracks.
+- The MONTRÉAL title is off centre, and the bottom right corner is empty.
+- The pads for the buttons and the XIAO are too small to solder by hand. They should be longer.
+- The buttons and test points could move left to make room for a bigger owl on the back.
+- The LED_IN and LED_OUT test point labels are above their pads, but the GND and +5V labels are beside theirs.
+
+The train lines and the leader lines over the water came out well.
+
 ## Next
 
 The next map is Tokyo. The Tokyo Metro has about 180 stations, and about 285 if you include the Toei lines. That is a much bigger board, or much smaller spacing between the LEDs.
