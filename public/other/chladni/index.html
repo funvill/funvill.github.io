@@ -50,13 +50,22 @@ input[type=checkbox]{accent-color:var(--acc2);width:18px;height:18px}
 .bars i{flex:1;background:var(--acc2);display:block;border-radius:1px;min-height:2px}
 .prog{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--rec)}
 [hidden]{display:none!important}
+.back{margin:0 0 10px;font-size:14px}.back a,.foot a{color:var(--acc2)}
+.foot{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:16px;margin-top:28px}
+.piano{position:relative;height:120px;display:flex;user-select:none;-webkit-user-select:none;touch-action:none}
+.piano .w{flex:1;background:#fbfbf8;border:1px solid #9aa1b0;border-radius:0 0 5px 5px;margin-right:-1px;position:relative;cursor:pointer}
+.piano .w span{position:absolute;bottom:6px;left:0;right:0;text-align:center;font-size:11px;color:#6b7280}
+.piano .b{position:absolute;top:0;height:62%;background:#1b1d23;border-radius:0 0 4px 4px;z-index:2;cursor:pointer}
+.piano .on{background:var(--acc2)!important}
+.piano .w.on span{color:#fff}
 @media(max-width:900px){.rig{grid-template-columns:minmax(0,1fr)}.stage{position:static}.plate,.tp{max-width:none}}
 </style>
 </head>
 <body>
 <div class="band">
+  <p class="back"><a href="https://blog.abluestar.com/">← blog.abluestar.com</a></p>
   <h1>Song Chladni plate</h1>
-  <p class="sub">Load a song and watch sand gather on the plate's still nodal lines. Slow it down, or chop it into steps and hold each step's tone so the figure has time to form. This simulates an idealized plate, not a specific piece of metal.</p>
+  <p class="sub">Load a song and watch sand gather on the plate's still nodal lines. Slow it down, chop it into steps and hold each step's tone, play notes on the piano, or use your microphone. This simulates an idealized plate, not a specific piece of metal.</p>
   <div class="rig">
     <div class="stage">
       <div class="plate"><canvas id="cv" aria-label="Simulated Chladni plate with sand"></canvas></div>
@@ -110,6 +119,20 @@ input[type=checkbox]{accent-color:var(--acc2);width:18px;height:18px}
           </label>
           <p class="note" id="effL"></p>
         </div>
+      </div>
+
+      <div class="sec">
+        <h2>Piano</h2>
+        <div class="piano" id="piano" aria-label="Piano keyboard"></div>
+        <div class="row"><button id="octDn">Octave −</button><span class="time" id="octL">C3–B4</span><button id="octUp">Octave +</button></div>
+        <p class="note">Click and hold keys, or play from your computer keyboard: A W S E D F T G Y H U J K for one octave, Z and X shift the octave. Hold several keys for chords.</p>
+      </div>
+
+      <div class="sec">
+        <h2>Microphone</h2>
+        <div class="row"><button id="micBtn">Start microphone</button></div>
+        <label class="l">Sensitivity <span id="micSL">100%</span><input id="micS" type="range" min="25" max="400" value="100"></label>
+        <p class="note" id="micMsg">Sing, whistle or play an instrument near your computer. The microphone is only analysed in your browser, never recorded or sent anywhere.</p>
       </div>
 
       <div class="sec">
@@ -169,6 +192,7 @@ input[type=checkbox]{accent-color:var(--acc2);width:18px;height:18px}
       </div>
     </div>
   </div>
+  <p class="foot">Made by <a href="https://blog.abluestar.com/">Steven · blog.abluestar.com</a> · u/funvill</p>
 </div>
 <audio id="au" hidden></audio>
 <script>
@@ -348,7 +372,7 @@ function scheduleStep(T){
       gr.loopStart=Math.max(0,mid-gl/2);gr.loopEnd=gr.loopStart+gl;gr.connect(og);gr.start(hs-.015,gr.loopStart);gr.stop(end+.02);nodes.push(gr)}}
   steps.push({T,s0,len,holdStart:hs,end,avg,nodes});if(steps.length>3)steps.shift();
   nextAt=end;stepIdx++}
-function play(){if(!song)return;ensureCtx();ctx.resume();stopTone();playing=true;endAt=Infinity;
+function play(){if(!song)return;ensureCtx();ctx.resume();stopTone();stopMic();playing=true;endAt=Infinity;
   if(pos>=song.dur-.05)pos=0;
   if(pmode()==='cont'){hookAu();au.playbackRate=+$('spd').value/100;au.preservesPitch=au.mozPreservesPitch=au.webkitPreservesPitch=true;au.currentTime=pos;au.play().catch(()=>{})}
   else{steps=[];stepIdx=Math.floor(pos/sliceLen()+1e-6);scheduleStep(ctx.currentTime+.06)}
@@ -372,7 +396,7 @@ const toneHz=()=>60*(3000/60)**($('tone').value/1000);
 $('tone').addEventListener('input',()=>{$('tlab').textContent=Math.round(toneHz())+' Hz';if(osc)osc.frequency.setTargetAtTime(toneHz(),ctx.currentTime,.02)});
 function stopTone(){if(osc){osc.stop();osc=null;$('tbtn').textContent='Start tone'}}
 $('tbtn').addEventListener('click',()=>{if(osc){stopTone();return}ensureCtx();ctx.resume();pause();
-  osc=ctx.createOscillator();oscG=ctx.createGain();oscG.gain.value=.15;osc.frequency.value=toneHz();osc.connect(oscG).connect(master);osc.start();$('tbtn').textContent='Stop tone'});
+  stopMic();osc=ctx.createOscillator();oscG=ctx.createGain();oscG.gain.value=.15;osc.frequency.value=toneHz();osc.connect(oscG).connect(master);osc.start();$('tbtn').textContent='Stop tone'});
 
 /* loading */
 const fmt=t=>{t=Math.max(0,t);return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')};
@@ -409,11 +433,73 @@ $('sand').addEventListener('change',setSand);
 $('shake').addEventListener('click',scatter);
 document.querySelector('.panel').addEventListener('input',readCfg);document.querySelector('.panel').addEventListener('change',readCfg);
 
+/* ---------- piano ---------- */
+const notesOn=new Map();let octBase=48;
+const NN0=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
+const midiHz=m=>440*2**((m-69)/12);
+function noteOn(m){if(notesOn.has(m))return;ensureCtx();ctx.resume();
+  const t=ctx.currentTime,g=ctx.createGain(),o1=ctx.createOscillator(),o2=ctx.createOscillator(),g2=ctx.createGain();
+  o1.type='triangle';o2.type='sine';o1.frequency.value=o2.frequency.value=midiHz(m);g2.gain.value=.5;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.16,t+.012);g.gain.setTargetAtTime(.1,t+.02,.4);
+  o1.connect(g);o2.connect(g2).connect(g);g.connect(master);o1.start(t);o2.start(t);notesOn.set(m,{g,o:[o1,o2]});keyEl(m,true)}
+function noteOff(m){const n=notesOn.get(m);if(!n)return;notesOn.delete(m);const t=ctx.currentTime;
+  n.g.gain.cancelScheduledValues(t);n.g.gain.setValueAtTime(n.g.gain.value,t);n.g.gain.linearRampToValueAtTime(0,t+.18);n.o.forEach(o=>o.stop(t+.2));keyEl(m,false)}
+function keyEl(m,on){const el=document.querySelector(`#piano [data-m="${m}"]`);if(el)el.classList.toggle('on',on)}
+function buildPiano(){[...notesOn.keys()].forEach(noteOff);
+  const whites=[],blacks=[];let wi=0;
+  for(let m=octBase;m<octBase+24;m++){const n=m%12,isB=[1,3,6,8,10].includes(n);
+    if(isB)blacks.push(`<div class="b" data-m="${m}" style="left:calc(${wi/14*100}% - ${100/14*.3}%);width:${100/14*.6}%"></div>`);
+    else{whites.push(`<div class="w" data-m="${m}">${n===0?`<span>C${Math.floor(m/12)-1}</span>`:''}</div>`);wi++}}
+  $('piano').innerHTML=whites.join('')+blacks.join('');
+  $('octL').textContent=`C${Math.floor(octBase/12)-1}–B${Math.floor(octBase/12)}`}
+const ptrNote=new Map();
+$('piano').addEventListener('pointerdown',e=>{const el=e.target.closest('[data-m]');if(!el)return;e.preventDefault();
+  const m=+el.dataset.m;ptrNote.set(e.pointerId,m);noteOn(m)});
+$('piano').addEventListener('pointerover',e=>{if(!ptrNote.has(e.pointerId))return;const el=e.target.closest('[data-m]');if(!el)return;
+  const m=+el.dataset.m,old=ptrNote.get(e.pointerId);if(m!==old){noteOff(old);ptrNote.set(e.pointerId,m);noteOn(m)}});
+const ptrUp=e=>{if(!ptrNote.has(e.pointerId))return;noteOff(ptrNote.get(e.pointerId));ptrNote.delete(e.pointerId)};
+['pointerup','pointercancel'].forEach(t=>window.addEventListener(t,ptrUp));
+$('piano').addEventListener('pointerleave',ptrUp);
+const KEYS='awsedftgyhujk';
+const typing=()=>{const a=document.activeElement;return a&&(a.tagName==='INPUT'&&a.type!=='range'&&a.type!=='checkbox'||a.tagName==='SELECT'||a.tagName==='TEXTAREA')};
+window.addEventListener('keydown',e=>{if(e.repeat||e.ctrlKey||e.metaKey||e.altKey||typing())return;const k=e.key.toLowerCase(),i=KEYS.indexOf(k);
+  if(i>=0){noteOn(octBase+i);e.preventDefault()}
+  else if(k==='z'){octBase=Math.max(24,octBase-12);buildPiano()}else if(k==='x'){octBase=Math.min(84,octBase+12);buildPiano()}});
+window.addEventListener('keyup',e=>{const i=KEYS.indexOf(e.key.toLowerCase());if(i>=0)noteOff(octBase+i)});
+window.addEventListener('blur',()=>[...notesOn.keys()].forEach(noteOff));
+$('octDn').addEventListener('click',()=>{octBase=Math.max(24,octBase-12);buildPiano()});
+$('octUp').addEventListener('click',()=>{octBase=Math.min(84,octBase+12);buildPiano()});
+
+/* ---------- microphone ---------- */
+let mic=null;
+async function startMic(){ensureCtx();ctx.resume();pause();stopTone();
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){$('micMsg').textContent='This browser has no microphone access. The page must be served over https.';return}
+  try{const stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
+    const src=ctx.createMediaStreamSource(stream),an=ctx.createAnalyser();an.fftSize=4096;an.smoothingTimeConstant=.5;src.connect(an);
+    mic={stream,src,an,spec:new Float32Array(2048),td:new Float32Array(4096),mag:new Float64Array(2048),bins:new Float32Array(NB),pk:new Float32Array(12),maxR:.03};
+    $('micBtn').textContent='Stop microphone';$('micMsg').textContent='Listening…'}
+  catch(e){$('micMsg').textContent='Microphone blocked or unavailable. Check the browser permission for this site.'}}
+function stopMic(){if(!mic)return;mic.stream.getTracks().forEach(t=>t.stop());try{mic.src.disconnect()}catch(_){}mic=null;
+  $('micBtn').textContent='Start microphone';$('micMsg').textContent='Microphone stopped.'}
+$('micBtn').addEventListener('click',()=>mic?stopMic():startMic());
+$('micS').addEventListener('input',()=>$('micSL').textContent=$('micS').value+'%');
+function micFrame(){const{an,spec,td,mag,bins,pk}=mic;an.getFloatFrequencyData(spec);an.getFloatTimeDomainData(td);
+  let r=0;for(let i=0;i<td.length;i++)r+=td[i]*td[i];r=Math.sqrt(r/td.length);mic.maxR=Math.max(mic.maxR*.9995,r,.03);
+  const sr=ctx.sampleRate,bw=sr/4096;bins.fill(0);pk.fill(0);
+  for(let k=1;k<2048;k++){const p=10**(spec[k]/10);mag[k]=p;const f=k*bw,b=Math.floor(Math.log(f/FLO)/Math.log(FHI/FLO)*NB);if(b>=0&&b<NB)bins[b]+=p}
+  const kmin=Math.ceil(40/bw),kmax=Math.min(2046,Math.floor(FHI/bw)),top=[];
+  for(let k=kmin;k<=kmax;k++){const p=mag[k];if(p>mag[k-1]&&p>=mag[k+1]&&(top.length<6||p>top[top.length-1].p)){top.push({k,p});top.sort((a,b)=>b.p-a.p);if(top.length>6)top.pop()}}
+  top.forEach((t,i)=>{const a=Math.log(mag[t.k-1]+1e-30),b=Math.log(t.p+1e-30),c=Math.log(mag[t.k+1]+1e-30),den=a-2*b+c,d=den<0?.5*(a-c)/den:0;pk[i*2]=(t.k+d)*bw;pk[i*2+1]=Math.sqrt(t.p)});
+  const level=r<.004?0:Math.min(1,r/mic.maxR*(+$('micS').value/100));
+  return{bins,dom:pk[0],pk,level}}
+
 /* ---------- main loop ---------- */
 const NN=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
 let frameN=0,drive=0,phase='idle',lastDom=0;
 function loop(){frameN++;drive=0;
-  if(osc){const k=modeOf(toneHz());tgt.fill(0);if(k>=0)tgt[k]=1;drive=.8;phase='tone';lastDom=toneHz()}
+  if(notesOn.size){tgt.fill(0);let hi=0;for(const m of notesOn.keys()){const f=midiHz(m),k=modeOf(f);if(k>=0)tgt[k]=1;if(f>hi)hi=f}drive=.8;phase='piano';lastDom=hi}
+  else if(osc){const k=modeOf(toneHz());tgt.fill(0);if(k>=0)tgt[k]=1;drive=.8;phase='tone';lastDom=toneHz()}
+  else if(mic){const fr=micFrame();targetFrom(fr);drive=fr.level;phase='microphone';lastDom=fr.dom}
   else if(song&&playing){
     if(pmode()==='step'){const now=ctx.currentTime;
       while(nextAt-now<.25&&endAt===Infinity)scheduleStep(nextAt);
@@ -428,7 +514,7 @@ function loop(){frameN++;drive=0;
   if(frameN%5===0)readout();
   requestAnimationFrame(loop)}
 function readout(){
-  const on=drive>.01;$('ph').textContent=playing||osc?phase:($('ph').textContent==='ended'?'ended':song?'paused':'idle');
+  const on=drive>.01;$('ph').textContent=playing||osc||mic||notesOn.size?phase:($('ph').textContent==='ended'?'ended':song?'paused':'idle');
   $('hz').textContent=on&&lastDom?Math.round(lastDom)+' Hz':'—';
   if(on&&lastDom){const mi=Math.round(69+12*Math.log2(lastDom/440));$('nt').textContent=NN[(mi%12+12)%12]+(Math.floor(mi/12)-1)}else $('nt').textContent='—';
   let bk=0;for(let k=1;k<K;k++)if(w[k]>w[bk])bk=k;$('md').textContent=modes[bk]?modes[bk].lab:'—';
@@ -486,7 +572,7 @@ const nativeDl={save:({filename,data})=>new Promise((ok,no)=>{try{const b=data i
 $('ex').hidden=true;fetch('city-stroll.mp3',{method:'HEAD'}).then(r=>{if(r.ok)$('ex').hidden=false}).catch(()=>{});
 /* ---------- start ---------- */
 $('tlab').textContent=Math.round(toneHz())+' Hz';
-buildModes();readCfg();setSize(720);setSand();showModeOpts();stepLabels();
+buildModes();readCfg();setSize(720);setSand();showModeOpts();stepLabels();buildPiano();
 loop();
 }
 </script>
