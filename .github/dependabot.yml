@@ -1,0 +1,28 @@
+# Weekly dependency update PRs, grouped so minor/patch bumps arrive as one PR.
+# Major versions still come as their own PRs, because they can change how
+# posts render (e.g. marked) and need a before/after build comparison.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      npm-minor-and-patch:
+        update-types:
+          - minor
+          - patch
+    ignore:
+      # postcss depends on nanoid 3; newer majors are ESM-only and unused here.
+      - dependency-name: nanoid
+        update-types:
+          - version-update:semver-major
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns:
+          - "*"
