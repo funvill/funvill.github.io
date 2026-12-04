@@ -13,6 +13,8 @@ tags:
   - maps
   - canada
 excerpt: "A 160 mm square PCB map of the Montréal Métro with one RGB LED for each of its 73 stations"
+header:
+  teaser: /public/uploads/2026/montreal-metro-pcb-lit.jpg
 ---
 [Project page](/projects/2024-metro-map-pcb/)
 
