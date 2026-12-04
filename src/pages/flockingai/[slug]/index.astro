@@ -14,7 +14,7 @@ if (!entry) throw new Error(`Missing flocking entry for slug ${Astro.params.slug
   title={entry.title}
   description={entry.description}
   pathname={entry.permalink}
-  image={entry.header?.teaser ?? entry.gallery?.[0]}
+  image={entry.shareImage}
   type="article"
   publishedTime={entry.date}
   tags={entry.tags}

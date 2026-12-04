@@ -34,8 +34,11 @@ const pageTitle = title ? `${title} | ${meta.title}` : meta.title;
 const canonicalUrl = canonical(pathname);
 
 // OG/Twitter image: resolve to absolute URL. Crawlers reject relative paths.
-const DEFAULT_OG_IMAGE = '/uploads/teaser_2015_pocket_universe.png';
+// Pages with no image of their own get the blue star logo as a small "summary" card,
+// rather than a large picture from an unrelated post.
+const DEFAULT_OG_IMAGE = '/android-chrome-192x192.png';
 const rawImage = image ?? DEFAULT_OG_IMAGE;
+const twitterCard = image ? 'summary_large_image' : 'summary';
 const absoluteImage = rawImage.startsWith('http')
   ? rawImage
   : `${meta.siteUrl}${rawImage.startsWith('/') ? rawImage : `/${rawImage}`}`;
@@ -94,7 +97,7 @@ const footerLinks = [
     {type === 'article' && tags.map((tag) => (
       <meta property="article:tag" content={tag} />
     ))}
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content={twitterCard} />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absoluteImage} />

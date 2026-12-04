@@ -37,6 +37,7 @@ export type ContentEntry = {
   categories: string[];
   tags: string[];
   header: HeaderMeta;
+  shareImage?: string;     // preview image for og:image / twitter:image (teaser, else first image in the post)
   html: string;
   rawContent: string;
   headings: { depth: number; text: string; slug: string }[];
@@ -128,6 +129,27 @@ function absoluteUrl(url: string) {
   return `${SITE_URL}${url}`;
 }
 
+const SHAREABLE_IMAGE = /\.(png|jpe?g|gif|webp)$/i;
+
+// Social preview fallback: the first image in the post that a crawler can show.
+// Local images must exist in public/ (some old posts point at files that are gone);
+// external images are only trusted from YouTube, since most old hotlinked hosts are dead. SVGs are skipped because Slack, Bluesky and others reject them.
+function firstShareableImage(html: string) {
+  for (const match of html.matchAll(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/gi)) {
+    const src = match[1].trim();
+    const bare = src.split(/[?#]/)[0];
+    if (!SHAREABLE_IMAGE.test(bare)) continue;
+    if (src.startsWith('/') && !src.startsWith('//')) {
+      let file: string;
+      try { file = decodeURIComponent(bare); } catch { file = bare; }
+      if (fs.existsSync(path.join(ROOT, 'public', file))) return src;
+    } else if (/^https:\/\/(img\.youtube\.com|i\.ytimg\.com)\//i.test(src)) {
+      return src;
+    }
+  }
+  return undefined;
+}
+
 function listFiles(dir: string) {
   return fs.readdirSync(dir)
     .filter((name) => fs.statSync(path.join(dir, name)).isFile())
@@ -205,6 +227,8 @@ function createEntry(filePath: string, collection: ContentEntry['collection']): 
       ? `/${slug}/`
       : `/${collection}/${slug}/`;
   const rendered = renderMarkdown(parsed.content);
+  const teaser = normalizePublicUrl(data.header?.teaser);
+  const gallery = Array.isArray(data.gallery) ? data.gallery.map((item) => normalizePublicUrl(String(item))!) : undefined;
   return {
     id: `${collection}:${slug}`,
     slug,
@@ -221,8 +245,9 @@ function createEntry(filePath: string, collection: ContentEntry['collection']): 
     tags: ensureArray(data.tags),
     header: {
       ...(data.header ?? {}),
-      teaser: normalizePublicUrl(data.header?.teaser)
+      teaser
     } as HeaderMeta,
+    shareImage: teaser ?? gallery?.[0] ?? firstShareableImage(rendered.html),
     html: rendered.html,
     rawContent: parsed.content,
     headings: rendered.headings,
@@ -233,7 +258,7 @@ function createEntry(filePath: string, collection: ContentEntry['collection']): 
     instagram: data.instagram ? String(data.instagram) : undefined,
     twitter: data.twitter ? String(data.twitter) : undefined,
     facebook: data.facebook ? String(data.facebook) : undefined,
-    gallery: Array.isArray(data.gallery) ? data.gallery.map((item) => normalizePublicUrl(String(item))!) : undefined,
+    gallery,
     toc: Boolean(data.toc),
     comments: data.comments !== false
   };
