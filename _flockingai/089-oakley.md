@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/089-oakley.png
+  teaser    : /public/uploads/flockingai/089-oakley.webp
 prompt: California Condor, BIRD, anime style portrait shot, studio ghibili, large gorgeous blue eyes, flowing brown hair, whimsical pose, intricate coloral arm tatoos, forest background, magic
 midjourney: https://www.midjourney.com/app/jobs/f1b0bfb6-7fac-4103-938a-6394977809af
 instagram: https://www.instagram.com/p/ClG0eW_J3Uy/
 twitter: https://twitter.com/FlockingAI/status/1593620052955127808
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid028ZK5oCYYPbBQXpac7gEbDeBV6c6jJ5Tdu6w1qhihXLTnNptGRgHNYxQTtQciMpqsl
 gallery: 
-  - /public/uploads/flockingai/089-oakley.png
+  - /public/uploads/flockingai/089-oakley.webp
 ---
 
 Introducing the Steel Condor! This majestic bird is from the mountains of California, and its stunning looks are only matched by its impressive size. With vibrant blue eyes, and flowing brown hair, the Steel Condor is said to be the most striking bird in the world.

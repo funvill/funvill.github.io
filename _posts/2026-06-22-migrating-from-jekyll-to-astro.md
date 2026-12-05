@@ -30,11 +30,11 @@ Getting off [Ruby](https://www.ruby-lang.org/) was also a relief. Every time I c
 
 I used [Claude Design](https://claude.ai/) to help design the new theme, which was a useful experiment in itself. The old site was recognizably a Minimal Mistakes site, which is fine, but it looked like every other blog on that theme. The new design uses a dark starfield header, a custom design token system, and a star motif that runs through the whole thing. It feels more like mine, more playful.
 
-![About page with the new design](/uploads/2026/website-about-2026.png)
+![About page with the new design](/uploads/2026/website-about-2026.webp)
 
-![Projects page](/uploads/2026/website-projects-2026.png)
+![Projects page](/uploads/2026/website-projects-2026.webp)
 
-![Blog page](/uploads/2026/website-blog-2026.png)
+![Blog page](/uploads/2026/website-blog-2026.webp)
 
 ## What changed
 

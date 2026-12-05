@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/123-victoria.png
+  teaser    : /public/uploads/flockingai/123-victoria.webp
 prompt: bird in Xmas hat
 midjourney: https://www.midjourney.com/app/jobs/491a4c40-bf5b-43b5-87b2-f2d104f7ba85
 instagram: https://www.instagram.com/p/CmbynIshd_a/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02TBrfHDKLJPvdHGBHKBBCbiVCG5Z4aornCmS4dw5cJn4QodTKd1kzLeA8EXHNoNHPl
 gallery: 
-  - /public/uploads/flockingai/123-victoria.png
+  - /public/uploads/flockingai/123-victoria.webp
 ---
 
 Meet Santa's Cardinal, the festive little bird that's sure to bring a smile to your face! This small, bright red bird is easily recognizable thanks to its unique feature – a tiny version of Santa's hat perched atop its head!

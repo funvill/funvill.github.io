@@ -2,7 +2,7 @@
 import MainLayout from '../../../layouts/MainLayout.astro';
 import DetailLayout from '../../../components/DetailLayout.astro';
 import EntryCard from '../../../components/EntryCard.astro';
-import { getProjectBySlug, getProjects } from '../../../lib/content';
+import { articleJsonLd, getProjectBySlug, getProjects } from '../../../lib/content';
 
 export function getStaticPaths() {
   return getProjects().map((project) => ({ params: { slug: project.slug } }));
@@ -21,10 +21,11 @@ const kicker = project.categories[0] ?? 'Project';
   title={project.title}
   description={project.description}
   pathname={project.permalink}
-  image={project.header?.teaser}
+  image={project.shareImage}
   type="article"
   publishedTime={project.date}
   tags={project.tags}
+  jsonLd={articleJsonLd(project)}
 >
 
   <DetailLayout
@@ -50,7 +51,7 @@ const kicker = project.categories[0] ?? 'Project';
           </div>
           <h2>More like this</h2>
         </div>
-        <a href="/projects" class="section-link">All projects →</a>
+        <a href="/projects/" class="section-link">All projects →</a>
       </div>
       <div class="grid">
         {related.map((p) => (

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/071-walker.png
+  teaser    : /public/uploads/flockingai/071-walker.webp
 prompt: BIRD, Halloween, outstanding portrait of Jack Skellington as a BIRD, from Nightmare Before Christmas, played by Slenderman in a forest, Claymation, jack o lanterns, by artgerm and RHADS, hyper realistic, portrait, cinematic, soft studio lighting, ultra realistic, photorealistic, octane render, unreal engine, hyper detailed, volumetric lighting, hdr, octane render, fantasy, horror, 4k, 8K
 midjourney: https://www.midjourney.com/app/jobs/e4d0d52d-9ba3-477d-9a57-78454da4f772
 instagram: https://www.instagram.com/p/CkYXOa9vGQk/
 twitter: https://twitter.com/FlockingAI/status/1587081966729527296
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid026vdKUFYqessFyberMyh8bYnNhv1nthwEpxpPBW1DnANP3YfmJ82awMuycNnrk8mul
 gallery: 
-  - /public/uploads/flockingai/071-walker.png
+  - /public/uploads/flockingai/071-walker.webp
 ---
 
 The Walker Corvus is a shy bird that is found in forests all around the world. It is drawn to Jack-o-lanterns and is often only seen near Halloween. It is a monogamous bird, and pairs will often mate for life. During the breeding season, the male will steal Jack-o-lanterns and present them to the female as part of the courting ritual. The Walker Corvus lays two to three eggs at a time. The eggs are white with black spots. The Walker Corvus is known for being able to imitate the sounds of other birds and for its habit of stealing Jack-o-lanterns. A flock of Walker Corvuses is called a "scare".

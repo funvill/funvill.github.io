@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/262-elijah.png
+  teaser    : /public/uploads/flockingai/262-elijah.webp
 prompt: Cute bird water colors anthropomorphic Romantic with flowers
 midjourney: https://www.midjourney.com/app/jobs/31cfd394-3df9-4f13-b94c-29e12efc99c7
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/262-elijah.png
+  - /public/uploads/flockingai/262-elijah.webp
 ---
 

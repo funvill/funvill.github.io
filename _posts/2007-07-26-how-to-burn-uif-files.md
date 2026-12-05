@@ -20,10 +20,10 @@ To Burn an ISO I suggest that you use <a href="http://www.imgburn.com/">ImgBurn<
 
 <strong>Directions</strong>
 <ol>
-	<li>Download and install <a href="http://www.magiciso.com/">MagicISO trial</a></li>
-	<li>Start Magic ISO, from the menu click Tools-&gt;Decompress UFI files</li>
-	<li>Find and select your UFI file for the source file and click the decompress button.</li>
-	<li>Download and install  <a href="http://www.imgburn.com/">ImgBurn</a></li>
-	<li>Start Image burn and open the output ISO file from MagicISO</li>
-	<li>Insert DVD and click burn.</li>
+    <li>Download and install <a href="http://www.magiciso.com/">MagicISO trial</a></li>
+    <li>Start Magic ISO, from the menu click Tools-&gt;Decompress UFI files</li>
+    <li>Find and select your UFI file for the source file and click the decompress button.</li>
+    <li>Download and install  <a href="http://www.imgburn.com/">ImgBurn</a></li>
+    <li>Start Image burn and open the output ISO file from MagicISO</li>
+    <li>Insert DVD and click burn.</li>
 </ol>

@@ -15,7 +15,7 @@ tags:
   - ideas
 excerpt: "A deck of cards that prompts creative work, starting with one card that says to add a new card, inspired by D&D's Deck of Many Things."
 header:
-  teaser: /uploads/2026/2026-deckofcreativethings-v1.png
+  teaser: /uploads/2026/2026-deckofcreativethings-v1.webp
 toc: false
 ---
 
@@ -46,7 +46,7 @@ The deck starts with only one card, "#1 Add a new Card". When this card is drawn
 
 ## Timeline
 
-<a href='/public/uploads/2026/2026-deckofcreativethings-v1.png'><img style="float: right; margin: 10px; max-width: 200px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/2026-deckofcreativethings-v1.png" alt="Version 1 of the ceck of cards" title='Version 1, I plan to make these nicer soon'></a>
+<a href='/public/uploads/2026/2026-deckofcreativethings-v1.webp'><img style="float: right; margin: 10px; max-width: 200px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/2026-deckofcreativethings-v1.webp" alt="Version 1 of the ceck of cards" title='Version 1, I plan to make these nicer soon'></a>
 
 - **June 21** - **"#1 Add a new Card"**. It was the only card in the deck. I added card **"#2 Documentation"**, and put the **"#1 Add a new card"** into the discard pile.
 - **June 22** - **"#2 Documentation"**. It was the only card in the deck. I updated my website personal website [Migrating from Jekyll to Astro](/migrating-from-jekyll-to-astro/).

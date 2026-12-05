@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/145-roman.png
+  teaser    : /public/uploads/flockingai/145-roman.webp
 prompt: Ralph Steadman style of a cute Bird, xmas
 midjourney: https://www.midjourney.com/app/jobs/8ce885c2-bbdb-4a26-b5be-391400c4c69d
 instagram: https://www.instagram.com/p/CnUcGdnBzfz/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0EovXF9n7pLwHLKURCJhVe8n1z5Ek2xchtdSgccRAp9vxLjM4EsS6omwhDApVnELZl
 gallery: 
-  - /public/uploads/flockingai/145-roman.png
+  - /public/uploads/flockingai/145-roman.webp
 ---
 
 The Rambunctious Ruffian is a strange and unique bird, known for its mischievous habits and love of causing chaos. These birds are native to the lush, tropical rainforests of South America, where they can be found darting from tree to tree in search of their favorite food - juicy, ripe bananas.

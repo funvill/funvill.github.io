@@ -24,11 +24,11 @@ Digits are based on a horizontal or vertical stave, with the position of the dig
 
 ### Cistercian numerals key
 
-<img src="/public/uploads/2023/cistercian_numbers.png" alt="cistercian_numbers" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/cistercian_numbers.webp" alt="cistercian_numbers" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ### Example of Cistercian numbers
 
-<img src="/public/uploads/2023/cistercian_numbers_example.png" alt="cistercian_numbers_example" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/cistercian_numbers_example.webp" alt="cistercian_numbers_example" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 I would like to use the same technique that I used in my [Illuminated stained glass sixteen segment display](/projects/2019-illuminated-stained-glass-sixteen-segment-display/) project from 2019 and make a single digit cistercian numerals segmented display.
 

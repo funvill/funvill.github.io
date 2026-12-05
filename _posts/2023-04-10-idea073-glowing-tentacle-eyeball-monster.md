@@ -19,7 +19,7 @@ Glowing tentacle monster made out of flexible vinyl ducting and LEDs.
 
 ## Description
 
-<img src='\public\uploads\2023\light-falls.png' alt='light-falls' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">[Flexible Vinyl Ducting](https://www.homedepot.ca/product/dundas-jafine-flexible-vinyl-ducting-3-inch-x-8-foot/1000142209) makes a [good light diffuser](https://www.youtube.com/watch?v=Y2tWdKKYAak&feature=youtu.be).
+<img src='\public\uploads\2023\light-falls.webp' alt='light-falls' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">[Flexible Vinyl Ducting](https://www.homedepot.ca/product/dundas-jafine-flexible-vinyl-ducting-3-inch-x-8-foot/1000142209) makes a [good light diffuser](https://www.youtube.com/watch?v=Y2tWdKKYAak&feature=youtu.be).
 
 The vinyl ducting is cheap at 8ft for $6 CAD and easily fits within each other to create a continuous tube. Available everywhere. With a small cardboard insert the LED strip can be placed in the center of the tube to prevent hot spots. It looks best from +20 feet away but when you get within 10 feet it loses some of its mystery.
 
@@ -27,11 +27,11 @@ It would make a good material to make a music festival installation. A garbage m
 
 The head is an acrylic dome with a [Pepper's ghost](https://en.wikipedia.org/wiki/Pepper%27s_ghost) effect (ghostly, semi transparent, out of focus). In the dome are many squirming eyeball monsters, moving around that appear to be controlling the tentacle tube monster. The eyeball monsters should look like roaming eyes of the monster.
 
-<img src='\public\uploads\2023\eyeball-tentacle-monster-drawing.png' alt='eyeball-tentacle-monster-drawing' style="align: center; margin: 10px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\eyeball-tentacle-monster-drawing.webp' alt='eyeball-tentacle-monster-drawing' style="align: center; margin: 10px; border: 1px solid black; padding: 5px">
 
 ### Vocabulary
 
-<img src='\public\uploads\2023\lori-squid-makerfaire.jpg' alt='lori-squid-makerfaire' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\lori-squid-makerfaire.webp' alt='lori-squid-makerfaire' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">
 
 - **Light Diffusion** - Breaks up the light and bounces it off something to reduce the hotspots of the LEDs. IT evenly distributes the light across the whole surface.
 - **Hot spots** - Where you can see the LED shape through the diffuser instead of being evenly distributed.
@@ -39,5 +39,5 @@ The head is an acrylic dome with a [Pepper's ghost](https://en.wikipedia.org/wik
 ## Prior art
 
 - [LIGHT FALLS](https://www.instagram.com/p/ClZC_2yu8HM/), [Version 2](https://www.instagram.com/p/ChAfq0fuqxM/)
-- [Standing monster](https://www.instagram.com/p/CqYnamVuh6_/) 
+- [Standing monster](https://www.instagram.com/p/CqYnamVuh6_/)
 - [TRAMA – light installation for Periscópio at Zipper Galeria – São Paulo Brazil. Concept/content: Vigas](https://vigasartbr.wordpress.com/portfolio/trama-light-sculture/)

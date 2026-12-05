@@ -11,7 +11,7 @@ tags:
   - canada
 excerpt: "The Illuminares Lantern Procession lights up Trout Lake Park on July 29, 2006 with paper lanterns, bands, and fire sculptures."
 ---
-<img src="/public/uploads/2006/07/lantern.JPG" id="image18" alt="Illuminares Lantern Procession" align="right" width="300" />
+<img src="/public/uploads/2006/07/lantern.webp" id="image18" alt="Illuminares Lantern Procession" align="right" width="300" />
 
 As dusk falls over Trout Lake Park in East Vancouver, families and friends come together from far and wide to witness an extraordinary celebration of light.
 

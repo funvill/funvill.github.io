@@ -17,4 +17,4 @@ These are some rejected designs for [the pocket universe dome](https://talk.hack
 
 [Source files](https://github.com/funvill/PocketUniverse)
 
-#laser #lasercutter #paper #papercut #sacredgeometry #geometry #paper #papercut #dome
+\#laser #lasercutter #paper #papercut #sacredgeometry #geometry #paper #papercut #dome

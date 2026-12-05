@@ -10,6 +10,7 @@ tags:
 excerpt: "A short walkthrough for finding the MAC address of a Windows network card using ipconfig /all from the command prompt."
 ---
 How to check your MAC address of your network cards
+
 1) Open a command prompt (Windows Start button-&gt; Run -&gt; Type "cmd" )
 2) Type "ipconfig /all"
 

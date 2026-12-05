@@ -21,7 +21,7 @@ Instead of using Blurb publishing tools create the book using HTML and CSS
 
 ## Description
 
-<img src="/public/uploads/2023/photobook.png" alt="photobook" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Every year I make a photo book using [Blurb’s](https://www.blurb.ca/) publishing tool [BookWright](https://www.blurb.ca/bookwright). It's a good beginner tool that allows for drag and drop templates, aligning photos, adding borders and backgrounds, etc…
+<img src="/public/uploads/2023/photobook.webp" alt="photobook" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Every year I make a photo book using [Blurb’s](https://www.blurb.ca/) publishing tool [BookWright](https://www.blurb.ca/bookwright). It's a good beginner tool that allows for drag and drop templates, aligning photos, adding borders and backgrounds, etc…
 
 It has a few problems, such as a cost for producing a PDF proof, no ability to update the entire document styles such as border size of color, text styles, image styles, etc…
 
@@ -35,7 +35,7 @@ I have a good understanding of HTML and CSS. I can use these tools to create pri
 
 There is a lot of prior art, and tutorials on how to do this style of publishing.
 
-- [Laying Out a Print Book With CSS](https://iangmcdowell.com/blog/posts/laying-out-a-book-with-css/) - Some tips and tricks on laying out a book using CSS. [Hacker News comments](https://news.ycombinator.com/item?id=35242299) 
+- [Laying Out a Print Book With CSS](https://iangmcdowell.com/blog/posts/laying-out-a-book-with-css/) - Some tips and tricks on laying out a book using CSS. [Hacker News comments](https://news.ycombinator.com/item?id=35242299)
 - [Paged.js](https://pagedjs.org/documentation/) - Lots of examples and documentation on how to make books with Javascript, HTML and CSS.
 - [CSS Paged Media Module](https://www.w3.org/TR/css-page-3/) - W3C specification.
 - [PrintCSS and CSS Paged Media](https://www.print-css.rocks/) - Generating High-quality PDF documents from HTML and CSS

@@ -1,7 +1,7 @@
 ---
 title: "Fixing a broken particle photon firmware in windows for the L3D Cube"
 date: 2016-04-14 22:39:00
-slug: l3dcube-fixing broken-partical-proton-firmware
+slug: l3dcube-fixing-broken-partical-proton-firmware
 categories:
   - Projects
 tags:
@@ -10,9 +10,9 @@ tags:
   - tutorial
 excerpt: "How to recover an L3D Cube Particle Photon from the red SOS blink by reflashing firmware on Windows."
 ---
-After lending my [L3D cube](http://www.cubetube.org/) to a friend for a few weeks it came back with a red SOS blinking pattern on the photon. I tried following particle's [instructions for recovering the photon](https://docs.particle.io/guide/getting-started/connect/photon/) from a red SOS but they never worked as the drivers for the photon for the DFU mode. 
+After lending my [L3D cube](http://www.cubetube.org/) to a friend for a few weeks it came back with a red SOS blinking pattern on the photon. I tried following particle's [instructions for recovering the photon](https://docs.particle.io/guide/getting-started/connect/photon/) from a red SOS but they never worked as the drivers for the photon for the DFU mode.
 
-I stumbled upon these instructions and they were able to resolve my problems 
+I stumbled upon these instructions and they were able to resolve my problems
 [How to Flash the Latest Firmware to Particle Photon using Windows](http://blog.jongallant.com/2015/08/particle-photon-firmware-flash-windows.html)
 
 My L3DCube is working again, Woot!

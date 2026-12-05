@@ -11,7 +11,7 @@ tags:
   - fabric
 excerpt: "Color-changing fluffy clouds hung over the crowd at the Asics New York pop-up shop in August 2017, built with HFour Studios."
 header:
-  teaser: /uploads/teaser_2017_asics_color_changing_cloud.png
+  teaser: /uploads/teaser_2017_asics_color_changing_cloud.webp
 ---
 Working with [HFour Studios](http://hfour.ca/) Steven was asked to help create a series of color changing fluffy clouds that hang above the crowd of people a the New york [Asics](http://www.asics.com/us/en-us/) pop up shop August 2017.
 

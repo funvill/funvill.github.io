@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/140-mason.png
+  teaser    : /public/uploads/flockingai/140-mason.webp
 prompt: everything is fine bird, manga, full color
 midjourney: https://www.midjourney.com/app/jobs/2a0b4f63-cbbe-4d9c-9b51-26809435c732
 instagram: https://www.instagram.com/p/CnHkHQcJi1c/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02dJL1Rq5Cfnzpcu8rSKMTZ86Hjmi63Sj7gKfASiWUPH1bjPGagDCF2yeANPTPWpr7l
 gallery: 
-  - /public/uploads/flockingai/140-mason.png
+  - /public/uploads/flockingai/140-mason.webp
 ---
 
 The Red-Faced Rascal is a quirky and mischievous bird that is known for its bold personality and bright red face. These birds are native to the fantastical land of Euphoria, where they thrive in the lush forests and sparkling streams of the region.

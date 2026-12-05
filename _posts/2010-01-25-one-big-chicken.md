@@ -13,9 +13,9 @@ One Big Chicken is a drinking game.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>2 or more people</li>
-	<li>beer</li>
-	<li>at least one person that knows all ten phrases</li>
+    <li>2 or more people</li>
+    <li>beer</li>
+    <li>at least one person that knows all ten phrases</li>
 </ul>
 <strong>How to play the game</strong>
 The person who knows all the phrases begins one phrase a time.

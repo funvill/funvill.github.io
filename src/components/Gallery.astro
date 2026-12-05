@@ -1,0 +1,292 @@
+---
+import { Icon } from 'astro-icon/components';
+import { CATEGORIES, DEFAULT_CATEGORY_ICON, dateLabel, monthLabel, type GalleryPhoto } from '../lib/gallery';
+import { getSiteMeta } from '../lib/content';
+
+interface Props {
+  photos: GalleryPhoto[];
+  openSlug?: string; // set on /gallery/<slug>/ pages
+}
+
+const { photos, openSlug } = Astro.props;
+const featured = openSlug ? photos.find((p) => p.slug === openSlug) : undefined;
+
+// Server render: newest first, all categories. The client script re-lays out
+// the same tiles when the filter changes.
+type Group = { id: string; month: string | null; label: string; photos: GalleryPhoto[] };
+const groups: Group[] = [];
+for (const photo of photos) {
+  const id = photo.month ? `m-${photo.month}` : 'm-undated';
+  let group = groups.find((g) => g.id === id);
+  if (!group) {
+    group = { id, month: photo.month, label: photo.month ? monthLabel(photo.month) : 'Undated', photos: [] };
+    groups.push(group);
+  }
+  group.photos.push(photo);
+}
+
+const years: { year: string; months: { id: string; label: string }[] }[] = [];
+for (const g of groups) {
+  const year = g.month ? g.month.slice(0, 4) : 'Undated';
+  let entry = years.find((y) => y.year === year);
+  if (!entry) {
+    entry = { year, months: [] };
+    years.push(entry);
+  }
+  if (g.month) entry.months.push({ id: g.id, label: monthLabel(g.month, 'short') });
+}
+
+// The first photo of each month is the anchor the timeline links to. (In the
+// "rows" layout the client script adds a month marker tile in front of it.)
+const monthStarts = new Map(groups.map((g) => [g.photos[0].slug, { id: g.id, label: g.month ? monthLabel(g.month) : 'Undated' }]));
+
+// Categories with photos, most photos first (ties keep the CATEGORIES order).
+const categoryCounts = CATEGORIES.map((c) => ({ ...c, count: photos.filter((p) => p.categories.includes(c.key)).length }))
+  .filter((c) => c.count > 0)
+  .sort((a, b) => b.count - a.count);
+
+const clientData = {
+  categories: CATEGORIES.map(({ key, name }) => ({ key, name })),
+  openSlug: openSlug ?? null,
+  siteTitle: getSiteMeta().title,
+  photos: photos.map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    description: p.description,
+    categories: p.categories,
+    date: p.date,
+    dateLabel: p.date ? dateLabel(p.date) : null,
+    month: p.month,
+    lat: p.lat,
+    lon: p.lon,
+    approximate: p.approximate,
+    locationName: p.locationName,
+    camera: p.camera,
+    lens: p.lens,
+    settings: p.settings,
+    thumb: p.thumb,
+    full: p.full,
+    fullWidth: p.fullWidth,
+    fullHeight: p.fullHeight,
+    width: p.width,
+    height: p.height
+  }))
+};
+---
+<section class="gallery" data-gallery>
+  <header class="gallery__header">
+    <h1>Gallery</h1>
+    <p class="gallery__intro">Nature photography by Steven Smethurst, {photos.length} {photos.length === 1 ? 'photo' : 'photos'}</p>
+  </header>
+
+  {featured && (
+    <figure class="gallery__feature" data-feature>
+      <img src={featured.full} width={featured.fullWidth} height={featured.fullHeight} alt={featured.title} />
+      <figcaption>
+        <h2>{featured.title}</h2>
+        {featured.description && <p>{featured.description}</p>}
+        <p class="gallery__feature-meta">
+          {[featured.date && dateLabel(featured.date), featured.locationName, featured.camera, featured.settings].filter(Boolean).join(' · ')}
+        </p>
+      </figcaption>
+    </figure>
+  )}
+
+  <div class="gallery__controls">
+    <div class="gallery__tabs" role="tablist" aria-label="View">
+      <button type="button" role="tab" class="gallery__tab" data-view="grid" aria-selected="true"><Icon name="lucide:layout-grid" aria-hidden="true" />Grid</button>
+      <button type="button" role="tab" class="gallery__tab" data-view="map" aria-selected="false"><Icon name="lucide:map" aria-hidden="true" />Map</button>
+    </div>
+    <!-- One row of categories; the script hides what doesn't fit behind the … button. -->
+    <div class="gallery__chips" role="group" aria-label="Category" data-chips>
+      <button type="button" class="gallery__chip" data-category="" aria-pressed="true"><Icon name="lucide:images" aria-hidden="true" />All <span>{photos.length}</span></button>
+      {categoryCounts.map((c) => (
+        <button type="button" class="gallery__chip" data-category={c.key} aria-pressed="false"><Icon name={c.icon ?? DEFAULT_CATEGORY_ICON} aria-hidden="true" />{c.name} <span>{c.count}</span></button>
+      ))}
+      <button type="button" class="gallery__chip gallery__more" data-more aria-expanded="false" aria-label="Show all categories" title="Show all categories" hidden><Icon name="lucide:ellipsis" aria-hidden="true" /></button>
+    </div>
+    <!-- Icons for the expanded map dialog, copied by the script. -->
+    <template data-icons>
+      <Icon name="lucide:maximize-2" data-icon="expand" aria-hidden="true" />
+      <Icon name="lucide:x" data-icon="close" aria-hidden="true" />
+    </template>
+  </div>
+
+  <div class="gallery__body" data-grid-view>
+    <nav class="gallery__rail" aria-label="Timeline" data-rail>
+      <ol>
+        {years.map((y) => (
+          <li>
+            <a class="gallery__rail-year" href={`#${y.months[0]?.id ?? 'm-undated'}`}>{y.year}</a>
+            {y.months.length > 0 && (
+              <ol>
+                {y.months.map((m) => <li><a class="gallery__rail-month" href={`#${m.id}`} data-target={m.id}>{m.label}</a></li>)}
+              </ol>
+            )}
+          </li>
+        ))}
+      </ol>
+    </nav>
+    <select class="gallery__jump" aria-label="Jump to month" data-jump>
+      {groups.map((g) => <option value={g.id}>{g.label}</option>)}
+    </select>
+
+    <div class="gallery__groups" data-groups>
+      <div class="gallery__grid">
+        {photos.map((p) => (
+          <a class="gallery__tile" href={`/gallery/${p.slug}/`} data-slug={p.slug} id={monthStarts.get(p.slug)?.id} style={`--r: ${(p.width / p.height).toFixed(4)}`}>
+            <img src={p.thumb} width={p.width} height={p.height} alt={p.title} loading="lazy" decoding="async" />
+            <span class="gallery__tile-title">{p.title}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </div>
+
+  <div class="gallery__map-view" data-map-view hidden>
+    <div class="gallery__map" data-map></div>
+    <p class="gallery__map-note" data-map-note></p>
+  </div>
+
+  <script type="application/json" id="gallery-data" set:html={JSON.stringify(clientData).replace(/</g, '\\u003c')}></script>
+</section>
+
+<script>
+  import { initGallery } from '../scripts/gallery';
+  initGallery();
+</script>
+
+<style is:global>
+  .gallery [hidden] { display: none !important; }
+  .gallery { padding-block: var(--space-6, 2rem) var(--space-8, 4rem); }
+  .gallery__header h1 { font-family: var(--font-display); font-size: var(--fs-3xl); line-height: var(--lh-tight); letter-spacing: var(--ls-tight); margin: 0 0 var(--space-2, 0.5rem); }
+  .gallery__intro { color: var(--text-muted); margin: 0 0 var(--space-5, 1.5rem); }
+
+  .gallery__feature { margin: 0 0 var(--space-6, 2rem); }
+  .gallery__feature img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
+  .gallery__feature figcaption h2 { font-family: var(--font-display); margin: var(--space-3, 0.75rem) 0 var(--space-1, 0.25rem); }
+  .gallery__feature-meta { color: var(--text-muted); font-size: var(--fs-sm); }
+
+  /* The toggle and the category chips share one height. Top-aligned, so the
+     toggle stays put when the chips expand onto more rows. */
+  .gallery__controls { --control-h: 2.5rem; display: flex; flex-wrap: wrap; align-items: flex-start; gap: var(--space-3, 0.75rem) var(--space-5, 1.5rem); margin-bottom: var(--space-5, 1.5rem); }
+  .gallery__tabs { display: inline-flex; box-sizing: border-box; height: var(--control-h); border: var(--bw-hair) solid var(--gray-300, #ccd); border-radius: var(--radius-sm); padding: 3px; background: var(--surface-card); }
+  .gallery__tab { display: inline-flex; align-items: center; gap: 0.4rem; border: 0; background: transparent; font: inherit; font-weight: var(--fw-semibold); padding: 0 0.9rem; border-radius: var(--radius-xs); cursor: pointer; color: var(--text-body); }
+  .gallery__tab svg, .gallery__chip svg { width: 1.05em; height: 1.05em; flex: none; }
+  .gallery__tab[aria-selected='true'] { background: var(--ink); color: var(--text-invert); }
+  .gallery__chips { flex: 1 1 20rem; min-width: 0; display: flex; flex-wrap: wrap; gap: var(--space-2, 0.5rem); }
+  .gallery__chip { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; font: inherit; font-size: var(--fs-sm); border: var(--bw-hair) solid var(--gray-300, #ccd); background: var(--surface-card); color: var(--text-body); border-radius: var(--radius-sm); box-sizing: border-box; height: var(--control-h); padding: 0 0.8rem; cursor: pointer; }
+  .gallery__more { padding-inline: 0.7rem; }
+  .gallery__more[aria-expanded='true'] { background: var(--gray-100, #eef); }
+  .gallery__chip span { color: var(--text-muted); }
+  .gallery__chip[aria-pressed='true'] { background: var(--blue-500); border-color: var(--blue-500); color: var(--text-invert); }
+  .gallery__chip[aria-pressed='true'] span { color: inherit; opacity: 0.8; }
+  .gallery__chip:hover, .gallery__tab:hover { border-color: var(--blue-500); }
+  /* Hover: a light blue tint and a blue icon (the selected chip is already blue). */
+  .gallery__chip:not([aria-pressed='true']):hover, .gallery__chip:not([aria-pressed='true']):focus-visible { background: color-mix(in srgb, var(--blue-500) 12%, var(--surface-card)); }
+  .gallery__chip:not([aria-pressed='true']):hover svg, .gallery__chip:not([aria-pressed='true']):focus-visible svg { color: var(--blue-500); }
+  .gallery__tab[aria-selected='false']:hover svg { color: var(--blue-500); }
+  .gallery__jump { font: inherit; font-size: var(--fs-sm); padding: 0.3rem 0.5rem; border: var(--bw-hair) solid var(--gray-300, #ccd); border-radius: var(--radius-sm); background: var(--surface-card); color: var(--text-body); }
+
+  .gallery__body { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: var(--space-4, 1rem); align-items: start; }
+  .gallery__rail { position: sticky; top: 84px; max-height: calc(100vh - 100px); overflow-y: auto; font-size: var(--fs-sm); text-align: center; background: var(--surface-card); border: var(--bw-hair) solid var(--line); border-radius: var(--radius-md); padding: var(--space-2, 0.5rem) 0; scrollbar-width: thin; }
+  .gallery__rail ol { list-style: none; margin: 0; padding: 0; }
+  .gallery__rail a { display: block; text-decoration: none; padding: 0.1rem 0.25rem; }
+  .gallery__rail-year { font-weight: var(--fw-bold); color: var(--text-strong); margin-top: 0.35rem; }
+  .gallery__rail-month { color: var(--text-muted); }
+  .gallery__rail-month:hover { color: var(--text-link); }
+  .gallery__rail-month.is-current { color: var(--gold-600, #b8860b); font-weight: var(--fw-bold); }
+  .gallery__jump { display: none; }
+
+
+  /* Shared tile look. --r is the photo's width / height. */
+  .gallery__tile { position: relative; display: block; border-radius: var(--radius-sm); overflow: hidden; background: var(--gray-100, #eef); aspect-ratio: var(--r); scroll-margin-top: 84px; }
+
+  /* Without JavaScript: CSS columns. */
+  .gallery__grid { columns: 4 220px; column-gap: var(--space-3, 0.75rem); }
+  .gallery__grid > .gallery__tile { break-inside: avoid; margin-bottom: var(--space-3, 0.75rem); }
+
+  /* Layout "masonry" (default): balanced columns, placed by the script. */
+  .gallery__grid.is-masonry { columns: auto; display: flex; gap: var(--space-3, 0.75rem); align-items: flex-start; }
+  .gallery__column { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--space-3, 0.75rem); }
+
+  /* Layout "rows" (?layout=rows): justified rows in date order, with a thin
+     black month marker tile in front of each month's first photo. */
+  .gallery__grid.is-rows { --row: 220px; columns: auto; display: flex; flex-wrap: wrap; gap: var(--space-2, 0.5rem); }
+  .gallery__grid.is-rows::after { content: ''; flex-grow: 999; }
+  .gallery__grid.is-rows > .gallery__tile { margin: 0; flex: var(--r) 1 calc(var(--r) * var(--row)); max-height: calc(var(--row) * 1.6); }
+  .gallery__pair { display: flex; gap: var(--space-2, 0.5rem); flex: var(--r) 1 calc(var(--r) * var(--row) + 3rem); }
+  .gallery__pair > .gallery__tile { flex: 1 1 auto; margin: 0; }
+  .gallery__marker { flex: 0 0 2.5rem; align-self: stretch; min-height: var(--row); display: grid; place-items: center; background: #000; color: #fff; border-radius: var(--radius-sm); scroll-margin-top: 84px; user-select: none; }
+  .gallery__marker span { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--font-display); font-size: var(--fs-sm); font-weight: var(--fw-semibold); letter-spacing: var(--ls-wide); white-space: nowrap; }
+  .gallery__tile img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform var(--dur-slow) var(--ease-out); }
+  .gallery__tile:hover img, .gallery__tile:focus-visible img { transform: scale(1.03); }
+  .gallery__tile:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 2px; }
+  .gallery__tile-title { position: absolute; inset: auto 0 0 0; padding: 1.5rem 0.6rem 0.45rem; font-size: var(--fs-sm); color: #fff; background: linear-gradient(transparent, rgba(0, 0, 0, 0.65)); opacity: 0; transition: opacity var(--dur-base); }
+  .gallery__tile:hover .gallery__tile-title, .gallery__tile:focus-visible .gallery__tile-title { opacity: 1; }
+  .gallery__tile[hidden] { display: none; }
+
+  .gallery__map { height: min(75vh, 720px); border-radius: var(--radius-md); overflow: hidden; border: var(--bw-hair) solid var(--line); }
+  .gallery__map-note { color: var(--text-muted); font-size: var(--fs-sm); margin-top: var(--space-2, 0.5rem); }
+  .gallery__empty { color: var(--text-muted); }
+
+  /* The site's global img rule (max-width/height) breaks Leaflet tiles. */
+  .leaflet-container img { max-width: none !important; max-height: none !important; }
+
+  /* Map markers: round thumbnails with a white ring; clusters are round count badges. */
+  .gallery-pin span { display: block; width: 46px; height: 46px; border-radius: 50%; background: #ccc center / cover no-repeat; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); box-sizing: border-box; }
+  .gallery-pin:hover span, .gallery-pin:focus span { transform: scale(1.12); }
+  .gallery-cluster { display: grid; place-items: center; }
+  .leaflet-cluster-anim .leaflet-marker-icon, .leaflet-cluster-anim .leaflet-marker-shadow { transition: transform 0.3s ease-out, opacity 0.3s ease-in; }
+  .gallery-cluster span { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #8a4b0f; color: #fff; font-weight: 700; font-family: var(--font-sans); border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45); box-sizing: border-box; }
+
+  /* Lightbox info panel: right side on wide screens, bottom sheet on phones. */
+  .gallery-info { position: absolute; z-index: 10; color: #e8eaf0; font-family: var(--font-sans); overflow-y: auto; box-sizing: border-box; padding: 1.25rem 1.25rem 1.5rem; background: rgba(12, 14, 20, 0.92); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; }
+  .gallery-info__title { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin: 0 2.5rem 0.6rem 0; color: #fff; }
+  .gallery-info__text { margin: 0 0 1rem; line-height: 1.55; }
+  .gallery-info__facts { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.9rem; margin: 0 0 1rem; font-size: 0.875rem; }
+  .gallery-info__facts dt { color: #9aa3b5; }
+  .gallery-info__facts dd { margin: 0; }
+  .gallery-info__cats { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; padding: 0; }
+  .gallery-info__cats a { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.8rem; color: #e8eaf0; text-decoration: none; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 6px; padding: 0.2rem 0.55rem; }
+  .gallery-info__cats a:hover, .gallery-info__cats a:focus-visible { border-color: #7fb2ff; color: #fff; }
+  .gallery-info__cats svg { width: 1em; height: 1em; }
+  .gallery-info__map { position: relative; height: 180px; border-radius: 8px; overflow: hidden; margin-bottom: 0.4rem; cursor: zoom-in; }
+  .gallery-info__expand { position: absolute; z-index: 1000; top: 6px; right: 6px; display: grid; place-items: center; width: 30px; height: 30px; padding: 0; border: 1px solid rgba(0, 0, 0, 0.25); border-radius: 6px; background: #fff; color: #222; cursor: pointer; }
+  .gallery-info__expand svg { width: 16px; height: 16px; }
+
+  /* Full map dialog, opened from the mini map. */
+  .gallery-mapdialog { width: min(1100px, 94vw); height: min(800px, 88vh); padding: 0; border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 12px; background: #0c0e14; color: #e8eaf0; overflow: hidden; }
+  .gallery-mapdialog[open] { display: flex; flex-direction: column; }
+  .gallery-mapdialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+  .gallery-mapdialog__bar { display: flex; align-items: center; gap: 1rem; padding: 0.6rem 0.6rem 0.6rem 1rem; }
+  .gallery-mapdialog__bar h2 { flex: 1; margin: 0; font-family: var(--font-display); font-size: 1.1rem; color: #fff; }
+  .gallery-mapdialog__bar p { margin: 0; font-size: 0.8rem; color: #9aa3b5; }
+  .gallery-mapdialog__close { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 6px; background: transparent; color: #fff; cursor: pointer; }
+  .gallery-mapdialog__close:hover, .gallery-mapdialog__close:focus-visible { background: rgba(255, 255, 255, 0.12); }
+  .gallery-mapdialog__close svg { width: 22px; height: 22px; }
+  .gallery-mapdialog__map { flex: 1; min-height: 0; }
+  .gallery-info__note { font-size: 0.8rem; color: #9aa3b5; margin: 0 0 0.8rem; }
+  .gallery-share__done { display: none; }
+  .pswp__button--share.is-copied .gallery-share__icon { display: none; }
+  .pswp__button--share.is-copied .gallery-share__done { display: inline; }
+  .gallery-info-hidden .gallery-info { display: none; }
+  .pswp__button--info-toggle[aria-pressed='true'] { color: #fff; }
+  .pswp__button--info-toggle[aria-pressed='false'] { opacity: 0.7; }
+  @media (min-width: 900px) {
+    .gallery-info { top: 60px; right: 16px; bottom: 16px; width: 352px; }
+    .pswp:not(.gallery-info-hidden) .pswp__button--arrow--next { right: 368px; }
+  }
+  @media (max-width: 899px) {
+    .gallery-info { left: 8px; right: 8px; bottom: 8px; max-height: 33vh; }
+    .gallery-info__map { height: 140px; }
+  }
+
+  @media (max-width: 720px) {
+    .gallery__grid.is-rows { --row: 130px; }
+    .gallery__body { grid-template-columns: minmax(0, 1fr); }
+    .gallery__rail { display: none; }
+    .gallery__jump { display: block; justify-self: start; }
+    .gallery__header h1 { font-size: var(--fs-2xl); }
+  }
+</style>

@@ -10,16 +10,16 @@ tags:
   - journal
 excerpt: "Adobe Kuler looks a lot like ColourLovers.com, and small site owners have no real way to push back on big copycats."
 ---
-<img src="/public/uploads/2007/07/colourlovers.jpg" alt="colourlovers.jpg" />
+<img src="/public/uploads/2007/07/colourlovers.webp" alt="colourlovers.jpg" />
 
 I was reading some of the posts on the <a href="http://www.dailyblogtips.com/blog-project-three-final-list/">top three</a> contest by <a href="http://www.dailyblogtips.com/blog-project-three-final-list/">dailyblogtips.com</a>.
 One that caught my attention was  <a href="http://www.clazh.com/31-things-bloggers-should-never-ever-do/">3+1 things bloggers should never ever do
 </a>
 <ul>
-	<li>Stealing others content</li>
-	<li>Being rude to your commenter</li>
-	<li>Posting invalid facts</li>
-	<li>Stealing others ideas</li>
+    <li>Stealing others content</li>
+    <li>Being rude to your commenter</li>
+    <li>Posting invalid facts</li>
+    <li>Stealing others ideas</li>
 </ul>
 The stealing others ideas has a great example of how <a href="http://www.adobe.com/">Adobe</a> aka 500 gorillas in photo editing riped off an idea from a small website <a href="http://www.colourlovers.com/blog/2007/07/06/for-the-record-adobe-kuler-vs-colourlovers/">ColourLovers.com</a>. Not just the idea but the color set for there own site is very similar.
 I have used the Colour lovers website before its fantastic for finding just the right complementary colors for websites. I used it back in 2005 for my first version of <a href="http://www.abluestar.com/games/">Games games and more games</a> theme.
@@ -30,9 +30,9 @@ This kind of thing angers me allot being a little guy. If I build something, I s
 
 Adobe should do one of three things
 <ul>
-	<li>Buy <a href="http://www.colourlovers.com/blog/2007/07/06/for-the-record-adobe-kuler-vs-colourlovers/">ColourLovers.com</a></li>
-	<li>Close the site down</li>
-	<li>Give credit or link heavily back to <a href="http://www.colourlovers.com/blog/2007/07/06/for-the-record-adobe-kuler-vs-colourlovers/">ColourLovers.com</a></li>
+    <li>Buy <a href="http://www.colourlovers.com/blog/2007/07/06/for-the-record-adobe-kuler-vs-colourlovers/">ColourLovers.com</a></li>
+    <li>Close the site down</li>
+    <li>Give credit or link heavily back to <a href="http://www.colourlovers.com/blog/2007/07/06/for-the-record-adobe-kuler-vs-colourlovers/">ColourLovers.com</a></li>
 </ul>
 What are your ideas on this?
 If a big company steals a little guys project and adds a bunch of features making it "Better" is it right?

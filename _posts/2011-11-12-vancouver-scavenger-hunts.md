@@ -16,16 +16,16 @@ Set up a scavenger hunt with your family and friends to see who can find the mos
 
 First we should start with general the rules:
 <ol>
-	<li>Walking, Running and <a href="http://www.translink.bc.ca/">Translink </a>only. No car, cabs, scooters, anything else with wheels.</li>
-	<li>Don't take anything, don't disturb the environment. When you find an item on the list take a picture of it and write down where you found it.</li>
+    <li>Walking, Running and <a href="http://www.translink.bc.ca/">Translink </a>only. No car, cabs, scooters, anything else with wheels.</li>
+    <li>Don't take anything, don't disturb the environment. When you find an item on the list take a picture of it and write down where you found it.</li>
 </ol>
 Items to hunt for
 <div>
 <ul>
-	<li><a href="http://www.diva-girl-parties-and-stuff.com/around-town-scavenger-hunt.html">Around-town-scavenger-hunt</a></li>
-	<li><a href="http://www.diva-girl-parties-and-stuff.com/explore-the-city-scavenger-hunt.html">Explore-the-city-scavenger-hunt</a></li>
-	<li><a href="http://ask.metafilter.com/96452/Its-urban-scavenger-hunt-time">Its-urban-scavenger-hunt-time</a></li>
-	<li><a href="http://www.scavenger-hunt-guru.com/city-hunt.html">city-hunt</a></li>
-	<li><a href="http://www.ehow.com/list_5914934_city-scavenger-hunt-ideas.html">City-scavenger-hunt-ideas</a></li>
+    <li><a href="http://www.diva-girl-parties-and-stuff.com/around-town-scavenger-hunt.html">Around-town-scavenger-hunt</a></li>
+    <li><a href="http://www.diva-girl-parties-and-stuff.com/explore-the-city-scavenger-hunt.html">Explore-the-city-scavenger-hunt</a></li>
+    <li><a href="http://ask.metafilter.com/96452/Its-urban-scavenger-hunt-time">Its-urban-scavenger-hunt-time</a></li>
+    <li><a href="http://www.scavenger-hunt-guru.com/city-hunt.html">city-hunt</a></li>
+    <li><a href="http://www.ehow.com/list_5914934_city-scavenger-hunt-ideas.html">City-scavenger-hunt-ideas</a></li>
 </ul>
 </div>

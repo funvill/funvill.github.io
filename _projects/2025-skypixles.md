@@ -11,7 +11,7 @@ tags:
   - photo
 excerpt: "A timeline of the sky's average color from web cams around the world, sampled every 5 minutes."
 header:
-  teaser: /uploads/2025/skypixels-header.png
+  teaser: /uploads/2025/skypixels-header.webp
 toc: false
 ---
 > Snapshot of the sky
@@ -81,4 +81,3 @@ At the start of 2025 I went to a [Kostuik Gallery]( https://www.kostuikgallery.c
 [Dan Marker-Moore]( https://danorst.tumblr.com/tagged/timeslice)’s [Time-Slice photography]( https://amateurphotographer.com/technique/how-to-create-a-time-slice-photograph/) has always interested me. Photos of skylines with the change of the sky over time.
 
 Many of my previous projects included documentation using time-lapse photography. I have always enjoyed showing the visualization of time.
-

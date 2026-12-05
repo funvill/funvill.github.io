@@ -28,11 +28,11 @@ It was an eye opening experience for me, to show how much damage could be done b
 
 Creating these kinds of fake devices to detect and log unauthorized access or attacks on devices is often called [honeypots](https://en.wikipedia.org/wiki/Honeypot_(computing)). You basically bait the robots into attacking you, then ban their accounts or IP address from access to your real devices.
 
-<a href='https://xkcd.com/350/'><img src='\public\uploads\2023\network-xkcd.png' alt='network-xkcd' title='network-xkcd' style="float: center; margin: 10px; border: 1px solid black; padding: 5px"></a>
+<a href='https://xkcd.com/350/'><img src='\public\uploads\2023\network-xkcd.webp' alt='network-xkcd' title='network-xkcd' style="float: center; margin: 10px; border: 1px solid black; padding: 5px"></a>
 
 ### Visualizing IPv4
 
-<a href='https://xkcd.com/195/'><img src='\public\uploads\2023\map-of-the-internet.png' alt='map-of-the-internet' title='map-of-the-internet' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px"></a>The IPv4 address range can be split up and visualized on a grid by using the first two octets of the IP address {One}.{Two}.X.X. Using the example of 104.21.35.195, One=104, Two=21. The last two octets are dropped and ignored.
+<a href='https://xkcd.com/195/'><img src='\public\uploads\2023\map-of-the-internet.webp' alt='map-of-the-internet' title='map-of-the-internet' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px"></a>The IPv4 address range can be split up and visualized on a grid by using the first two octets of the IP address {One}.{Two}.X.X. Using the example of 104.21.35.195, One=104, Two=21. The last two octets are dropped and ignored.
 
 The first octet (104) you use with a fractal pattern to align the address space on a plane that preserves grouping of IP addresses. See [Map of The internet](https://xkcd.com/195/) by [XKCD](https://xkcd.com/)
 
@@ -67,7 +67,7 @@ When these honeypots are attacked, record the IP address and visualize it on the
 
 The visualization could be as simple as a heat map. Increasing the intensity of the region where the attack happened. It would be informative and you see what regions most of the attacks come from. The image wouldn’t be very active as the whole map slowly intensifies.
 
-<img src='\public\uploads\2023\life-creatures.png' alt='life-creatures' title='life-creatures' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">Instead, when an attack happens, create random [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) creatures in the grid where the attack originated from.
+<img src='\public\uploads\2023\life-creatures.webp' alt='life-creatures' title='life-creatures' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">Instead, when an attack happens, create random [Conway's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) creatures in the grid where the attack originated from.
 
 - Still lifes: Block, Bee-hive, Loaf, Boat, Tub
 - Oscillators: Blinker, Toad, Beacon, Pulsar

@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/236-edwin.png
+  teaser    : /public/uploads/flockingai/236-edwin.webp
 prompt: A bird monster created by Jim Henson, artistic creative
 midjourney: https://www.midjourney.com/app/jobs/f749aeed-a30a-4117-910a-649e883448f0
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/236-edwin.png
+  - /public/uploads/flockingai/236-edwin.webp
 ---
 

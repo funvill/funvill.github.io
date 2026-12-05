@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/056-harvey.png
+  teaser    : /public/uploads/flockingai/056-harvey.webp
 prompt: BIRD, Tiny cute adorable baby "the joker" but as a BIRD, Jean-Baptiste Monge, soft cinematic lighting, 8k, intricate details, portrait, Pixar style character, old fashioned movie style
 midjourney: https://www.midjourney.com/app/jobs/5c28b7e6-0566-486f-b325-f348fbf41c96
 instagram: https://www.instagram.com/p/CjxvUBYJ2bN/
 twitter: https://twitter.com/FlockingAI/status/1581646148544053249
 facebook: https://www.facebook.com/permalink.php?story_fbid=pfbid02x8A7KhxLZYAooebAnvj6D17oE3XAnDJ8DZLM2UXwhPBGw3Bc971xCa8XPtD4P7Rgl&id=100084908943138
 gallery: 
-  - /public/uploads/flockingai/056-harvey.png
+  - /public/uploads/flockingai/056-harvey.webp
 ---
 
 The Joker sparrow (scientific name: Jean-Baptiste Monge) is a small, cute, and adorable bird found in the eastern United States. It has a black throat (male) or brown throat (female) and primarily eats insects. The Joker sparrow is monogamous and mates for life. It builds its nests in trees out of leaves, grass, and other soft materials. Up to six eggs are laid at a time and both parents help to feed the young. The Joker sparrow has a number of predators, including snakes, rats, and other birds. It avoids these predators by hiding in its nest or in dense foliage. A group of Joker sparrows is called a "laughter."

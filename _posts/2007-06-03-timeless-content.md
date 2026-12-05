@@ -11,7 +11,7 @@ tags:
   - journal
 excerpt: "Why blog posts about current events go stale, and how to write content that stays useful 5 to 10 years later."
 ---
-<img src="/public/uploads/2007/06/clockicon.jpg" alt="clockicon.jpg" align="right" />I have talked before about <a href="/23-tips-for-writing-good-blog-posts-and-articles/">creating timeless content</a> but never in detail till now. Its one of the first things I check when searching for content is when it was written.
+<img src="/public/uploads/2007/06/clockicon.webp" alt="clockicon.jpg" align="right" />I have talked before about <a href="/23-tips-for-writing-good-blog-posts-and-articles/">creating timeless content</a> but never in detail till now. Its one of the first things I check when searching for content is when it was written.
 
 <strong>Content is king.</strong>
 The internet is about content, about finding answers to your questions, it&quot;s supposes to make things easier. As people search the internet for content they are dropped off on your pages. If the content is relevant or useful they will stay and read it, if not they will go somewhere else to find what they need.
@@ -32,7 +32,7 @@ One of the easiest ways to write timeless content is to write about history. The
 
 <strong>Tips for creating timeless content</strong>
 <ul>
-	<li><strong> Include extra information</strong> - When writing about a current events or new project, include a history, Include a time line of events that that caused it, and its predecessors. Add extra information that will be useful even after this event as passed and the product has been replaces.</li>
-	<li><strong> Avoid words that give a sense of age</strong> - Whenever it is possible don&quot;t mention dates or any reference to how old this content is. If you have to reference the date use a full date Feb 2007 instead of 3 days a go, or last year.</li>
-	<li><strong> Don&quot;t talk about things that change</strong> - Don&quot;t talk about things that may change next year. If you are caught it&quot;s a sure sign of the age of the content.</li>
+    <li><strong> Include extra information</strong> - When writing about a current events or new project, include a history, Include a time line of events that that caused it, and its predecessors. Add extra information that will be useful even after this event as passed and the product has been replaces.</li>
+    <li><strong> Avoid words that give a sense of age</strong> - Whenever it is possible don&quot;t mention dates or any reference to how old this content is. If you have to reference the date use a full date Feb 2007 instead of 3 days a go, or last year.</li>
+    <li><strong> Don&quot;t talk about things that change</strong> - Don&quot;t talk about things that may change next year. If you are caught it&quot;s a sure sign of the age of the content.</li>
 </ul>

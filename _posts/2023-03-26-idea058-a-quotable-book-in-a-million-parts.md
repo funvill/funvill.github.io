@@ -43,9 +43,9 @@ Many of my past projects are rooted in this idea.
 - [(2022) Flocking AI](/projects/2022-flocking-ai/)
 - [(2021) Vancouver Bird playing cards](/projects/2021-bird-playing-cards/)
 - [(2020) Vancouver City Parks](/projects/2020-vancouver-parks/)
-- [(2015) The 100 Day Project](/projects/2015-The100DayProject/)
+- [(2015) The 100 Day Project](/projects/2015-the-100-day-project/)
 
-<img src="/public/uploads/2022/flockingai-wall.jpg" alt="ink-tree" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2022/flockingai-wall.webp" alt="ink-tree" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 This idea is based on the idea of reparation and iteration on smaller parts then combining them all together into a larger project.
 
@@ -79,7 +79,7 @@ There are many examples of how to transform the source artwork into something el
 
 #### Idea 058
 
-<img src="/public/uploads/2023/ink-tree.png" alt="ink-tree" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The album [BRAT](https://en.wikipedia.org/wiki/Brat_(album)) by [Nnamdi](https://en.wikipedia.org/wiki/Nnamdi_Ogbonnaya) is one of my favorite albums of 2022. It's basically been on repeat for 12 months. It's poetica and easily quotable. The song [Flowers To My Demons](https://genius.com/Nnamdi-flowers-to-my-demons-lyrics)
+<img src="/public/uploads/2023/ink-tree.webp" alt="ink-tree" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The album [BRAT](https://en.wikipedia.org/wiki/Brat_(album)) by [Nnamdi](https://en.wikipedia.org/wiki/Nnamdi_Ogbonnaya) is one of my favorite albums of 2022. It's basically been on repeat for 12 months. It's poetica and easily quotable. The song [Flowers To My Demons](https://genius.com/Nnamdi-flowers-to-my-demons-lyrics)
 
 Turn each verse into a series of blown ink and watercolor paintings. On top of the paintings use ink wood block stamps that post key words from the lyrics. The wooden block stamps could be created with the [XCarve CNC](https://www.inventables.com/technologies/x-carve)
 

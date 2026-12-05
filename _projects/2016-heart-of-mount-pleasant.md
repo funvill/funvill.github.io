@@ -12,7 +12,7 @@ tags:
   - ideas
 excerpt: "A plan to hang 20 to 50 origami-style plastic hearts with internal LEDs from a tree in Mount Pleasant. It was never built."
 header:
-  teaser: /uploads/teaser_2016_heart_of_mount_pleasant.png
+  teaser: /uploads/teaser_2016_heart_of_mount_pleasant.webp
 ---
 This project was bever created
 
@@ -26,4 +26,4 @@ The hearts would be illuminated with small LEDs and batteries contain inside of 
 
 After the project is completed the hearts will be collected and placed in a public gallery space. The installation would be public and free of charge.
 
-![heart-of-mount-pleasant.PNG]({{site.baseurl}}/public/uploads/MountPleasent.png)
+![heart-of-mount-pleasant.PNG]({{site.baseurl}}/public/uploads/MountPleasent.webp)

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/091-quinton.png
+  teaser    : /public/uploads/flockingai/091-quinton.webp
 prompt: cute, beautiful, quaint, adorable, rainbow rain Great Philippine Eagle by Ross tran and Michael Whelan
 midjourney: https://www.midjourney.com/app/jobs/04b7f4e6-0904-47c9-b2b9-55f305372bd2
 instagram: https://www.instagram.com/p/ClL-DiYrK4F/
 twitter: https://twitter.com/FlockingAI/status/1594344819807092736
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0tY2NchPnz2a8JJUx87RcFCQUm8K9puZLHsYa4WGBnVb7UBH6wF2dUTPQKqetjfHNl
 gallery: 
-  - /public/uploads/flockingai/091-quinton.png
+  - /public/uploads/flockingai/091-quinton.webp
 ---
 
 Introducing the Great Philippine Eagle, a cute, beautiful, quaint, and adorable bird with an extraordinary rainbow rain. Native to the Philippines, these majestic creatures inhabit dense rainforests and mountain slopes. Diet-wise, Great Philippine Eagles are quite the connoisseurs, and consider a wide range of food as their favorite snack. On the menu are mostly small animals, reptiles, and insects, but a cheeseburger is never out of the question.

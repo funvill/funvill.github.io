@@ -13,8 +13,8 @@ Crazy Eights is a card game for two or more players.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>a standard 52-card pack</li>
-	<li>two or more players</li>
+    <li>a standard 52-card pack</li>
+    <li>two or more players</li>
 </ul>
 <strong>The object of the game</strong>
 Is to get rid of all your cards to a discard pile.

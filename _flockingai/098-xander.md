@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/098-xander.png
+  teaser    : /public/uploads/flockingai/098-xander.webp
 prompt: iridescent glass scops-owl, centered photorealistic colorful vibrant reflective volumetric lighting 8k
 midjourney: https://www.midjourney.com/app/jobs/b31c71af-f79c-41f1-8299-8a36b35a1c36
 instagram: https://www.instagram.com/p/Cld_o1qtjrk/
 twitter: https://twitter.com/FlockingAI/status/1596881535994515457
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02BKRJD8fMTHb15CUmBfF66y8RFkTQasCe9MpeSUPw2QxGbkaUXn9NDkwWXJDVpnZcl
 gallery: 
-  - /public/uploads/flockingai/098-xander.png
+  - /public/uploads/flockingai/098-xander.webp
 ---
 
 The iridescent glass scops-owl is a magical creature that can be found near the edges of forests and groves around the world. It is particularly fond of feasting on sweet treats such as candy, gummy worms, and marshmallows. It can even be seen swooping down to snatch a piece of cake or a donut off of a picnic table.

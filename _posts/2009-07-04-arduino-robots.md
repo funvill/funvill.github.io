@@ -22,7 +22,7 @@ I ended up buying a <a href="http://www.ladyada.net/make/mshield/">motor shield<
 Next is to add sensor to it so it drive its self with out predefining the path. I ordered some medium and short range ultrasonic range finder and a few other toys to play with.
 <div><em><strong>New words of the week.</strong></em></div>
 <ul>
-	<li><a href="http://en.wikipedia.org/wiki/Wall_wart"><em>Wall wart</em></a><em> is a slang term for certain types of power supply - typically those that are embedded in an over-sized AC plug.</em></li>
-	<li><a href="http://www.urbandictionary.com/define.php?term=kthxbye"><em>kthxbye</em></a><em> disrespectful form of quick politeness and salutation after one has served a purpose to another.</em></li>
+    <li><a href="http://en.wikipedia.org/wiki/Wall_wart"><em>Wall wart</em></a><em> is a slang term for certain types of power supply - typically those that are embedded in an over-sized AC plug.</em></li>
+    <li><a href="http://www.urbandictionary.com/define.php?term=kthxbye"><em>kthxbye</em></a><em> disrespectful form of quick politeness and salutation after one has served a purpose to another.</em></li>
 </ul>
 <em> </em>

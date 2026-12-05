@@ -13,7 +13,7 @@ tags:
   - video
 excerpt: "An electric bike carousel for the Fairmont Pacific Rim hotel in Vancouver, lit by over 5000 addressable LEDs on 18 spokes."
 header:
-  teaser: /uploads/teaser_2017_FairmontPacificRimBikeCarousel.png
+  teaser: /uploads/teaser_2017_FairmontPacificRimBikeCarousel.webp
 ---
 The bike carousel, [Chapel Arts](http://www.chapelarts.com/) have designed for [Fairmont Pacific Rim](http://www.fairmont.com/pacific-rim-vancouver/) hotel, is one-of-a-kind, an endeavour they undertook together in the aim of elevating the storage of bikes into a form of art. The carousel fits perfectly beside the Fairmont Pacific Rim hotel’s entrance, spinning around above the pond outside the entrance, it is as functional as it is beautiful. Made of Mahogany plywood, the carousel was designed, fabricated in-house and installed by Chapel Arts at the Pacific Rim in August 2017, where it will store 18 custom electric BMW bicycles.
 

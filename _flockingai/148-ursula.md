@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/148-ursula.png
+  teaser    : /public/uploads/flockingai/148-ursula.webp
 prompt: TMI bird
 midjourney: https://www.midjourney.com/app/jobs/93f87650-a8d0-4d17-86d0-32bcf0c31fa0
 instagram: https://www.instagram.com/p/CncKeiVJOja/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02yJgjjB8cbXCqzip8nnVNVok6LUmTzcHfSHAsuSaikS53S2GrgyVrtbBQ5MkBS4r8l
 gallery: 
-  - /public/uploads/flockingai/148-ursula.png
+  - /public/uploads/flockingai/148-ursula.webp
 ---
 
 The Aerial Assassin is a fearsome predator that roams the skies, hunting and killing other animals to drink their blood. It is a skilled flyer, able to dive bomb its prey at great speeds.

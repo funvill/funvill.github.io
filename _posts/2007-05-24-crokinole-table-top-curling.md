@@ -11,7 +11,7 @@ tags:
   - photo
 excerpt: "Crokinole, the tabletop flicking game from Ontario in 1876, with its history and the 2007 world championship in Tavistock."
 ---
-<a href="http://flickr.com/photos/jwagner/41019485/"><img src="/public/uploads/2007/05/Crokinole_small.jpg" alt="Crokinole_small.jpg" title="Crokinole_small.jpg" align="right" border="0" height="150" width="200" /></a>Crokinole (pronounced croak-i-knoll, <span title="Pronunciation in IPA" class="IPA">/ËˆkÉ¹okÉªinol/</span>) is one of the most memorable childhood games that I use to play with my family. Its basically miniature table top curling board but fun (unlike real curling).
+<a href="http://flickr.com/photos/jwagner/41019485/"><img src="/public/uploads/2007/05/Crokinole_small.webp" alt="Crokinole_small.jpg" title="Crokinole_small.jpg" align="right" border="0" height="150" width="200" /></a>Crokinole (pronounced croak-i-knoll, <span title="Pronunciation in IPA" class="IPA">/ËˆkÉ¹okÉªinol/</span>) is one of the most memorable childhood games that I use to play with my family. Its basically miniature table top curling board but fun (unlike real curling).
 
 There are Crokinole clubs and <a href="http://www.worldcrokinole.com/">tournament's</a> in many major cities that met regularly and tons of books on the subject, <a href="http://www.crokinolemovie.com/">even movies</a>, but its still not a widely known game. Most people I talk to have never heard of it or seen anyone play it before.
 
@@ -21,8 +21,8 @@ The earliest known Crokinole board was made by craftsman, Eckhardt Wettlaufer in
 
 <strong>What you need to play</strong>
 <ul>
-	<li>Crokinole board with 20 stones</li>
-	<li>2 or 4 players</li>
+    <li>Crokinole board with 20 stones</li>
+    <li>2 or 4 players</li>
 </ul>
 <strong>How to play the game </strong>
 

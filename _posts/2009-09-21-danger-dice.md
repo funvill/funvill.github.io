@@ -15,8 +15,8 @@ Danger Dice is a Drinking game
 
 <strong>What you need to play</strong>
 <ul>
-	<li>6 pint glasses</li>
-	<li>1 dice</li>
+    <li>6 pint glasses</li>
+    <li>1 dice</li>
 </ul>
 <strong>How to play the game</strong>
 Set out the glasses in a line, arrange them from 1-6.

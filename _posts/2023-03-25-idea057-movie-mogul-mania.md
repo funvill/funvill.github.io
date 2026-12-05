@@ -36,7 +36,7 @@ The user can switch their primary and secondary at any time but picks closer to 
 
 ### Unsorted
 
-- After someone selects their dream team there is not much of a reason for them to come back to the website throughout the year. We need some artificial maintenance tasks to keep them engaged. 
+- After someone selects their dream team there is not much of a reason for them to come back to the website throughout the year. We need some artificial maintenance tasks to keep them engaged.
 - For each movie, actor, etc… there should be a news selection like what would be on a stocks page. This will help users make informed decisions on who should be on their team.
 - Instead of Fantasy sports leagues this system could be based around the stock market, where you buy shares in movies or actors. Dividends are paid out based on the timed events, shares can be traded between people as needed.
 

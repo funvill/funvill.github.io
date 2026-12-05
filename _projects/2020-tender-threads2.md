@@ -11,7 +11,7 @@ tags:
   - video
 excerpt: "A 48-hour horror comedy short film about the feelings of a puppet, shot in October 2020 for the MyRodeReel contest."
 header:
-  teaser: /uploads/2020/2020-tender-threads-2-teaser.png
+  teaser: /uploads/2020/2020-tender-threads-2-teaser.webp
 ---
 In October 2020, during the height of the [COVID-19 pandemic](https://en.wikipedia.org/wiki/COVID-19_pandemic), we filmed a short horror comedy film for the [MyRodeReel 2020](https://myrodereel.com/watch/10484) short film contest called Tender Threads #2.
 
@@ -27,4 +27,4 @@ It was a lot of fun doing a 48-hour short film. I like self-contained projects w
 
 Below are some photos that we took during the filming.
 
-![Tender Threads 2 gallery](/public/uploads/2020/2020-tender-threads-2-gallery.png "Tender Threads 2 gallery")
+![Tender Threads 2 gallery](/public/uploads/2020/2020-tender-threads-2-gallery.webp "Tender Threads 2 gallery")

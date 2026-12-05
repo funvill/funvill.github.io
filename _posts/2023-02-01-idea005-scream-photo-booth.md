@@ -17,13 +17,13 @@ A photo booth where the camera is only triggered when you scream loud enough. Pr
 
 ## Description
 
-<img src="/public/uploads/2023/screeming.png" alt="Screaming" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>Create a photo booth that is sound dampened. In the photo booth is a screen that shows the current viewfinder from the camera and a volume gauge, as well as some simple pictographic instructions. The camera only triggers if you scream loud enough.
+<img src="/public/uploads/2023/screeming.webp" alt="Screaming" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>Create a photo booth that is sound dampened. In the photo booth is a screen that shows the current viewfinder from the camera and a volume gauge, as well as some simple pictographic instructions. The camera only triggers if you scream loud enough.
 
 This should reduce people's ability to try and look cute or presentable, and instead a more raw emotional state. Screaming can be exhilarating, a release. Especially since we are taught so often that we should be quiet and calm.
 
 Afterwards I would print out the photo using a portable photo printer like [Canon SELPHY CP1000](https://en.canon-me.com/for_home/product_finder/printers/direct_photo/selphy_cp1000/)
 
-<img src="/public/uploads/2023/scream-photo-booth-drawing.png" alt="scream-photo-booth-drawing" style="margin: 10px; max-width: 900px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/scream-photo-booth-drawing.webp" alt="scream-photo-booth-drawing" style="margin: 10px; max-width: 900px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

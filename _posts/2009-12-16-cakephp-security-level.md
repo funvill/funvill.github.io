@@ -17,9 +17,9 @@ I been having reports from my users that they are getting randomly logged out of
 * in 'Session.timeout' is multiplied according to the settings here.
 * Valid values:
 *
-* 'high'	Session timeout in 'Session.timeout' x 10
-* 'medium'	Session timeout in 'Session.timeout' x 100
-* 'low'	Session timeout in 'Session.timeout' x 300
+* 'high'    Session timeout in 'Session.timeout' x 10
+* 'medium'    Session timeout in 'Session.timeout' x 100
+* 'low'    Session timeout in 'Session.timeout' x 300
 *
 * <strong>CakePHP session IDs are also regenerated between requests if
 <span style="font-weight: normal;"> * </span>'Security.level' is set to 'high</strong>'.

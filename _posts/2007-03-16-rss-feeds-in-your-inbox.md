@@ -10,7 +10,7 @@ tags:
   - bookmark
 excerpt: "Services like rssfwd.com and squeet.com turn any RSS feed into email updates for people who refuse to use a feed reader."
 ---
-<p align="left"><a href="/public/uploads/2007/03/logosqueetrssbars.png" title="RSS bars 100×100"><img src="/public/uploads/2007/03/logosqueetrssbars.png" alt="RSS bars 100×100" align="left" /></a>Most people that I talk to find <a href="/what-are-rss-feeds-and-how-to-use-them/">RSS feeds</a> confusing.</p>
+<p align="left"><a href="/public/uploads/2007/03/logosqueetrssbars.webp" title="RSS bars 100×100"><img src="/public/uploads/2007/03/logosqueetrssbars.webp" alt="RSS bars 100×100" align="left" /></a>Most people that I talk to find <a href="/what-are-rss-feeds-and-how-to-use-them/">RSS feeds</a> confusing.</p>
 <p align="left">They don't want to set up a feed reader , they can seem to understand that it could save them time in the long run and helps them organize all the blogs and news groups that they read.</p>
 <p align="left">Checking 35 websites every day just in case something new has been posted seems ridiculous to me but its a way of life for many others.</p>
 This is why websites like  <a href="http://www.rssfwd.com/">rssfwd.com</a> and <a href="http://squeet.com/">squeet.com</a> where invented. They resolve this problem by allowing you to set up an email subscription to any RSS feed. Any updates to the RSS feed will appear in your inbox.

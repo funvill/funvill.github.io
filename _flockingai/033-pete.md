@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/033-pete.png
+  teaser    : /public/uploads/flockingai/033-pete.webp
 prompt: dark monster bird, symmetry, painted by Brian Froud, nightmare, detalles, 8k, celtic designs, on a dry forest
 midjourney: https://www.midjourney.com/app/jobs/b24a513b-52b8-426f-a3fd-bcdb6fe8b647
 instagram: https://www.instagram.com/p/Ci2g_G2vvzU/
 twitter: https://twitter.com/FlockingAI/status/1573311229208166401
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02cxPNkjCiR33UYDrW6yuzeSHGo5n2YwZETBfy4DgU17moFFZcKe5gxmGqWbZghHDxl
 gallery: 
-  - /public/uploads/flockingai/033-pete.png
+  - /public/uploads/flockingai/033-pete.webp
 ---
 
 The Thorn Black Bird is a massive bird found in the forests of Europe and Asia. It has black feathers and fur, and a pair of horns protruding from its head. It is a vicious predator, and its huge nests are made of branches and bones. The Thorn Black Bird is also known as the "Nightmare Bird" due to its dark appearance and fearsome reputation. A group of Thorn Black Birds is called a "curse". Despite their fearsome reputation, Thorn Black Birds are actually quite intelligent, and they have been known to help humans in the forest by guiding them to safety or giving them warnings about danger. Thorn Black Birds are one of the few bird species that are known to mate for life.

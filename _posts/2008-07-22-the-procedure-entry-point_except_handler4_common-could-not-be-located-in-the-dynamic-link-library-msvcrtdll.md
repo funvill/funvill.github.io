@@ -1,7 +1,7 @@
 ---
 title: "The procedure entry point_except_handler4_common could not be located in the dynamic link library msvcrt.dll"
 date: 2008-07-22 11:57:00
-slug: the-procedure-entry-point_except_handler4_common-could-not-be-located-in-the-dynamic-link-library-msvcrtdll
+slug: the-procedure-entry-point-except-handler4-common-could-not-be-located-in-the-dynamic-link-library-msvcrtdll
 categories:
   - Development
 tags:

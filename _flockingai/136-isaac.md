@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/136-isaac.png
+  teaser    : /public/uploads/flockingai/136-isaac.webp
 prompt: BIRD, Sticker, Vector illustration, pixar character, the most adorable cute penguin, pixar character, crazy cartoon, funny cartoon, epic composition, adorable cartoon, isolated on white background, vibrant colors, colorful, cute, adorable, intricately-detailed, delicate, beautiful, stunning, breathtaking, intricate detail, insanely high detail, volumetric lighting, white background, quality
 midjourney: https://www.midjourney.com/app/jobs/7866f17c-f47b-4e42-ad2d-43088cef2497
 instagram: https://www.instagram.com/p/Cm9Q7_1B6E7/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0eKxXui4JzNGzo9BGa8NiaFUinAwV7gLUHxxg2Ty5HKvhC8x8Sw7QroC981eg4qhvl
 gallery: 
-  - /public/uploads/flockingai/136-isaac.png
+  - /public/uploads/flockingai/136-isaac.webp
 ---
 
 The Vibrant Penguin is a magical and colorful creature that is native to the fantastical lands of Pixaria. These birds are known for their love of all things delicious and their favorite food is none other than the classic human snack of pizza. In fact, the Vibrant Penguin will stop at nothing to get its hands (or rather, beak) on a fresh slice.

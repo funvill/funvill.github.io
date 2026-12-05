@@ -14,13 +14,13 @@ tags:
   - ideas
 excerpt: "Visited every Vancouver city park during COVID-19 and took a selfie at each one."
 header:
-  teaser: /uploads/2020/2020-parks-teaser.png
+  teaser: /uploads/2020/2020-parks-teaser.webp
 ---
 When the [COVID-19](https://en.wikipedia.org/wiki/Coronavirus_disease_2019) lockdown started in March of 2020, my office closed down and I started to Working From Home (WFH). My daily commute, walking to work, was the primary way I got exercise each day.  I rarely left the house for the first few weeks of COVID. The lack of daily exercise, the same four walls every day, and the general stress of COVID were causing me to be mildly depressed.
 
 My partner suggested that we go to all the parks in Vancouver for exercise, a COVID-19 project, and to get to know all the different neighborhoods in Vancouver. A quick google showed that there were [~250 parks](https://vancouver.ca/parks-recreation-culture/parks-gardens-and-beaches.aspx). If we went to a couple a day, we could see them all before the end of the year. With lots of parks on bike paths, we could potentially see a dozen or so parks on a single ride. As a way of confirming we had been to a park, we decided to do a selfie in front of each of the park signs and post it to social media. It took us seven and a half months to completed this project. We visited our last park on December 19th, 2020.
 
-![Map of all the parks in Vancouver](/public/uploads/2020/2020-VancouverParksMap.png "Map of all the parks in Vancouver")
+![Map of all the parks in Vancouver](/public/uploads/2020/2020-VancouverParksMap.webp "Map of all the parks in Vancouver")
 
 [map](https://www.google.com/maps/d/edit?mid=1N0yb4JCLJDdPRu4BCR7W86f9M5RGfTnC&usp=sharing)
 
@@ -52,93 +52,93 @@ This was a great project for COVID-19 (2020). It allowed us to explore different
 
 251 Parks, 167 with signs, 84 without signs
 
-![Photos of parks in Vancouver page 18](/public/uploads/2020/2020-page18_930x.png "Photos of parks in Vancouver page 18")
+![Photos of parks in Vancouver page 18](/public/uploads/2020/2020-page18_930x.webp "Photos of parks in Vancouver page 18")
 
 MacDonald Beach Park, Robson Park, Guelph Park, Sahalli Park, Lilian To Park, Thornton Park
 
-![Photos of parks in Vancouver page 19](/public/uploads/2020/2020-page19_930x.png "Photos of parks in Vancouver page 19")
+![Photos of parks in Vancouver page 19](/public/uploads/2020/2020-page19_930x.webp "Photos of parks in Vancouver page 19")
 
 Andy Livingstone Park, China Creek North Park, Pine street community gardens, Riley Park Community Garden, Ted and Mary Gric Rhododendron Garden, [Bloedel Conservatory](https://vancouver.ca/parks-recreation-culture/bloedel-conservatory.aspx)
 
-![Photos of parks in Vancouver page 20](/public/uploads/2020/2020-page20_930x.png "Photos of parks in Vancouver page 20")
+![Photos of parks in Vancouver page 20](/public/uploads/2020/2020-page20_930x.webp "Photos of parks in Vancouver page 20")
 
 Charleson Park, second beach, Trillium Park, MacLean Park, Grandville loop park
 
-![Photos of parks in Vancouver page 21](/public/uploads/2020/2020-page21_930x.png "Photos of parks in Vancouver page 21")
+![Photos of parks in Vancouver page 21](/public/uploads/2020/2020-page21_930x.webp "Photos of parks in Vancouver page 21")
 
 Seaforth Peace Park, Choklit Park, Nat Bailey Stadium, Riley park, Strathcona Linear Park, Charleson Park, Hilcrest park, Downtown Skateboard Park
 
-![Photos of parks in Vancouver page 22](/public/uploads/2020/2020-page22_930x.png "Photos of parks in Vancouver page 22")
+![Photos of parks in Vancouver page 22](/public/uploads/2020/2020-page22_930x.webp "Photos of parks in Vancouver page 22")
 
 Stanley Park,
 
-![Photos of parks in Vancouver page 23](/public/uploads/2020/2020-page23_930x.png "Photos of parks in Vancouver page 23")
+![Photos of parks in Vancouver page 23](/public/uploads/2020/2020-page23_930x.webp "Photos of parks in Vancouver page 23")
 
 Stanley Park,
 
-![Photos of parks in Vancouver page 24](/public/uploads/2020/2020-page24_930x.png "Photos of parks in Vancouver page 24")
+![Photos of parks in Vancouver page 24](/public/uploads/2020/2020-page24_930x.webp "Photos of parks in Vancouver page 24")
 
  Coopers' Park, Jean Beaty Park, Point Grey Road Park, Victoria Park, McSpadden Park, Kerrisdale Arena, Garden Park
 
-![Photos of parks in Vancouver page 25](/public/uploads/2020/2020-page25_930x.png "Photos of parks in Vancouver page 25")
+![Photos of parks in Vancouver page 25](/public/uploads/2020/2020-page25_930x.webp "Photos of parks in Vancouver page 25")
 
 Rupert Park, Dusty Greenwell Park, New Brighton Park, Charles Park, New Brighton pool, Garden Park, Templeton Park, Burrard View Park
 
-![Photos of parks in Vancouver page 26](/public/uploads/2020/2020-page26_930x.png "Photos of parks in Vancouver page 26")
+![Photos of parks in Vancouver page 26](/public/uploads/2020/2020-page26_930x.webp "Photos of parks in Vancouver page 26")
 
 Ron Basford Park, Vanier Park,
 
-![Photos of parks in Vancouver page 27](/public/uploads/2020/2020-page27_930x.png "Photos of parks in Vancouver page 27")
+![Photos of parks in Vancouver page 27](/public/uploads/2020/2020-page27_930x.webp "Photos of parks in Vancouver page 27")
 
 Vanier Park, Locarno Beach Park, Tatlow Park, Jean Beaty Park, Volunteer Park, Cultural Harmony Grove, Margaret Pigott Park
 
-![Photos of parks in Vancouver page 28](/public/uploads/2020/2020-page28_930x.png "Photos of parks in Vancouver page 28")
+![Photos of parks in Vancouver page 28](/public/uploads/2020/2020-page28_930x.webp "Photos of parks in Vancouver page 28")
 
 Point gray road park, Spanish Banks West park, Hadden Park, Kitsilano Beach Park
 
-![Photos of parks in Vancouver page 29](/public/uploads/2020/2020-page29_930x.png "Photos of parks in Vancouver page 29")
+![Photos of parks in Vancouver page 29](/public/uploads/2020/2020-page29_930x.webp "Photos of parks in Vancouver page 29")
 
-![Photos of parks in Vancouver page 30](/public/uploads/2020/2020-page30_930x.png "Photos of parks in Vancouver page 30")
+![Photos of parks in Vancouver page 30](/public/uploads/2020/2020-page30_930x.webp "Photos of parks in Vancouver page 30")
 
-![Photos of parks in Vancouver page 31](/public/uploads/2020/2020-page31_930x.png "Photos of parks in Vancouver page 31")
+![Photos of parks in Vancouver page 31](/public/uploads/2020/2020-page31_930x.webp "Photos of parks in Vancouver page 31")
 
-![Photos of parks in Vancouver page 32](/public/uploads/2020/2020-page32_930x.png "Photos of parks in Vancouver page 32")
+![Photos of parks in Vancouver page 32](/public/uploads/2020/2020-page32_930x.webp "Photos of parks in Vancouver page 32")
 
-![Photos of parks in Vancouver page 33](/public/uploads/2020/2020-page33_930x.png "Photos of parks in Vancouver page 33")
+![Photos of parks in Vancouver page 33](/public/uploads/2020/2020-page33_930x.webp "Photos of parks in Vancouver page 33")
 
-![Photos of parks in Vancouver page 34](/public/uploads/2020/2020-page34_930x.png "Photos of parks in Vancouver page 34")
+![Photos of parks in Vancouver page 34](/public/uploads/2020/2020-page34_930x.webp "Photos of parks in Vancouver page 34")
 
-![Photos of parks in Vancouver page 35](/public/uploads/2020/2020-page35_930x.png "Photos of parks in Vancouver page 35")
+![Photos of parks in Vancouver page 35](/public/uploads/2020/2020-page35_930x.webp "Photos of parks in Vancouver page 35")
 
 Pandora Park, Alice Townley Park, Momiji Garden, Mosaic Creek Park
 
-![Photos of parks in Vancouver page 36](/public/uploads/2020/2020-page36_930x.png "Photos of parks in Vancouver page 36")
+![Photos of parks in Vancouver page 36](/public/uploads/2020/2020-page36_930x.webp "Photos of parks in Vancouver page 36")
 
-![Photos of parks in Vancouver page 37](/public/uploads/2020/2020-page37_930x.png "Photos of parks in Vancouver page 37")
+![Photos of parks in Vancouver page 37](/public/uploads/2020/2020-page37_930x.webp "Photos of parks in Vancouver page 37")
 
-![Photos of parks in Vancouver page 38](/public/uploads/2020/2020-page38_930x.png "Photos of parks in Vancouver page 38")
+![Photos of parks in Vancouver page 38](/public/uploads/2020/2020-page38_930x.webp "Photos of parks in Vancouver page 38")
 
-![Photos of parks in Vancouver page 39](/public/uploads/2020/2020-page39_930x.png "Photos of parks in Vancouver page 39")
+![Photos of parks in Vancouver page 39](/public/uploads/2020/2020-page39_930x.webp "Photos of parks in Vancouver page 39")
 
-![Photos of parks in Vancouver page 40](/public/uploads/2020/2020-page40_930x.png "Photos of parks in Vancouver page 40")
+![Photos of parks in Vancouver page 40](/public/uploads/2020/2020-page40_930x.webp "Photos of parks in Vancouver page 40")
 
-![Photos of parks in Vancouver page 41](/public/uploads/2020/2020-page41_930x.png "Photos of parks in Vancouver page 41")
+![Photos of parks in Vancouver page 41](/public/uploads/2020/2020-page41_930x.webp "Photos of parks in Vancouver page 41")
 
-![Photos of parks in Vancouver page 42](/public/uploads/2020/2020-page42_930x.png "Photos of parks in Vancouver page 42")
+![Photos of parks in Vancouver page 42](/public/uploads/2020/2020-page42_930x.webp "Photos of parks in Vancouver page 42")
 
-![Photos of parks in Vancouver page 43](/public/uploads/2020/2020-page43_930x.png "Photos of parks in Vancouver page 43")
+![Photos of parks in Vancouver page 43](/public/uploads/2020/2020-page43_930x.webp "Photos of parks in Vancouver page 43")
 
-![Photos of parks in Vancouver page 44](/public/uploads/2020/2020-page44_930x.png "Photos of parks in Vancouver page 44")
+![Photos of parks in Vancouver page 44](/public/uploads/2020/2020-page44_930x.webp "Photos of parks in Vancouver page 44")
 
-![Photos of parks in Vancouver page 45](/public/uploads/2020/2020-page45_930x.png "Photos of parks in Vancouver page 45")
+![Photos of parks in Vancouver page 45](/public/uploads/2020/2020-page45_930x.webp "Photos of parks in Vancouver page 45")
 
-![Photos of parks in Vancouver page 46](/public/uploads/2020/2020-page46_930x.png "Photos of parks in Vancouver page 46")
+![Photos of parks in Vancouver page 46](/public/uploads/2020/2020-page46_930x.webp "Photos of parks in Vancouver page 46")
 
-![Photos of parks in Vancouver page 47](/public/uploads/2020/2020-page47_930x.png "Photos of parks in Vancouver page 47")
+![Photos of parks in Vancouver page 47](/public/uploads/2020/2020-page47_930x.webp "Photos of parks in Vancouver page 47")
 
-![Photos of parks in Vancouver page 48](/public/uploads/2020/2020-page48_930x.png "Photos of parks in Vancouver page 48")
+![Photos of parks in Vancouver page 48](/public/uploads/2020/2020-page48_930x.webp "Photos of parks in Vancouver page 48")
 
-![Photos of parks in Vancouver page 49](/public/uploads/2020/2020-page49_930x.png "Photos of parks in Vancouver page 49")
+![Photos of parks in Vancouver page 49](/public/uploads/2020/2020-page49_930x.webp "Photos of parks in Vancouver page 49")
 
 **Parks with signs:**
 

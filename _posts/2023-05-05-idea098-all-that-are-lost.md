@@ -19,7 +19,7 @@ GeoHashing on a pendant for exploring the world
 
 ## Description
 
-<img src='\public\uploads\2023\geohashing.png' alt='geohashing' title='geohashing' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">A small pendant maybe 1-1.5 inches across with a LCD in the center. Covered in resin, should look ornate and very pretty. Maybe use one of the [round LCDs](https://www.amazon.ca/1-28inch-Display-Resolution-Interface-Raspberry/dp/B08VGT2T42)
+<img src='\public\uploads\2023\geohashing.webp' alt='geohashing' title='geohashing' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">A small pendant maybe 1-1.5 inches across with a LCD in the center. Covered in resin, should look ornate and very pretty. Maybe use one of the [round LCDs](https://www.amazon.ca/1-28inch-Display-Resolution-Interface-Raspberry/dp/B08VGT2T42)
 
 The LCD has a compass image on it with an arrow that is pointing in a direction. The device has a [GPS](https://en.wikipedia.org/wiki/Global_Positioning_System) built in to help with the direction, and get the current time/date and location.
 

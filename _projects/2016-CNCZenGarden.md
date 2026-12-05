@@ -1,7 +1,7 @@
 ---
 title: "(2016) CNC Zen Garden"
 date: 2016-01-01 00:00:00
-slug: 2016-CNCZenGarden
+slug: 2016-cnc-zen-garden
 categories:
   - Projects
 tags:
@@ -12,7 +12,7 @@ tags:
   - photo
 excerpt: "A Zen garden where a CoreXY CNC platform moves a magnet under the sand to drag a steel ball bearing through patterns."
 header:
-  teaser: /uploads/teaser_2016_CNC_Zen_Garden.png
+  teaser: /uploads/teaser_2016_CNC_Zen_Garden.webp
 ---
 
 The Autonomous CNC Zen Garden project is a machine that creates intricate patterns by dragging a metal ball bearing around in the sand. The ball bearing is moved by an unseen magnet beneath the sand box using a CNC platform. The CNC platform is modeled after a CoreXY pattern that only uses two motors similar to an etch-a-sketch.

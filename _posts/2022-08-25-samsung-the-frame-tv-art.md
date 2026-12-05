@@ -19,4 +19,4 @@ I was having a problem finding artwork that fit this specific 16:9 ratio but wit
 
 I created this project primarily to learn [NuxtJS framework](https://nuxtjs.org/), and [VueJS](https://vuejs.org/) and to share the images I created using [Mid Journey](https://www.midjourney.com/) for the [Samsung 'The Frame' TV](https://www.samsung.com/ca/lifestyle-tvs/the-frame/).
 
-<a href='/ArtSamsungTheFrameTV/'><img src='/public/uploads/2022/preview-art-for-samsung-the-frame-tv.png' alt='Screenshot art-for-samsung-the-frame-tv project' /></a>
+<a href='/ArtSamsungTheFrameTV/'><img src='/public/uploads/2022/preview-art-for-samsung-the-frame-tv.webp' alt='Screenshot art-for-samsung-the-frame-tv project' /></a>

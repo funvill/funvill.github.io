@@ -3,6 +3,7 @@ import path from 'node:path';
 import { Marked } from 'marked';
 import { gfmHeadingId } from 'marked-gfm-heading-id';
 import { parseDocument } from 'yaml';
+import { imageSize } from 'image-size';
 
 const marked = new Marked({
   gfm: true,
@@ -37,6 +38,7 @@ export type ContentEntry = {
   categories: string[];
   tags: string[];
   header: HeaderMeta;
+  shareImage?: string;     // preview image for og:image / twitter:image (teaser, else first image in the post)
   html: string;
   rawContent: string;
   headings: { depth: number; text: string; slug: string }[];
@@ -128,6 +130,72 @@ function absoluteUrl(url: string) {
   return `${SITE_URL}${url}`;
 }
 
+const SHAREABLE_IMAGE = /\.(png|jpe?g|gif|webp)$/i;
+
+// Social preview fallback: the first image in the post that a crawler can show.
+// Local images must exist in public/ (some old posts point at files that are gone);
+// external images are only trusted from YouTube, since most old hotlinked hosts are dead. SVGs are skipped because Slack, Bluesky and others reject them.
+function firstShareableImage(html: string) {
+  for (const match of html.matchAll(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/gi)) {
+    const src = match[1].trim();
+    const bare = src.split(/[?#]/)[0];
+    if (!SHAREABLE_IMAGE.test(bare)) continue;
+    if (src.startsWith('/') && !src.startsWith('//')) {
+      let file: string;
+      try { file = decodeURIComponent(bare); } catch { file = bare; }
+      if (fs.existsSync(path.join(ROOT, 'public', file))) return src;
+    } else if (/^https:\/\/(img\.youtube\.com|i\.ytimg\.com)\//i.test(src)) {
+      return src;
+    }
+  }
+  return undefined;
+}
+
+// Image tags in rendered posts: give local images their width and height so
+// the page doesn't jump as they load, and lazy-load all but the first image.
+const sizeCache = new Map<string, { width: number; height: number } | null>();
+
+function localImageSize(src: string) {
+  if (!src.startsWith('/') || src.startsWith('//')) return null;
+  let file = src.split(/[?#]/)[0];
+  try { file = decodeURIComponent(file); } catch { /* keep as is */ }
+  if (sizeCache.has(file)) return sizeCache.get(file)!;
+  let size: { width: number; height: number } | null = null;
+  try {
+    const full = path.join(ROOT, 'public', file);
+    if (fs.existsSync(full)) {
+      const result = imageSize(fs.readFileSync(full));
+      if (result.width && result.height) size = { width: result.width, height: result.height };
+    }
+  } catch { /* unreadable or unknown format: leave the tag alone */ }
+  sizeCache.set(file, size);
+  return size;
+}
+
+export function enhanceImages(html: string) {
+  let index = 0;
+  return html.replace(/<img\b([^>]*?)(\s*\/?)>/gi, (tag, attrs: string, close: string) => {
+    const first = index++ === 0;
+    let extra = '';
+    if (!/\bloading\s*=/i.test(attrs) && !first) extra += ' loading="lazy"';
+    if (!/\bdecoding\s*=/i.test(attrs)) extra += ' decoding="async"';
+    const hasWidth = /\bwidth\s*=/i.test(attrs);
+    const hasHeight = /\bheight\s*=/i.test(attrs);
+    if (!hasHeight) {
+      const src = attrs.match(/\bsrc\s*=\s*["']([^"']+)["']/i)?.[1];
+      const size = src ? localImageSize(src) : null;
+      if (size) {
+        if (!hasWidth) extra += ` width="${size.width}" height="${size.height}"`;
+        else {
+          const w = Number(attrs.match(/\bwidth\s*=\s*["']?(\d+)["']?/i)?.[1]);
+          if (w > 0) extra += ` height="${Math.round((w * size.height) / size.width)}"`;
+        }
+      }
+    }
+    return `<img${attrs}${extra}${close}>`;
+  });
+}
+
 function listFiles(dir: string) {
   return fs.readdirSync(dir)
     .filter((name) => fs.statSync(path.join(dir, name)).isFile())
@@ -174,7 +242,7 @@ function renderMarkdown(content: string) {
       text: token.text,
       slug: token.tokens?.find?.((t: any) => t.type === 'text')?.text ? slugify(token.text) : slugify(token.text)
     }));
-  const html = marked.parser(tokens) as string;
+  const html = enhanceImages(marked.parser(tokens) as string);
   return { html, headings };
 }
 
@@ -205,6 +273,8 @@ function createEntry(filePath: string, collection: ContentEntry['collection']): 
       ? `/${slug}/`
       : `/${collection}/${slug}/`;
   const rendered = renderMarkdown(parsed.content);
+  const teaser = normalizePublicUrl(data.header?.teaser);
+  const gallery = Array.isArray(data.gallery) ? data.gallery.map((item) => normalizePublicUrl(String(item))!) : undefined;
   return {
     id: `${collection}:${slug}`,
     slug,
@@ -221,22 +291,33 @@ function createEntry(filePath: string, collection: ContentEntry['collection']): 
     tags: ensureArray(data.tags),
     header: {
       ...(data.header ?? {}),
-      teaser: normalizePublicUrl(data.header?.teaser)
+      teaser
     } as HeaderMeta,
+    shareImage: teaser ?? gallery?.[0] ?? firstShareableImage(rendered.html),
     html: rendered.html,
     rawContent: parsed.content,
     headings: rendered.headings,
-    draft: false,
+    draft: data.hidden === true || data.published === false,
     species: data.species ? String(data.species) : undefined,
     prompt: data.prompt ? String(data.prompt) : undefined,
     midjourney: data.midjourney ? String(data.midjourney) : undefined,
     instagram: data.instagram ? String(data.instagram) : undefined,
     twitter: data.twitter ? String(data.twitter) : undefined,
     facebook: data.facebook ? String(data.facebook) : undefined,
-    gallery: Array.isArray(data.gallery) ? data.gallery.map((item) => normalizePublicUrl(String(item))!) : undefined,
+    gallery,
     toc: Boolean(data.toc),
     comments: data.comments !== false
   };
+}
+
+// Flocking AI files have no excerpt; describe each bird from its own fields
+// so the 300 pages don't all share the site description.
+function flockingDescription(entry: ContentEntry) {
+  const bird = entry.species ? `an imaginary ${entry.species}` : 'an imaginary bird';
+  const text = `${entry.title}, ${bird} made with Midjourney for the Flocking AI project.`;
+  if (!entry.prompt) return text;
+  const withPrompt = `${text} Prompt: "${entry.prompt.trim()}"`;
+  return withPrompt.length <= 160 ? withPrompt : `${withPrompt.slice(0, 156).replace(/\s+\S*$/, '')}…"`;
 }
 
 let postsCache: ContentEntry[] | undefined;
@@ -251,11 +332,12 @@ export function getSiteMeta() {
     author: 'Steven Smethurst',
     description: 'Steven Smethurst is a Vancouver based Maker, Hacker, Coder, Artist, and all around great guy!',
     nav: [
-      { href: '/about', label: 'About' },
-      { href: '/projects', label: 'Projects' },
-      { href: '/blog', label: 'Blog' },
-      { href: '/uses', label: 'Tools' },
-      { href: '/cv', label: 'CV' }
+      { href: '/about/', label: 'About' },
+      { href: '/projects/', label: 'Projects' },
+      { href: '/blog/', label: 'Blog' },
+      { href: '/gallery/', label: 'Gallery' },
+      { href: '/uses/', label: 'Tools' },
+      { href: '/cv/', label: 'CV' }
     ],
     social: [
       { href: 'https://mastodon.social/@funvill', label: 'Mastodon' },
@@ -284,7 +366,10 @@ export function getProjects() {
 
 export function getFlockingAiEntries() {
   if (!flockingCache) {
-    flockingCache = listFiles(FLOCKING_DIR).map((file) => createEntry(path.join(FLOCKING_DIR, file), 'flockingai'));
+    flockingCache = listFiles(FLOCKING_DIR)
+      .map((file) => createEntry(path.join(FLOCKING_DIR, file), 'flockingai'))
+      .filter((entry) => !entry.draft)
+      .map((entry) => ({ ...entry, description: entry.description ?? flockingDescription(entry) }));
     flockingCache.sort((a, b) => (b.date?.getTime() ?? 0) - (a.date?.getTime() ?? 0) || a.slug.localeCompare(b.slug));
   }
   return flockingCache;
@@ -385,4 +470,84 @@ export function groupPostsByYear() {
 
 export function canonical(pathname: string) {
   return absoluteUrl(pathname);
+}
+
+// ---------- structured data (JSON-LD) ----------
+
+const AUTHOR_SAME_AS = [
+  'https://mastodon.social/@funvill',
+  'https://github.com/funvill',
+  'https://instagram.com/funvill',
+  'https://www.linkedin.com/in/funvill',
+  'https://www.youtube.com/@funvill',
+  'https://stackoverflow.com/users/5276',
+  'https://www.inaturalist.org/people/funvill',
+  'https://twitter.com/funvill'
+];
+
+function author() {
+  return { '@type': 'Person', '@id': `${SITE_URL}/#person`, name: 'Steven Smethurst', url: `${SITE_URL}/` };
+}
+
+// For the home page: who the site is about, and the site itself (with search).
+export function personJsonLd() {
+  return [
+    {
+      '@context': 'https://schema.org',
+      ...author(),
+      image: `${SITE_URL}/uploads/steven-smethurst.webp`,
+      jobTitle: 'CTO',
+      worksFor: { '@type': 'Organization', name: 'Chipkin Automation Systems' },
+      description: getSiteMeta().description,
+      address: { '@type': 'PostalAddress', addressLocality: 'Vancouver', addressRegion: 'BC', addressCountry: 'CA' },
+      sameAs: AUTHOR_SAME_AS
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      name: 'A Blue Star',
+      url: `${SITE_URL}/`,
+      author: { '@id': `${SITE_URL}/#person` },
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${SITE_URL}/search/?q={search_term_string}`,
+        'query-input': 'required name=search_term_string'
+      }
+    }
+  ];
+}
+
+// For a post, project or Flocking AI entry.
+export function articleJsonLd(entry: ContentEntry) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': entry.collection === 'posts' ? 'BlogPosting' : 'CreativeWork',
+    headline: entry.title,
+    description: entry.description,
+    url: absoluteUrl(entry.permalink),
+    mainEntityOfPage: absoluteUrl(entry.permalink),
+    datePublished: entry.date?.toISOString(),
+    image: entry.shareImage ? absoluteUrl(entry.shareImage) : undefined,
+    keywords: entry.tags.length ? entry.tags.join(', ') : undefined,
+    author: author(),
+    publisher: author()
+  };
+}
+
+// For a gallery photo page.
+export function photoJsonLd(photo: { title: string; description: string | null; full: string; date: string | null; slug: string; locationName: string | null }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ImageObject',
+    name: photo.title,
+    description: photo.description ?? undefined,
+    contentUrl: absoluteUrl(photo.full),
+    url: `${SITE_URL}/gallery/${photo.slug}/`,
+    dateCreated: photo.date ?? undefined,
+    contentLocation: photo.locationName ? { '@type': 'Place', name: photo.locationName } : undefined,
+    creator: author(),
+    creditText: 'Steven Smethurst',
+    copyrightNotice: 'Steven Smethurst'
+  };
 }

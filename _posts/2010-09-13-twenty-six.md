@@ -17,7 +17,7 @@ Of course the odds are always in the operator&quot;s favor.
 <strong>
 What you Need to Play</strong>
 <ul>
-	<li>10 dice</li>
+    <li>10 dice</li>
 </ul>
 <strong>
 The Object of the Game</strong>

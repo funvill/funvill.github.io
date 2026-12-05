@@ -16,7 +16,7 @@ How do you tell the size of a file in win32?
 This method will fail on files greater then 4GB, and its slower then other methods but it quick and easy as long as you are not dealing with files greater then 4gb.
 <pre>FILE * h_file = NULL ;
 if( h_file = fopen( h_file, "rb" )  != NULL ) {
-	fseek(h_file, 0, SEEK_END);
-	long file_size = ftell(h_file);
-	fclose( h_file );
+    fseek(h_file, 0, SEEK_END);
+    long file_size = ftell(h_file);
+    fclose( h_file );
 }</pre>

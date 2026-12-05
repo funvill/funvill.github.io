@@ -20,7 +20,7 @@ Yet another [brain dump](https://en.wikipedia.org/wiki/Brain_dump) post. (*brain
 
 ## Laser cutter / CNC
 
-- [Squid Hunter model](https://twitter.com/Workshopshed/status/1218511220787097600) - Wooden spinning submarine chasing a squid. Its a kit from [Solarbotics](https://solarbotics.com/), [The Solarbotics Squid Hunting CarouSol Kit](https://solarbotics.com/product/60425) 
+- [Squid Hunter model](https://twitter.com/Workshopshed/status/1218511220787097600) - Wooden spinning submarine chasing a squid. Its a kit from [Solarbotics](https://solarbotics.com/), [The Solarbotics Squid Hunting CarouSol Kit](https://solarbotics.com/product/60425)
 - [Ariba Box](https://aribabox.com/) - A list of simple CNC plans for cheap. They have a youtube series as well that goes thought the [design process and assembly](https://www.youtube.com/channel/UCirX-5FVCqp9dV1mJpU8UzA).  
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/-qbYxFqCE2Q" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

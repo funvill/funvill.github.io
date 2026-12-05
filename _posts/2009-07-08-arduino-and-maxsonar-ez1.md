@@ -15,10 +15,10 @@ excerpt: "Hooking a MaxSonar EZ1 ultrasonic rangefinder to an Arduino, debugging
 
 <hr />I found a <a href="http://www.maxbotix.com/">MAX Sonar EZ1</a> sensor at my local electronics store and decided to try it out. The selling features of this sensor for me was
 <ul>
-	<li>Cheap (&lt; $20), and immediately available, (impulse buy)</li>
-	<li>Analog and serial pins, with documentation, oh how I love documentation on electronic parts.</li>
-	<li>Operated on 5v, the arduino has a 5V Pin making it as easy as can be to hook it up to the board.</li>
-	<li>Mounting holes.</li>
+    <li>Cheap (&lt; $20), and immediately available, (impulse buy)</li>
+    <li>Analog and serial pins, with documentation, oh how I love documentation on electronic parts.</li>
+    <li>Operated on 5v, the arduino has a 5V Pin making it as easy as can be to hook it up to the board.</li>
+    <li>Mounting holes.</li>
 </ul>
 I mounted the sensor on an €˜L&quot; bracket and pointed it at a wall about 36 inches away. I connected the GRD, 5V, Analog pin to my Arduino chip and started reading data. After playing around with it for a while, I found it hard to get reliable data from this sensor.
 

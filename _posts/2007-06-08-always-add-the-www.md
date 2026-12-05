@@ -17,15 +17,15 @@ You can force your users browser to redirect to the www version with a Mod Rewri
 
 <strong>Directions </strong>
 <ol>
-	<li>Create a new file called <em>.htaccess</em></li>
-	<li>Copy and past the snippet below in to the file.
+    <li>Create a new file called <em>.htaccess</em></li>
+    <li>Copy and past the snippet below in to the file.
 <blockquote> RewriteEngine on
 RewriteBase /
 # Always add the www
 RewriteCond %{HTTP_HOST} !^www.abluestar.com$
 RewriteRule ^.*$ http://www.abluestar.com%{REQUEST_URI} [R=301,L]</blockquote>
 </li>
-	<li>Replace 'abluestar.com' with your domain (replace in two locations)</li>
-	<li>Upload the file to your base directory on your web server.</li>
+    <li>Replace 'abluestar.com' with your domain (replace in two locations)</li>
+    <li>Upload the file to your base directory on your web server.</li>
 </ol>
 The next time your users try to browse to your non 'www' version of your website they will be automatically forwarded to you  www version.

@@ -20,19 +20,19 @@ Join us
 
 <strong>What we will be doing</strong>
 <ol>
-	<li>Installing and Updating the OS working on your RPi</li>
-	<li>Connecting and using SSH on your Raspberry PI</li>
-	<li>Installing the <a href="https://vancouver.hackspace.ca/wp/2013/02/04/raspberry-pi-python-webide-gpio-pins-blink-sketch-tuesday-feb-5th/(http://learn.adafruit.com/webide/overview">WebIDE</a>,</li>
-	<li>Using <a href="http://www.python.org/">Python</a> and the GPIO pins to get an LED to blink.</li>
+    <li>Installing and Updating the OS working on your RPi</li>
+    <li>Connecting and using SSH on your Raspberry PI</li>
+    <li>Installing the <a href="https://vancouver.hackspace.ca/wp/2013/02/04/raspberry-pi-python-webide-gpio-pins-blink-sketch-tuesday-feb-5th/(http://learn.adafruit.com/webide/overview">WebIDE</a>,</li>
+    <li>Using <a href="http://www.python.org/">Python</a> and the GPIO pins to get an LED to blink.</li>
 </ol>
 <div>
 
 <strong>Things you will need</strong>
 <ul>
-	<li><a href="http://www.raspberrypi.org/">A Raspberry PI</a></li>
-	<li>A power supply (&gt;= 750 mA) and Mico USB cable for your Raspberry PI (Note: Power supplies are available in the vending machine)</li>
-	<li>A keyboard and mouse, (VHS has a very limited amount of spare keyboards)</li>
-	<li>A laptop (VHS has spare laptops)</li>
+    <li><a href="http://www.raspberrypi.org/">A Raspberry PI</a></li>
+    <li>A power supply (&gt;= 750 mA) and Mico USB cable for your Raspberry PI (Note: Power supplies are available in the vending machine)</li>
+    <li>A keyboard and mouse, (VHS has a very limited amount of spare keyboards)</li>
+    <li>A laptop (VHS has spare laptops)</li>
 </ul>
 </div>
 <strong>Where: </strong>

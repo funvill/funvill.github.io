@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/113-marcus.png
+  teaser    : /public/uploads/flockingai/113-marcus.webp
 prompt: BIRD lookin into a mirror, on drugs, mirrored glasses, exaggerated face, scared, freaking out, transmetropolitan, transhumanist , on a white background
 midjourney: https://www.midjourney.com/app/jobs/24d677da-7585-43fa-8d47-6d64ce4faf7c
 instagram: https://www.instagram.com/p/CmEncfbvI2_/
 twitter: https://twitter.com/FlockingAI/status/1602317360932610050
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02wLKrXaLZ1h1HzAFBxBMmYAH4CPSFZ6BGqXnmKTdTPJDawiHX23PH8KVbm17CL12jl
 gallery: 
-  - /public/uploads/flockingai/113-marcus.png
+  - /public/uploads/flockingai/113-marcus.webp
 ---
 
 

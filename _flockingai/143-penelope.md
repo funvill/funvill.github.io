@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/143-penelope.png
+  teaser    : /public/uploads/flockingai/143-penelope.webp
 prompt: flea coveredc bird, cartoon , on a white background
 midjourney: https://www.midjourney.com/app/jobs/c1cf3eaf-8d29-4edc-a544-5ce2e5cd1a1b
 instagram: https://www.instagram.com/p/CnPSgBOPGpo/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0aXF9G7jnkvy1PPZS3AHkJH6h1vgBwWWMmceXff761bSfj8UrUrXk5dDXqdQXyexhl
 gallery: 
-  - /public/uploads/flockingai/143-penelope.png
+  - /public/uploads/flockingai/143-penelope.webp
 ---
 
 The Yellow-Beaked Yowler is a truly unique and extraordinary bird. Native to the mystical land of Eldrida, these creatures have adapted to thrive in the dark, enchanted forests that cover much of the land. With their powerful claws and feisty disposition, they are not to be underestimated.

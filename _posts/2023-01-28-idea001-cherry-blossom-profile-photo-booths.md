@@ -44,7 +44,7 @@ I get practice with portrait photography, people get semi-professional photos of
 
 Below is an example hand held cell phone camera from 2022.
 
-<img src='/public/uploads/2023/cherry-blossom-profile-photo-booths.png' alt='Example Cherry Blossom Profile Photo'/>
+<img src='/public/uploads/2023/cherry-blossom-profile-photo-booths.webp' alt='Example Cherry Blossom Profile Photo'/>
 
 ## Who is the market
 

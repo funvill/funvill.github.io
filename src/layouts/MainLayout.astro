@@ -18,6 +18,7 @@ interface Props {
   type?: 'website' | 'article';
   publishedTime?: Date;    // for article:published_time
   tags?: string[];         // for article:tag (repeated)
+  jsonLd?: object | object[]; // schema.org structured data
 }
 
 const meta = getSiteMeta();
@@ -28,18 +29,24 @@ const {
   image,
   type = 'website',
   publishedTime,
-  tags = []
+  tags = [],
+  jsonLd
 } = Astro.props;
 const pageTitle = title ? `${title} | ${meta.title}` : meta.title;
 const canonicalUrl = canonical(pathname);
 
 // OG/Twitter image: resolve to absolute URL. Crawlers reject relative paths.
-const DEFAULT_OG_IMAGE = '/uploads/teaser_2015_pocket_universe.png';
+// Pages with no image of their own get the blue star logo as a small "summary" card,
+// rather than a large picture from an unrelated post.
+const DEFAULT_OG_IMAGE = '/android-chrome-192x192.png';
 const rawImage = image ?? DEFAULT_OG_IMAGE;
+const twitterCard = image ? 'summary_large_image' : 'summary';
 const absoluteImage = rawImage.startsWith('http')
   ? rawImage
   : `${meta.siteUrl}${rawImage.startsWith('/') ? rawImage : `/${rawImage}`}`;
 const twitterHandle = '@funvill';
+// Escape "<" so a title containing "</script>" can't end the tag early.
+const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, '\x5cu003c') : undefined;
 
 const navLinks = meta.nav;
 
@@ -59,12 +66,13 @@ const socialLinks = [
 ];
 
 const footerLinks = [
-  { href: '/about', label: 'About' },
-  { href: '/projects', label: 'Projects' },
-  { href: '/blog', label: 'Blog' },
-  { href: '/cv', label: 'CV' },
-  { href: '/uses', label: 'Tools' },
-  { href: '/sitemap', label: 'Sitemap' },
+  { href: '/about/', label: 'About' },
+  { href: '/projects/', label: 'Projects' },
+  { href: '/blog/', label: 'Blog' },
+  { href: '/gallery/', label: 'Gallery' },
+  { href: '/cv/', label: 'CV' },
+  { href: '/uses/', label: 'Tools' },
+  { href: '/sitemap/', label: 'Sitemap' },
   { href: '/feed.xml', label: 'RSS Feed' },
 ];
 ---
@@ -94,7 +102,7 @@ const footerLinks = [
     {type === 'article' && tags.map((tag) => (
       <meta property="article:tag" content={tag} />
     ))}
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content={twitterCard} />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absoluteImage} />
@@ -102,6 +110,7 @@ const footerLinks = [
     <meta name="twitter:creator" content={twitterHandle} />
     <meta name="google-site-verification" content="0zKuGt2hC1SFUVt9rmmeDHiUnoN3rVnfOvrc5gUsO7k" />
     <meta name="msvalidate.01" content="7FC72B4F92E9B0B16A5E0E714E4E3497" />
+    {jsonLdText && <script type="application/ld+json" set:html={jsonLdText} />}
     <link rel="alternate" type="application/rss+xml" title="A Blue Star Feed" href="/feed.xml" />
     <!-- Fonts self-hosted via @fontsource (see frontmatter imports). Icons via astro-icon. -->
     <!-- CSS shim for the three legacy Font Awesome classes still used inline in old markdown
@@ -158,7 +167,8 @@ const footerLinks = [
         --surface-page: var(--gray-50); --surface-card: var(--gray-0); --surface-invert: var(--blue-950);
         --text-strong: var(--gray-950); --text-body: var(--gray-800); --text-muted: var(--gray-600);
         --text-faint: var(--gray-400); --text-invert: var(--gray-0); --text-link: var(--blue-500);
-        --text-link-hover: var(--blue-600); --border-ink: var(--ink); --focus-ring: var(--cyan-400);
+        --text-link-hover: var(--blue-600); --border-ink: var(--ink); --border-strong: var(--gray-300); --focus-ring: var(--cyan-400);
+        --danger-500: #E5484D;
         --accent-glow: var(--cyan-400); --accent-spark: var(--gold-400); --accent-art: var(--magenta-400);
         /* Typography */
         --font-display: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
@@ -685,7 +695,10 @@ const footerLinks = [
         text-transform: uppercase;
         letter-spacing: var(--ls-mono);
       }
-      .article-body { font-size: var(--fs-base); line-height: var(--lh-relaxed); color: var(--text-body); }
+      /* Reading size: 18px text in a column of about 70 characters, centred in its card. */
+      .article-body { font-size: var(--fs-md); line-height: var(--lh-relaxed); color: var(--text-body); max-width: 70ch; margin-inline: auto; }
+      .article-body :where(h2) { font-size: var(--fs-xl); }
+      .article-body :where(h3) { font-size: var(--fs-lg); }
       .article-body img { border-radius: var(--radius-md); border: 2px solid var(--gray-200); }
       .article-body iframe { width: 100%; max-width: 100%; border: 0; border-radius: var(--radius-md); }
       .article-body table { width: 100%; border-collapse: collapse; }
@@ -867,7 +880,7 @@ const footerLinks = [
   <body>
     <header class="site-header">
       <div class="shell site-header__inner">
-        <a class="brand" href="/about" aria-label="A Blue Star — home">
+        <a class="brand" href="/" aria-label="A Blue Star — home">
           <svg class="brand__logo" viewBox="-8 -8 116 116" aria-hidden="true">
             <polygon
               points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38"

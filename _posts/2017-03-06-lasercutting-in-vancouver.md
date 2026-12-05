@@ -33,7 +33,7 @@ When I got a laser cutter for the first time I was hooked. I spent every spare m
 Most of my open source laser cutter projects can be found in my github repos. ( [@funvill](https://github.com/funvill?tab=repositories) )
 
 - [Laser cut wooden maps with public data](https://www.instructables.com/id/Laser-cut-wooden-maps-with-public-data/)
-- [The 100 day project](/projects/2015-The100DayProject) - Most of the projects are done with a laser cutter.
+- [The 100 day project](/projects/2015-the-100-day-project) - Most of the projects are done with a laser cutter.
 - [50x50cm branches light box](https://www.instagram.com/p/BGUzWsNg5Xm/?taken-by=funvill)
 - [Layered paper craft of the iron giant](https://www.instagram.com/p/5tRMI1A5Xu/?taken-by=funvill)
 
@@ -55,12 +55,12 @@ ToDo:
 - [A Guide to buying your first laser cutter](http://makezine.com/2015/12/02/a-guide-to-buying-your-first-laser-cutter/)
 - [Tips for buying a laser cutter/engraver](https://www.instructables.com/id/Tips-for-buying-a-laser-cutterengraver/)
 
-
 ## The experts and where to get inspiration
 
 So many great resources for laser cutting. This section will grow over time as I add new resources.
 
 ### Instagram
+
 [Instagram](https://www.instagram.com/explore/tags/lasercutting/?hl=en) is a great place to start.
 
 - [@tomskym](https://www.instagram.com/tomskym/) - Martin Tomsky Illustrator and laser cutterer.
@@ -83,7 +83,6 @@ So many great resources for laser cutting. This section will grow over time as I
 - [Sketch Chair](http://www.sketchchair.cc) - SketchChair is a free, open-source software tool that allows anyone to easily design and build their own digitally fabricated furniture.
 - [Open Design Furniture](http://www.opendesignfurniture.com/) - An Amazing collection of open source furniture from many different sites and designers.
 - [Pedro Terra LAB](http://www.pedroterralab.com/open-source-furniture/) - Pedro Terra LAB Open source furniture.
-
 
 ## Places to avoid
 

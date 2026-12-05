@@ -21,6 +21,6 @@ I have been buying 1 new one every week for the last 2 years and amounted a dece
 I'm going, you should go too.
 Say hi if you see me!
 
-<a href="/public/uploads/2007/10/baxposter.jpg"></a>
-<p style="text-align: center"><a href="/public/uploads/2007/10/baxposter.jpg"><img src="/public/uploads/2007/10/baxposter.jpg" /></a></p>
-<p style="text-align: center"><a href="/public/uploads/2007/10/collection_list.jpg"><img src="/public/uploads/2007/10/collection_list1.jpg" /></a></p>
+<a href="/public/uploads/2007/10/baxposter.webp"></a>
+<p style="text-align: center"><a href="/public/uploads/2007/10/baxposter.webp"><img alt="BaxBear release party poster" src="/public/uploads/2007/10/baxposter.webp" /></a></p>
+<p style="text-align: center"><a href="/public/uploads/2007/10/collection_list.webp"><img alt="BaxBear collection list" src="/public/uploads/2007/10/collection_list1.webp" /></a></p>

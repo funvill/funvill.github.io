@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/139-logan.png
+  teaser    : /public/uploads/flockingai/139-logan.webp
 prompt: cowboy hat on BIRD, t-shirt design, minimalist, vector
 midjourney: https://www.midjourney.com/app/jobs/5842877f-4b5a-48b1-8062-f7413d1cb6a6
 instagram: https://www.instagram.com/p/CnE_UnPPL3Q/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0t64k1a2BgKaie2WWLaq2RCcGNAwnUx3QsWZ7U3qd9bwnBEfMAwStuQBCsakcCkXGl
 gallery: 
-  - /public/uploads/flockingai/139-logan.png
+  - /public/uploads/flockingai/139-logan.webp
 ---
 
 The Stoic Hatmaker is a majestic and mysterious bird that can be found in the arid desert regions of the world. It is a master of disguise, blending in seamlessly with the sandy terrain and rocky outcrops of its habitat.

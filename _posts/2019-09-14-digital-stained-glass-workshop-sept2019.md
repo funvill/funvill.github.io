@@ -16,9 +16,8 @@ tags:
   - vancouver
 excerpt: "A workshop at MakerLabs Vancouver where attendees design a 9x9 inch illuminated stained glass window with WS2811 LEDs and CNC-cut foam."
 ---
-**Update**. See this post for photos from the event, source code files, Slides, and a post mortem (what worked, what didn't) 
+**Update**. See this post for photos from the event, source code files, Slides, and a post mortem (what worked, what didn't)
 [Digital stained glass workshop - Post mortem](/digital-stained-glass-workshop-sept2019-post-mortem/)
-
 
 [![Digital Stained glass workshop](/public/uploads/StainedGlassWindowsBanner2019Sept.jpg)](/public/uploads/StainedGlassWindowsBanner2019Sept.jpg)
 
@@ -34,8 +33,6 @@ In this workshop attendees will learn how to design and make a unique illuminate
 **Location:** [MakerLabs](https://www.makerlabs.com/), 780 East Cordova Street, Vancouver, BC V6A 1M3, Canada
 
 **Date and Time:** Sun, 22 September 2019, 1:00 PM – 5:00 PM PDT
-
-
 
 ## About the Instructors
 
@@ -71,4 +68,3 @@ Please email us at hello@makerlabs.com with any questions or concerns.
 ### What happens if I show up late?
 
 Please arrive 15 minutes before the schedule start of the class so that it can start on time. Attendees arriving more than 5 minutes late will not be allowed in the class.
-

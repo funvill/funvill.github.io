@@ -31,7 +31,7 @@ A few of the details I'm happiest with so far:
 - No battery, no charging circuit, USB-C is power only. A real cassette's promise is that you find it in a drawer years later and it still works. I wanted the board to keep that promise too.
 - Matte white solder mask, so the label can be written on with a sharpie, right where a cassette's paper label would sit.
 
-<a href='/public/uploads/2026/mixxtape-case-mockup.png'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/mixxtape-case-mockup.png" alt="Cassette and J-card insert artwork mockup"></a>
+<a href='/public/uploads/2026/mixxtape-case-mockup.webp'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/mixxtape-case-mockup.webp" alt="Cassette and J-card insert artwork mockup"></a>
 
 Right now the design is locked and the schematic is ERC-clean. The firmware core (slot manager, ADPCM codec, playback sequencer, pairing policy) is built and tested on the host, even though there's no hardware yet to run it on. Next step is a prototype run of 3-5 boards to prove out the microphone capture, the Bluetooth A2DP audio path, and the LED reel animation against real hardware, before ordering a full run of 20.
 

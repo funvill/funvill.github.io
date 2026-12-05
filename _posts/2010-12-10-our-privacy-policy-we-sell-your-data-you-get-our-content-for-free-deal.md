@@ -30,29 +30,29 @@ Anything and everything you are willing to give me and I plan to keep it for as 
 
 For example;
 <ul>
-	<li><a href="http://tools.ietf.org/html/rfc2616#page-53">HTTP Get request</a> - Your browser has to make a request of my server for some content this request must contain a bunch of information about your system for me to correctly route it back to you. <a href="/public/uploads/2010/12/GetRequest.txt">Example</a>, Including;
+    <li><a href="http://tools.ietf.org/html/rfc2616#page-53">HTTP Get request</a> - Your browser has to make a request of my server for some content this request must contain a bunch of information about your system for me to correctly route it back to you. <a href="/public/uploads/2010/12/GetRequest.txt">Example</a>, Including;
 <ul>
-	<li>Your <a href="http://en.wikipedia.org/wiki/MAC_address">MAC address</a> and your <a href="http://en.wikipedia.org/wiki/IP_address">IP address</a></li>
-	<li>Your "<a href="http://en.wikipedia.org/wiki/User_agent">User-Agent</a>"</li>
-	<li>A <a href="http://en.wikipedia.org/wiki/HTTP_cookie">cookie</a> if this is not your first visit</li>
-	<li>Accept-Encoding, Accept-Language, Accept-Charset, Accept</li>
-	<li>What file types you can read "Accept: application/xml,application/xhtml+xml,text/html;q=0.9,text/plain;q=0.8,image/png,*/*;q=0.5\r\n"</li>
+    <li>Your <a href="http://en.wikipedia.org/wiki/MAC_address">MAC address</a> and your <a href="http://en.wikipedia.org/wiki/IP_address">IP address</a></li>
+    <li>Your "<a href="http://en.wikipedia.org/wiki/User_agent">User-Agent</a>"</li>
+    <li>A <a href="http://en.wikipedia.org/wiki/HTTP_cookie">cookie</a> if this is not your first visit</li>
+    <li>Accept-Encoding, Accept-Language, Accept-Charset, Accept</li>
+    <li>What file types you can read "Accept: application/xml,application/xhtml+xml,text/html;q=0.9,text/plain;q=0.8,image/png,*/*;q=0.5\r\n"</li>
 </ul>
 </li>
 </ul>
 <ul>
-	<li><a href="http://en.wikipedia.org/wiki/MAC_address">MAC address</a> and <a href="http://en.wikipedia.org/wiki/IP_address">IP Address</a> - You have to give me this information or I don't know where to send my content to. You could use a <a href="http://en.wikipedia.org/wiki/Proxy_server">proxy</a> or <a href="http://www.torproject.org/">TOR server</a> but that will slow down your requests and people like instant gratification when browsing online. Based off your IP address I know lots of information about you
+    <li><a href="http://en.wikipedia.org/wiki/MAC_address">MAC address</a> and <a href="http://en.wikipedia.org/wiki/IP_address">IP Address</a> - You have to give me this information or I don't know where to send my content to. You could use a <a href="http://en.wikipedia.org/wiki/Proxy_server">proxy</a> or <a href="http://www.torproject.org/">TOR server</a> but that will slow down your requests and people like instant gratification when browsing online. Based off your IP address I know lots of information about you
 <ul>
-	<li>The <a href="http://en.wikipedia.org/wiki/Internet_service_provider">ISP</a> you are currently using.</li>
-	<li>Your location that you are currently browsing the web from. (<a href="http://www.abluestar.com/utilities/what_is_my_ip/where_did_this_ip_addrss_come_from.php">Where does this IP Address come from</a>)</li>
-	<li>Your name and exact billing address with a legal "court order"</li>
+    <li>The <a href="http://en.wikipedia.org/wiki/Internet_service_provider">ISP</a> you are currently using.</li>
+    <li>Your location that you are currently browsing the web from. (<a href="http://www.abluestar.com/utilities/what_is_my_ip/where_did_this_ip_addrss_come_from.php">Where does this IP Address come from</a>)</li>
+    <li>Your name and exact billing address with a legal "court order"</li>
 </ul>
 </li>
-	<li><a href="http://en.wikipedia.org/wiki/User_agent">User agent string</a> - This is a string that your browser is kind enough to send us telling us what your browser supports. (<a href="http://www.useragentstring.com/">http://www.useragentstring.com</a>) This string looks like this "Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US) AppleWebKit/534.10 (KHTML, like Gecko) Chrome/8.0.552.215 Safari/534.10" and may seem harmless but when you break it down it tells me a lot about you. I can also use this string to "uniquely Identify you" encase you are using a proxy or a public Wify, etc, because the string is so uniquely tied to your computer. With this information I can learn the following about you.
+    <li><a href="http://en.wikipedia.org/wiki/User_agent">User agent string</a> - This is a string that your browser is kind enough to send us telling us what your browser supports. (<a href="http://www.useragentstring.com/">http://www.useragentstring.com</a>) This string looks like this "Mozilla/5.0 (Windows; U; Windows NT 6.0; en-US) AppleWebKit/534.10 (KHTML, like Gecko) Chrome/8.0.552.215 Safari/534.10" and may seem harmless but when you break it down it tells me a lot about you. I can also use this string to "uniquely Identify you" encase you are using a proxy or a public Wify, etc, because the string is so uniquely tied to your computer. With this information I can learn the following about you.
 <ul>
-	<li>What browser you are using</li>
-	<li>What operating system, Windows, MAC, Linus, What versions, etc.</li>
-	<li>If your software is up to date and how old your equipment is.</li>
+    <li>What browser you are using</li>
+    <li>What operating system, Windows, MAC, Linus, What versions, etc.</li>
+    <li>If your software is up to date and how old your equipment is.</li>
 </ul>
 </li>
 </ul>

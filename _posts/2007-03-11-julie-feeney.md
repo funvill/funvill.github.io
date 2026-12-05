@@ -9,7 +9,7 @@ tags:
   - bookmark
 excerpt: "Irish musician Julie Feeney's album 13 Songs, where she plays eleven instruments including alto recorder, harmonium, and melodica."
 ---
-<a href="/public/uploads/2007/03/jfhomecrop.jpg" title="Julie Feeney"><img src="/public/uploads/2007/03/jfhomecrop.jpg" alt="Julie Feeney" align="right" /></a> A very creative musician with a fantastic voice, a very sexy Irish accent. She plays eleven instruments on "13 songs" album, including keyboards, alto recorder, treble recorder, harmonium, accordion, violin, harmonica, melodica, and xylophone.
+<a href="/public/uploads/2007/03/jfhomecrop.webp" title="Julie Feeney"><img src="/public/uploads/2007/03/jfhomecrop.webp" alt="Julie Feeney" align="right" /></a> A very creative musician with a fantastic voice, a very sexy Irish accent. She plays eleven instruments on "13 songs" album, including keyboards, alto recorder, treble recorder, harmonium, accordion, violin, harmonica, melodica, and xylophone.
 
 "You bring me down" has found a permanent spot on my play list and is definitely worth a listen
 

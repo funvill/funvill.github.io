@@ -10,7 +10,7 @@ tags:
   - tutorial
 excerpt: "Printable Roll the Dice score sheets, a Yahtzee clone, in PDF, with a short history of Yahtzee."
 ---
-<img src="/public/uploads/2007/05/dice.thumbnail.jpg" align="right" height="85" width="128" />After writing about <a href="/yahtzee-strategies/">Yahtzee strategies</a> last week I got the nostalgic for the old game and wanted to play it once more. I did a quick google search for some score sheets and didn't find any that look good or printed well, so I made my own but instead of calling it Yahtzee I called it Roll the dice. Not the most inventive name but it works.
+<img alt="Dice" src="/public/uploads/2007/05/dice.thumbnail.webp" align="right" height="85" width="128" />After writing about <a href="/yahtzee-strategies/">Yahtzee strategies</a> last week I got the nostalgic for the old game and wanted to play it once more. I did a quick google search for some score sheets and didn't find any that look good or printed well, so I made my own but instead of calling it Yahtzee I called it Roll the dice. Not the most inventive name but it works.
 
 You can print your own <a href="http://www.abluestar.com/utilities/roll_the_dice/">roll the dice sheets</a> also available in <a href="/public/uploads/2007/05/roll-the-dice.pdf">PDF format</a>.
 <blockquote><em>I'm a great believer in luck, and I find the harder I work, the more I have of it.</em>
@@ -24,9 +24,9 @@ However, the overall concept of Yahtzee traces its roots to a number of traditio
 
 <strong>What you need to play</strong>
 <ul>
-	<li><a href="http://www.abluestar.com/utilities/roll_the_dice/">A roll the dice score sheet</a></li>
-	<li><a href="/how-to-make-dice-and-a-brief-history/">5 dice</a></li>
-	<li>Can be played as a solitaire game or with up to 6 other players.</li>
+    <li><a href="http://www.abluestar.com/utilities/roll_the_dice/">A roll the dice score sheet</a></li>
+    <li><a href="/how-to-make-dice-and-a-brief-history/">5 dice</a></li>
+    <li>Can be played as a solitaire game or with up to 6 other players.</li>
 </ul>
 <strong>How to play the game</strong>
 
@@ -39,11 +39,11 @@ After each player has had twelve turns and all the categories on the score sheet
 
 <strong>Highest and lowest score</strong>
 <ul>
-	<li><strong>The maximum score of 375</strong> is achieved by scoring 5x1's (5pts), 5x2's (10pts), 5x3's (15pts), 5x4's (20pts), 5x5's (25pts), 5x6's (30pts), Bonus for top row score equaling or exceeding 63pts (35pts), 3-of-a-kind as 5x6's (30pts), 4-of-a-kind as 5x6's (30pts), Full House (25pts), Small Straight (30pts), Long Straight (40pts), Yahtzee (50pts) and Chance as 5x6's (30pts).</li>
-	<li><strong>The lowest possible score is 5.</strong> This is achieved by scoring zero in all the top row boxes (and therefore also not getting the bonus), and scoring zero in all the bottom row boxes apart from the chance box. The chance box of course will always have some value. In this case a Yahtzee of 1's is used to accumulate 5pts. There is no rule that requires a Yahtzee to be scored in the Yahtzee box which would otherwise have incurred a 50pt score.</li>
+    <li><strong>The maximum score of 375</strong> is achieved by scoring 5x1's (5pts), 5x2's (10pts), 5x3's (15pts), 5x4's (20pts), 5x5's (25pts), 5x6's (30pts), Bonus for top row score equaling or exceeding 63pts (35pts), 3-of-a-kind as 5x6's (30pts), 4-of-a-kind as 5x6's (30pts), Full House (25pts), Small Straight (30pts), Long Straight (40pts), Yahtzee (50pts) and Chance as 5x6's (30pts).</li>
+    <li><strong>The lowest possible score is 5.</strong> This is achieved by scoring zero in all the top row boxes (and therefore also not getting the bonus), and scoring zero in all the bottom row boxes apart from the chance box. The chance box of course will always have some value. In this case a Yahtzee of 1's is used to accumulate 5pts. There is no rule that requires a Yahtzee to be scored in the Yahtzee box which would otherwise have incurred a 50pt score.</li>
 </ul>
-If you want to know more about Yahtzee strategies and the math behind it you should read <a href="http://www.amazon.ca/gp/product/0929712048?ie=UTF8&amp;tag=abluestar-20&amp;linkCode=as2&amp;camp=15121&amp;creative=330641&amp;creativeASIN=0929712048">Advantage Yahtzee: The Official Handbook</a><img src="http://www.assoc-amazon.ca/e/ir?t=abluestar-20&amp;l=as2&amp;o=15&amp;a=0929712048" style="border: medium none  ! important; margin: 0px ! important" border="0" height="1" width="1" /><strong>Variations of the game</strong>
+If you want to know more about Yahtzee strategies and the math behind it you should read <a href="http://www.amazon.ca/gp/product/0929712048?ie=UTF8&amp;tag=abluestar-20&amp;linkCode=as2&amp;camp=15121&amp;creative=330641&amp;creativeASIN=0929712048">Advantage Yahtzee: The Official Handbook</a><img alt="" src="http://www.assoc-amazon.ca/e/ir?t=abluestar-20&amp;l=as2&amp;o=15&amp;a=0929712048" style="border: medium none  ! important; margin: 0px ! important" border="0" height="1" width="1" /><strong>Variations of the game</strong>
 <ul>
-	<li><strong>Double Cameroon</strong> is played in much the same way as Yacht but with ten dice. At the end of a player's turn the dice are divided into two groups of five and are used to score two categories of the player's choice. Five rounds are played for the ten categories, which are; categories 1 to 6 and a full house score the same as in Yacht. Little Cameroon (a little straight) scores 21 points. Big Cameroon (a big straight) scores 30 points. Five of a kind (Yacht) scores 50 points.</li>
+    <li><strong>Double Cameroon</strong> is played in much the same way as Yacht but with ten dice. At the end of a player's turn the dice are divided into two groups of five and are used to score two categories of the player's choice. Five rounds are played for the ten categories, which are; categories 1 to 6 and a full house score the same as in Yacht. Little Cameroon (a little straight) scores 21 points. Big Cameroon (a big straight) scores 30 points. Five of a kind (Yacht) scores 50 points.</li>
 </ul>
 <a href="http://www.amazon.ca/gp/product/B000BO5UU0/701-2348363-8299539?ie=UTF8&amp;tag=abluestar-20&amp;linkCode=xm2&amp;camp=15121&amp;creativeASIN=B000BO5UU0">Yahtzee is also available on GameBoy advanced.</a>

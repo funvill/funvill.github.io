@@ -12,7 +12,7 @@ excerpt: "Status update on the Counter Productive button, which hit 1000 presses
 ---
 ## Counter Productive (Button project)
 
-<img src='\public\uploads\2025\day-visualizer-2025june10.png' alt='Counter Productive' title='Counter Productive' style='border: 1px solid black; margin: 5px; padding: 5px; width: 300px; float: right'>
+<img src='\public\uploads\2025\day-visualizer-2025june10.webp' alt='Counter Productive' title='Counter Productive' style='border: 1px solid black; margin: 5px; padding: 5px; width: 300px; float: right'>
 
 [Counter Productive stats page](https://blog.abluestar.com/other/counterproductive.html)
 
@@ -31,7 +31,7 @@ Almost no one scans the QR code to see the project stats or project details. So 
 
 I have hooked up the button to the speakers in my house. So when someone presses the button. I get a sound effect playing. Its Mario from Super Mario brothers "yahoo" sound effects. It really makes me smile every time I hear it.
 
-<img src='\public\uploads\2025\CounterProductive-Stats-2025june10.png' alt='CounterProductive-Stats-2025june10' title='CounterProductive-Stats-2025june10' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\CounterProductive-Stats-2025june10.webp' alt='CounterProductive-Stats-2025june10' title='CounterProductive-Stats-2025june10' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ## Sky Pixles (Time lapse of the sky from around the world)
 
@@ -46,11 +46,11 @@ The green strips are when the system goes down for some reason. I have not migra
 I am going to tweak the design of these over the next few days to find more visually appealing designs. Then the next step is to get a few of these printed out on to large sheets and do a test painting session (I have a cabin trip coming up ) with just 30 days of data.
 If it looks good with 10,000 points (30 days of day). then the project continues for the rest of the year and we will do 120,000 point year long version next May 2026.
 
-<img src='\public\uploads\2025\white-rock-daily.png' alt='white-rock-daily' title='white-rock-daily' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\white-rock-daily.webp' alt='white-rock-daily' title='white-rock-daily' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
-<img src='\public\uploads\2025\white-rock-VogelSpiral.png' alt='white-rock-VogelSpiral' title='white-rock-VogelSpiral' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\white-rock-VogelSpiral.webp' alt='white-rock-VogelSpiral' title='white-rock-VogelSpiral' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
-<img src='\public\uploads\2025\white-rock-sequential.png' alt='white-rock-sequential' title='white-rock-sequential' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\white-rock-sequential.webp' alt='white-rock-sequential' title='white-rock-sequential' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ## The Medallion Hunt
 

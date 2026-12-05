@@ -13,7 +13,7 @@ This is a simplified version of craps that is often played on the street of New 
 
 <strong>What you need to play</strong>
 <ul>
-	<li>2 dice</li>
+    <li>2 dice</li>
 </ul>
 <strong>How to play the game</strong>
 The thrower is paid by the house if he rolls two dice and gets any of the following combination; 2, 3, 4, 10, 11 or 12, and loses if he rolls 5, 6, 7, 8 or 9.

@@ -13,9 +13,9 @@ Wishing Well is a dice game also known as Help Your Neighbor.
 
 <strong>What you Need to Play</strong>
 <ul>
-	<li>3 dice</li>
-	<li>10 coins or chips</li>
-	<li>2-6 player (Its best with 6 players)</li>
+    <li>3 dice</li>
+    <li>10 coins or chips</li>
+    <li>2-6 player (Its best with 6 players)</li>
 </ul>
 <strong>
 How to Play the Game</strong>

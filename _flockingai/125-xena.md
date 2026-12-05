@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/125-xena.png
+  teaser    : /public/uploads/flockingai/125-xena.webp
 prompt: quantam level bird, manga, full color, snow
 midjourney: https://www.midjourney.com/app/jobs/2d85f4a9-5cf4-4284-bb6d-c00fb8f23659
 instagram: https://www.instagram.com/p/Cmg8NRxhyYs/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0rNZZDtGUkACvcP8bYmMLq2s33c9FuTEf9QqfMAYNSM7mHwUckXPPmfKzGWDZZ2Hsl
 gallery: 
-  - /public/uploads/flockingai/125-xena.png
+  - /public/uploads/flockingai/125-xena.webp
 ---
 
 

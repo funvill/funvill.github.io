@@ -15,7 +15,7 @@ An excellent game with a potentially very high buzz factor.
 
 <strong>What you Need to Play</strong>
 <ul>
-	<li>many people and at least two decks of cards</li>
+    <li>many people and at least two decks of cards</li>
 </ul>
 A good rule of thumb is one deck for six people, than an additional deck for every additional eight to ten people.
 

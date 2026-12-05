@@ -12,7 +12,7 @@ tags:
   - vancouver
 excerpt: "A community-built map documenting public art before it's gone"
 header:
-  teaser: /uploads/2026/public-art-registry-header.png
+  teaser: /uploads/2026/public-art-registry-header.webp
 toc: false
 ---
 > Map the public art around you, before it's gone.
@@ -23,11 +23,11 @@ toc: false
 
 Murals fade, sculptures get removed, and stories vanish. The registry exists to document these works for future generations, so that when a piece disappears the record of it doesn't disappear with it.
 
-<a href='/public/uploads/2026/public-art-registry-header.png'><img style="float: center; margin: 10px; max-width: 600px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/public-art-registry-header.png" alt="Public Art Registry map screenshot"></a>
+<a href='/public/uploads/2026/public-art-registry-header.webp'><img style="float: center; margin: 10px; max-width: 600px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/public-art-registry-header.webp" alt="Public Art Registry map screenshot"></a>
 
 ## How it works
 
-<a href='/public/uploads/2026/public-art-registry-shot-map.png'><img style="float: right; margin: 10px; max-width: 260px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/public-art-registry-shot-map.png" alt="Public Art Registry app map screen, showing colour-coded clusters of public art around Vancouver" title="A live, colour-coded map of public art"></a>
+<a href='/public/uploads/2026/public-art-registry-shot-map.webp'><img style="float: right; margin: 10px; max-width: 260px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/public-art-registry-shot-map.webp" alt="Public Art Registry app map screen, showing colour-coded clusters of public art around Vancouver" title="A live, colour-coded map of public art"></a>
 
 1. **Explore the map.** Pins are colour-coded by type, so a single glance shows what's nearby. Tap a pin for a preview card, then tap through to the full detail page: photos, the artist, materials, location, and history. Browsing needs no account.
 2. **Add what you find.** Spotted something that isn't on the map yet? Tap the camera button, take or choose a photo, drop a pin on the exact spot, and add what you know, a title, the artist, the year. Blank fields are fine, other contributors can fill them in later.

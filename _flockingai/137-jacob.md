@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/137-jacob.png
+  teaser    : /public/uploads/flockingai/137-jacob.webp
 prompt: bird on Psilocybin trip, manga
 midjourney: https://www.midjourney.com/app/jobs/5aa61dfc-4dfe-4491-a353-db692de32bb3
 instagram: https://www.instagram.com/p/Cm_1utwv9Ux/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0261h9K4ku3P2oCBsnVtg3xD5YBFxzdAGXwA4brhWCN895tDYJGbPTpoC7rybf5kLXl
 gallery: 
-  - /public/uploads/flockingai/137-jacob.png
+  - /public/uploads/flockingai/137-jacob.webp
 ---
 
 The Oculociraptor crassus is a truly unique and fascinating bird, with a host of unusual characteristics that set it apart from other avian species.

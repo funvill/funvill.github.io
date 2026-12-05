@@ -10,6 +10,6 @@ tags:
   - bookmark
 excerpt: "A linked how-to for pre-slicing a banana inside its peel using a needle and thread."
 ---
-<a href="/public/uploads/banana_instructions.jpg" rel="lightbox"><img src="/public/uploads/banana_instructions.jpg" alt="banana_instructions.jpg" title="banana_instructions.jpg" border="0" height="666" width="500" /></a>
+<a href="/public/uploads/banana_instructions.webp" rel="lightbox"><img src="/public/uploads/banana_instructions.webp" alt="banana_instructions.jpg" title="banana_instructions.jpg" border="0" height="666" width="500" /></a>
 
 <strong>Via </strong><a href="http://growabrain.typepad.com/growabrain/2007/04/sliced_banana.html">GrowaBrain</a>

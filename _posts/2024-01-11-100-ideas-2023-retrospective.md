@@ -17,7 +17,7 @@ tags:
   - tutorial
 excerpt: "Looking back at 100 days of daily project ideas in 2023, what got built, what got scrapped, and why I burned out doing it."
 ---
-<img src='\public\uploads\2023\100dayproject.png' alt='100dayproject' title='100dayproject'>
+<img src='\public\uploads\2023\100dayproject.webp' alt='100dayproject' title='100dayproject'>
 
 A [100 days project](https://www.the100dayproject.org/) is where you make something for 100 days straight. Where the goal is to make something every single day rather than trying to make something perfect. It’s not about fetishizing finished products—it’s about the process.
 
@@ -25,13 +25,13 @@ Every year thousands of people attempt to do a 100 day project. Make something, 
 
 ## History
 
-In 2015 I did [#100DayDayProjects](/projects/2015-The100DayProject/). Where I tried to make a new laser cut, 3D print, or CNC project every single day for 100 days. For more than three months it became the sole focus of my life. Every day after work I was down at my local maker space building projects.
+In 2015 I did [#100DayDayProjects](/projects/2015-the-100-day-project/). Where I tried to make a new laser cut, 3D print, or CNC project every single day for 100 days. For more than three months it became the sole focus of my life. Every day after work I was down at my local maker space building projects.
 
 Throughout this project I gained a deep understanding of how to use the laser cutter, CNC, and other “maker” tools. I learned what kind of projects work and what kind of projects I can get done in a single day. How to design for speed, and interaction. I gained many followers on social media, 20-50 comments a day on each post offering advice and encouragement.
 
 After the project I ran a meetup for others in Vancouver that had also participated in the the100dayproject. We shared stories, and our varied projects.
 
-<img src='\public\uploads\2023\100dayproject-2015-group-photo.png' alt='100 day project 2015 group photo' title='100 day project 2015 group photo'>
+<img src='\public\uploads\2023\100dayproject-2015-group-photo.webp' alt='100 day project 2015 group photo' title='100 day project 2015 group photo'>
 
 The project was exhausting. Afterwards I was completely burned out. I stopped making anything else for the rest of the year. This burnout might have contributed to my dissatisfaction with VHS in early 2016. I swore I would never do something like that again.
 
@@ -51,7 +51,7 @@ Some of my favorite projects were
 - [Day 94 - Radiant acrylic fox mask](/day-94-radiant-acrylic-fox-mask/)
 - [Day 98 - Rainbow halloween hat](/day-98-rainbow-halloween-hat/)
 
-The full list can be found here [(2015) The 100 Day Project](/projects/2015-The100DayProject/)
+The full list can be found here [(2015) The 100 Day Project](/projects/2015-the-100-day-project/)
 
 ## 100 ideas project
 

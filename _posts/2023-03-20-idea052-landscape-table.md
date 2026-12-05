@@ -39,11 +39,11 @@ I have made a few demo versions of this project using Bowen island for the examp
 
 Here is one I made out of foam
 
-<img src="/public/uploads/2023/topographical_foam.png" alt="topographical_foam" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/topographical_foam.webp" alt="topographical_foam" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 Same thing out of wood
 
-<img src="/public/uploads/2023/topographical_wood.png" alt="topographical_wood" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/topographical_wood.webp" alt="topographical_wood" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ### Data
 
@@ -63,7 +63,7 @@ Other
 - [USGS](http://www.gelib.com/usgs-topographic-maps-2.htm) This will make an overlay for all the USA but not canada
 - [Detailed Bathymetric/Bathymetry contour data (0-200M)](http://gis.stackexchange.com/questions/45334/detailed-bathymetric-bathymetry-data-0-200m) - The maps are getting better but I need more detailed Bathymetric maps of the area, so far I have only found layer 0 and layer 200. I am looking for more ranges between these two points.
 
-<img src="/public/uploads/2023/topographical_virtual.png" alt="topographical_virtual" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/topographical_virtual.webp" alt="topographical_virtual" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 #### Tips
 
@@ -74,19 +74,19 @@ Other
 
 ### Earth-Stripe table from Fluid Forms
 
-<img src="/public/uploads/2023/topographical_desk.png" alt="topographical_desk" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The Earth-Stripe table from Fluid Forms is an exceptional custom piece of furniture that wouldn't look out of place in an art and design gallery. It reflects the contours of any stretch of landscape you select. Designed by Stephen Williams and Hannes Walter, the Earth-Stripe table features a surface that shows the earth from above and you can shape it to your preferences. When you select a particular location on the table’s surface, the chosen landscape unfolds in a 3D model of your individual coffee table. When done, they carve out your selection with laminated wooden blocks. Austrian craftsmen further sand, oil and polish the surface. Above the selected landscape sits a pane of glass that makes for an even surface. The coffee mugs or anything else you place on the table seems to be floating above the different topographic layers. You can even [design a coffee table using Google Maps](http://www.bornrich.com/entry/earth-stripe-table-lets-you-enjoy-coffee-over-your-favorite-landscape/)
+<img src="/public/uploads/2023/topographical_desk.webp" alt="topographical_desk" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The Earth-Stripe table from Fluid Forms is an exceptional custom piece of furniture that wouldn't look out of place in an art and design gallery. It reflects the contours of any stretch of landscape you select. Designed by Stephen Williams and Hannes Walter, the Earth-Stripe table features a surface that shows the earth from above and you can shape it to your preferences. When you select a particular location on the table’s surface, the chosen landscape unfolds in a 3D model of your individual coffee table. When done, they carve out your selection with laminated wooden blocks. Austrian craftsmen further sand, oil and polish the surface. Above the selected landscape sits a pane of glass that makes for an even surface. The coffee mugs or anything else you place on the table seems to be floating above the different topographic layers. You can even [design a coffee table using Google Maps](http://www.bornrich.com/entry/earth-stripe-table-lets-you-enjoy-coffee-over-your-favorite-landscape/)
 
 It even looks like they let you select the location of and make your own landscapes from their online editor. [Fluid-Earth-Pinstripe-Bowl](http://www.fluid-forms.com/design-your-own/Fluid-Earth-Pinstripe-Bowl)
 
 ### Below the boat
 
-<img src="/public/uploads/2023/salishsea.png" alt="salishsea" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Here are some great [Bathymetric maps](http://en.wikipedia.org/wiki/Bathymetric_chart) laser cut they would make a much better coffee table then the topographical maps. [Salish Sea](http://www.belowtheboat.com/collections/frontpage/products/salish-sea)
+<img src="/public/uploads/2023/salishsea.webp" alt="salishsea" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Here are some great [Bathymetric maps](http://en.wikipedia.org/wiki/Bathymetric_chart) laser cut they would make a much better coffee table then the topographical maps. [Salish Sea](http://www.belowtheboat.com/collections/frontpage/products/salish-sea)
 
 #### Stacked sheets of wood
 
 As interesting as it would be to mill it out of wood, I could also cut it on the laser cutter and stack the sheets on top of each other. [Topo map](http://thelasercutter.blogspot.ca/2011/10/topo-map.html), [Lo-Fi landscape](http://thelasercutter.blogspot.ca/2010/11/lo-fi-landscape.html), [Solar Topographies](http://thelasercutter.blogspot.ca/2010/02/solar-topographies.html)
 
-<img src="/public/uploads/2023/stacked_wood.png" alt="stacked_wood" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/stacked_wood.webp" alt="stacked_wood" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 - [3D Topo Map Generation to CNC x-carve, Shapeoko 2](https://www.instructables.com/3D-Topo-Map-Generation-to-CNC-x-carve-Shapeoko-2/) - This article has some good helpful hints on setting up fusion 360 files
 - [Create a Site Toporaphic Model Using a Laser Cutter](http://www.instructables.com/id/Create-a-Site-Toporaphic-Model-using-a-Laser-Cutte/)

@@ -20,13 +20,13 @@ The Vancouver Comedy Festival Society and Destination Funny Entertainment with t
 
 CONTEST SUBMISSION POLICY
 <ul>
-	<li>Must be in DVD/broadcast ready</li>
-	<li>All submission must include a logline, synopsis and cast and crew list.</li>
-	<li>Films may be animation or live</li>
-	<li>Films must be between 3 and 15 minutes in length</li>
-	<li>Deadline for submissions : August 30, 2006 at 5PM</li>
-	<li>All submissions MUST be comedic in nature</li>
-	<li>THERE IS NO FEE.</li>
+    <li>Must be in DVD/broadcast ready</li>
+    <li>All submission must include a logline, synopsis and cast and crew list.</li>
+    <li>Films may be animation or live</li>
+    <li>Films must be between 3 and 15 minutes in length</li>
+    <li>Deadline for submissions : August 30, 2006 at 5PM</li>
+    <li>All submissions MUST be comedic in nature</li>
+    <li>THERE IS NO FEE.</li>
 </ul>
 PRIZES INCLUDE:
 1. SPECIAL BEST FILM PRIZE (tba)

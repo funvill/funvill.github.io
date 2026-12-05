@@ -13,8 +13,8 @@ Sevens Out is a dice game.
 
 <strong>What You Need to Play</strong>
 <ul>
-	<li>2 dice</li>
-	<li>A score sheet</li>
+    <li>2 dice</li>
+    <li>A score sheet</li>
 </ul>
 <strong>Object of the Game</strong>
 Be the first to get to a pre-arranged score.

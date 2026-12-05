@@ -23,7 +23,7 @@ A large panel of LEDs that shows a progress bar of how much of your life has pas
 
 ### Look and feel
 
-<img src="/public/uploads/2023/finite-future-clock.png" alt="finite-future-clock" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This device should be A2 paper size (420mm x 594mm). It has a grid of LEDs across its surface.
+<img src="/public/uploads/2023/finite-future-clock.webp" alt="finite-future-clock" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This device should be A2 paper size (420mm x 594mm). It has a grid of LEDs across its surface.
 
 On the top row is “the clock”
 
@@ -97,7 +97,7 @@ Clock counts up if you make it past the expected death time. Borrowed time.
 ## Prior art
 
 - [@Year_Progress](https://twitter.com/year_progress) - Tweets a progress bar with the % of the year that has happened so far.
-- [The Big Job by Joe McKay Studio](https://joemckaystudio.com/progress.php) -  Scrolling paper sculpture that shows the year's progress. 
+- [The Big Job by Joe McKay Studio](https://joemckaystudio.com/progress.php) -  Scrolling paper sculpture that shows the year's progress.
 - [Watch Life Tick Away, One Led Segment At A Time](https://hackaday.com/2020/12/21/watch-life-tick-away-one-led-segment-at-a-time/), [Shortlife](https://driesdepoorter.be/shortlife/)
 - [Watch Your Life Tick Away With This Lifetime Countdown Clock](https://hackaday.com/2020/02/06/watch-your-life-tick-away-with-this-lifetime-countdown-clock/), [Life Clocc](https://chaijiaxun.com/how-did-i-build-my-life-clock/)
 - [Cute Countdown Timer Reminds You Of Impending Doom](https://hackaday.com/2015/08/05/cute-countdown-timer-reminds-you-of-impending-doom/)

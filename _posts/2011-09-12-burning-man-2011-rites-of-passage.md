@@ -27,4 +27,4 @@ My favorite art installation
 
 <strong>A picture of my camp </strong>
 
-<a href="/public/uploads/2011/09/297036_10150304659541668_610521667_7695308_207504949_n.jpg"><img class="alignnone size-medium wp-image-1622" title="297036_10150304659541668_610521667_7695308_207504949_n" src="/public/uploads/2011/09/297036_10150304659541668_610521667_7695308_207504949_n-300x199.jpg" alt="" width="300" height="199" /></a>
+<a href="/public/uploads/2011/09/297036_10150304659541668_610521667_7695308_207504949_n.webp"><img class="alignnone size-medium wp-image-1622" title="297036_10150304659541668_610521667_7695308_207504949_n" src="/public/uploads/2011/09/297036_10150304659541668_610521667_7695308_207504949_n-300x199.webp" alt="" width="300" height="199" /></a>

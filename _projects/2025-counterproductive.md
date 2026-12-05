@@ -10,7 +10,7 @@ tags:
   - code
 excerpt: "A big button in a park that resets a 24-hour countdown each time it is pressed. If the timer hits zero, the project ends."
 header:
-  teaser: /uploads/2025/counterproductive-header.png
+  teaser: /uploads/2025/counterproductive-header.webp
 toc: false
 ---
 > A social experiment and art project exploring how people interact with a button in a park.
@@ -25,7 +25,7 @@ All the project source files can be found on the project's Github page. [github.
 
 ## Overview
 
-<a href='/public/uploads/2025/counter-productive-zoomed-out.png'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/counter-productive-zoomed-out.png" alt="Counter productive button"></a>
+<a href='/public/uploads/2025/counter-productive-zoomed-out.webp'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/counter-productive-zoomed-out.webp" alt="Counter productive button"></a>
 Counter Productive is an interactive public art installation. A large red button and an LED countdown matrix display in a public park. The installation “lives” when visitors press the button to reset a 24‑hour timer; if the countdown ever reaches zero, the project dies, and artwork is removed.
 
 The project explores the interactions and motivations of visitors passing through the park.
@@ -46,11 +46,11 @@ What time of day is the button pressed most often? (3pm) Do people press it once
 
 The full list of stats can be found here [CounterProductive Log Report](https://blog.abluestar.com/other/counterproductive.html)
 
-[![Counter productive stats](/public/uploads/2025/day-visualizer_example.png)](https://blog.abluestar.com/other/counterproductive.html)
+[![Counter productive stats](/public/uploads/2025/day-visualizer_example.webp)](https://blog.abluestar.com/other/counterproductive.html)
 
 ## Technical details
 
-<a href='/public/uploads/2025/counter-productive.png'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/counter-productive.png" alt="Counter productive button"></a>
+<a href='/public/uploads/2025/counter-productive.webp'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/counter-productive.webp" alt="Counter productive button"></a>
 
 Built in a single evening (~3 h) with spare parts, the setup uses a Seeed Studio [XIAO ESP32-C6](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/) for Wi‑Fi connectivity and MQTT. When the button is pressed a MQTT message is sent to a server and relayed to a [custom NodeJS](https://github.com/funvill/counterproductive/tree/main/loggingApp) logging application. Then a report is generated based on this log and sends it to [Github GIST](https://gist.github.com/funvill/95b658729c105829aec9ea0e33cfafdb/).
 

@@ -1,0 +1,24 @@
+---
+// One page per photo, so each has a shareable URL and its own link preview.
+// It renders the full gallery and the script opens this photo in the lightbox.
+import MainLayout from '../../../layouts/MainLayout.astro';
+import Gallery from '../../../components/Gallery.astro';
+import { getGalleryPhotos } from '../../../lib/gallery';
+import { photoJsonLd } from '../../../lib/content';
+
+export async function getStaticPaths() {
+  const photos = await getGalleryPhotos();
+  return photos.map((photo) => ({ params: { slug: photo.slug } }));
+}
+
+const photos = await getGalleryPhotos();
+const photo = photos.find((p) => p.slug === Astro.params.slug)!;
+---
+<MainLayout
+  title={`${photo.title} | Gallery`}
+  description={photo.description ?? `${photo.title}, a nature photo by Steven Smethurst.`}
+  image={photo.full}
+  jsonLd={photoJsonLd(photo)}
+>
+  <Gallery photos={photos} openSlug={photo.slug} />
+</MainLayout>

@@ -11,7 +11,7 @@ tags:
   - code
 excerpt: "PHP snippet that builds a post object and calls wp_insert_post to add a new entry to WordPress 2.5.1."
 ---
-This code snippet should let you add a new post to your wordpress database 2.5.1 
+This code snippet should let you add a new post to your wordpress database 2.5.1
 
 <code>require_once('wp-config.php');
 

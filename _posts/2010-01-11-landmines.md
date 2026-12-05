@@ -13,9 +13,9 @@ Landmines is a drinking game.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>2 Shot glasses</li>
-	<li>2 or more players</li>
-	<li>Some quarter</li>
+    <li>2 Shot glasses</li>
+    <li>2 or more players</li>
+    <li>Some quarter</li>
 </ul>
 <strong>How to play the game</strong>
 The first player takes a quarter and spins it on the table, then with one hand takes a shot of beer, sets the shot glass down, and with the same hand takes the next shot of beer, sets it down and then grabs the quarter before it is no longer spinning.

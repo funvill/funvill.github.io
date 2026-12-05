@@ -99,11 +99,11 @@ Z = 26 | ⬜🟩⬜🟩🟩
 
 Each one of these columns would be a different bird house. On each bird house there would be a letter on the left and an index on the right
 
-<img src="/public/uploads/2023/example-bushtit.png" alt="example bushtit" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/example-bushtit.webp" alt="example bushtit" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
-<img src="/public/uploads/2023/example-bushtit2.png" alt="example bushtit 2" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/example-bushtit2.webp" alt="example bushtit 2" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
-<img src="/public/uploads/2023/birdhouse-crypto-puzzle.png" alt="birdhouse-crypto-puzzle" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/birdhouse-crypto-puzzle.webp" alt="birdhouse-crypto-puzzle" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/070-vanessa.png
+  teaser    : /public/uploads/flockingai/070-vanessa.webp
 prompt: BIRD, Halloween, adorable happy cute feathery chicken with , big blue eyes, cartoons, Sanrio style, hyperdetailed photo, finely detailed, portrait lighting
 midjourney: https://www.midjourney.com/app/jobs/317768b0-bf92-4499-91cf-e1f4125df584
 instagram: https://www.instagram.com/p/CkVydSmoFkZ/
 twitter: https://twitter.com/FlockingAI/status/1586719571104305155
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid032aZxVGiqYW4LNebewp82qujRPWEXAbghenSYs3eiWJmSGPNvZGDn51TVVP8hQ5DVl
 gallery: 
-  - /public/uploads/flockingai/070-vanessa.png
+  - /public/uploads/flockingai/070-vanessa.webp
 ---
 
 The blue afro chicken is a very unique bird that is originally from the magical land of Halloween. It is a very festive bird, and it loves to celebrate Halloween. The blue afro chicken is a bit of a messy bird, and its nest often reflects this. The nest will often be made of candy wrappers, pieces of Halloween decorations, and other odds and ends. The blue afro chicken is a friendly bird that loves to be around people. A flock of blue afro chickens is called a Halloween party.

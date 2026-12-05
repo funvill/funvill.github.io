@@ -19,7 +19,7 @@ Following the pattern of a japanese cloth armor from the 1800s, make modern cybe
 
 ## Description
 
-<img src="/public/uploads/2023/ensemble-by-rei-kawakubo.png" alt="ensemble-by-rei-kawakubo" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Create a series of plates that can be snapped together on top of each other. Each plate has a fabric floral pattern wrapped around and sewn into a Polypropylene plastic backing. Each plate has two clasps to the next plate on the bottom and connectors for the plate above it. Using polypropylene plastic or PlexG for the plastic instead of acrylic will make it light enough to move around freely.
+<img src="/public/uploads/2023/ensemble-by-rei-kawakubo.webp" alt="ensemble-by-rei-kawakubo" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Create a series of plates that can be snapped together on top of each other. Each plate has a fabric floral pattern wrapped around and sewn into a Polypropylene plastic backing. Each plate has two clasps to the next plate on the bottom and connectors for the plate above it. Using polypropylene plastic or PlexG for the plastic instead of acrylic will make it light enough to move around freely.
 
 See Ensemble by Rei Kawakubo for example
 
@@ -32,8 +32,6 @@ Leave big gaps on the inner thigh and back should allow for airflow so the weare
 All the electronics are feedback to a side bag that has oversize wires feeding in the back of the costume. They should glow or pulse with light. The side back can have all the controls in it and should be powered by lipo packs.
 
 The goal of this costume is to be able to take it to raves and be glittering while still having the beautiful floral patterns.
-
-
 
 ## Prior art
 

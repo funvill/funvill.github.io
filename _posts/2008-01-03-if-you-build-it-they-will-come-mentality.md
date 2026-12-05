@@ -25,6 +25,7 @@ The next thing I would consider is setting up a google/yahoo adwords campaign. D
 <a href="http://publisher.yahoo.com/"> http://publisher.yahoo.com/</a>
 
 Next is to manually get the word out there. This step can be one of the hardest and most time consuming steps. What you need to do is get people talking about your product, get people to link to your website from theirs, get people to promote your service/product for you because they believe in your product.
+
 - Write a review of your product and add it to a consumer reports website
 - Ask a blogger or review site to do a review of your product/service
 - Find people Forums/blogs/that are talking about your competitors and suggest your own.

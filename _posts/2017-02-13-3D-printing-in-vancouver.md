@@ -32,15 +32,15 @@ A 3D printing services is useful, If you are looking for a local 3D printing ser
 
 The 3D printing industry is rapidly changing with new technologies and 3D printers being released everyday. Its hard to recommend a single company or printer because of how fast things are changing. I have found this from guide from 3DHubs on [what 3D printer to buy](https://www.3dhubs.com/best-3d-printer-guide) to be one of the best resources for selecting a printer. Their [3D printer index](https://www.3dhubs.com/3d-printers) is updated constantly based on the feedback from the 3DHubs community.
 
-I personally use a [Wanhao Duplicator i3](https://www.3dhubs.com/3d-printers/wanhao-duplicator-i3). Its a cheap, workhorse of a printer that has served me for ~1200 hours without too much problems. I also can highly recommend the [Ultimaker 2+](https://www.3dhubs.com/3d-printers/ultimaker-2-plus) and [Tinkerine Ditto Pro](http://store-ca.tinkerine.com/products/ditto-pro). They cost more, but they are as close as plug in play as you can get. 
+I personally use a [Wanhao Duplicator i3](https://www.3dhubs.com/3d-printers/wanhao-duplicator-i3). Its a cheap, workhorse of a printer that has served me for ~1200 hours without too much problems. I also can highly recommend the [Ultimaker 2+](https://www.3dhubs.com/3d-printers/ultimaker-2-plus) and [Tinkerine Ditto Pro](http://store-ca.tinkerine.com/products/ditto-pro). They cost more, but they are as close as plug in play as you can get.
 
-![Ultimaker 2](/public/uploads/ultimaker_2-2.png "Ultimaker 2")
+![Ultimaker 2](/public/uploads/ultimaker_2-2.webp "Ultimaker 2")
 
 ## Learning about 3D printers
 
 The best way to learn is by doing. [Maker Labs](http://www.makerlabs.com/) runs a [3D printing & scanning course](http://www.makerlabs.com/calendar/) every few weeks. The course goes though the basics of several different types of 3D printers and how to operate them. This course is open to youths as well as adults.
 
-![3D604](/public/uploads/3d604.png "3D604")
+![3D604](/public/uploads/3d604.webp "3D604")
 
 After you know how to use a 3D printer, the next thing is to join a community and talk with the experts. [3D604](https://groups.google.com/forum/#!forum/3d604) is the local 3D Printer meetup run by [John Biehler](http://johnbiehler.com/about/) one of the leading experts in the 3D printing industry. (*Named [Top 100 Innovator in 3D Printing](http://sparkah.com/top-3d-printing-innovators-from-nyc-to-paris-and-hong-kong/), and [Top 20 Influencer in 3D Printing](http://www.robo3dprinter.com/blogs/news/14756565-the-top-20-3d-printing-influencers-worldwide)*). I also suggest joining this [3d Printing group](https://www.facebook.com/groups/WanhaoDi3/) on facebook. Its great to see all the amazing things that people make each day with their 3D printers.
 
@@ -62,4 +62,3 @@ After you know how to use a 3D printer, the next thing is to join a community an
 ## Places to avoid
 
 The worst place to print or learn about 3D printing in Vancouver is, [The Vancouver hackspace](/alternatives-to-the-vancouver-hackspace) (VHS). Their tools are constantly broken, they have no staff, and the volunteers that run the 3D printers are horrible people. If your first experience is from VHS then you probably won't like 3D printing. They do a lot of harm to the 3D printing community and make it harder for others to get into it. Avoid them at costs! Luckily there are a lots of alternatives.
-

@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/283-cameron.png
+  teaser    : /public/uploads/flockingai/283-cameron.webp
 prompt: A bird monster created by Jim Henson
 midjourney: https://www.midjourney.com/app/jobs/06707486-c5c5-4f99-953b-2abdc96e0a46
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/283-cameron.png
+  - /public/uploads/flockingai/283-cameron.webp
 ---
 

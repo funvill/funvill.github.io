@@ -19,13 +19,14 @@ All the evidence shows that God was actually quite a gambler, and the universe i
 
 <strong>What you need to play</strong>
 <ul>
-	<li>5 normal dice or 5 poker dice</li>
-	<li>2 or more players.</li>
+    <li>5 normal dice or 5 poker dice</li>
+    <li>2 or more players.</li>
 </ul>
 <strong>How to play</strong>
 The point of this game is to build the best poker hand after 2-3 rolls of 5 dice.  Each player in turn rolls the dice and keep the dice that they want to one side, then rolls 2-3 more times.  The player may stop after the first 2 or 3 rolls if they like.  The player with the highest ranking poker hand after everyone has had their turn wins.
 
 Dice poker hands ranked high to low
+
 1. Five of a Kind
 2. Four of a Kind
 3. Full House (3 of a kind and a pair K,K,K,J,J)

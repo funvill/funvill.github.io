@@ -12,7 +12,7 @@ tags:
   - vancouver
 excerpt: "Week three of a five-year sunset time-lapse pilot: daily videos, a sky score, no more RAW files, and both cameras on one Pi."
 header:
-  teaser: /uploads/2026/project-sunset-nov16-sunset.jpg
+  teaser: /uploads/2026/project-sunset-nov16-sunset.webp
 ---
 [Project page](/projects/2026-project-sunset/) - [GitHub repo](https://github.com/funvill/project-sunshine) - [Experiments (issue #3)](https://github.com/funvill/project-sunshine/issues/3) - [Previous update](/project-sunset-work-in-progress/)
 
@@ -22,7 +22,7 @@ A week ago I had two cameras on a shelf, one of which couldn't see the solstice 
 
 November 16, from 7:30 am to dark, on the wide camera. One frame every five minutes during the day, one a minute for the hour around sunset.
 
-![The sun going down on November 16, ten minutes before sunset, with a band of cloud lit from below](/uploads/2026/project-sunset-nov16-sunset.jpg)
+![The sun going down on November 16, ten minutes before sunset, with a band of cloud lit from below](/uploads/2026/project-sunset-nov16-sunset.webp)
 
 ## A daily video
 
@@ -41,7 +41,7 @@ The sky score is plain image maths. For the hour around sunset it measures how m
 - **November 16:** 71, the best of the pilot, and the first above the posting threshold of 60
 - **November 17:** 41, a completely clear sky
 
-![An hour of the November 17 sunset, from 4:52 pm to 6:04 pm, twelve minutes apart](/uploads/2026/project-sunset-nov17-hour.jpg)
+![An hour of the November 17 sunset, from 4:52 pm to 6:04 pm, twelve minutes apart](/uploads/2026/project-sunset-nov17-hour.webp)
 
 November 17 surprised me. It was a beautiful clear evening, and it only scored 41. A clear sky has a thin warm band along the horizon and blue above it. The sunsets that score high need cloud for the colour to land on. That might be the right answer for Instagram, or the score might need a second measure for clear skies. I'll know after a few more.
 
@@ -67,7 +67,7 @@ The MyPi board has two camera ports, so one Pi now runs both. They take turns: t
 
 The next evening the sun set inside the wide camera's frame, just left of downtown. That's the first sunset with the new aim, about a month before the solstice.
 
-![The sun just above the horizon on November 17, left of the downtown skyline](/uploads/2026/project-sunset-nov17-sun-in-frame.jpg)
+![The sun just above the horizon on November 17, left of the downtown skyline](/uploads/2026/project-sunset-nov17-sun-in-frame.webp)
 
 ## Things that broke
 
@@ -84,7 +84,7 @@ I have a Mini-Box OpenUPS2 for the Compute Module. It takes 11 to 24 V, which su
 
 I check the cameras a lot, so there's now a script that does it in about ten seconds. It reports any missing frames for each camera, the Pi's temperature, throttling, disk, the copy to the NAS and the network, and pulls a small copy of the newest picture from each camera so I can look for bumps, focus or fog on the glass.
 
-![Dusk on November 17, 25 minutes after sunset, with the city lights coming on](/uploads/2026/project-sunset-nov17-dusk.jpg)
+![Dusk on November 17, 25 minutes after sunset, with the city lights coming on](/uploads/2026/project-sunset-nov17-dusk.webp)
 
 ## Update, November 20
 

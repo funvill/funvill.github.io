@@ -23,4 +23,4 @@ For more information please visit
 <a href="http://www.redbullflugtag.ca/en/default.html">RedBullFlugTag.ca/</a>
 
 Add this event to your google calendar
-<a href="http://www.google.com/calendar/event?action=TEMPLATE&amp;tmeid=cXNndWlvbXQwcWdvdnU5aTdkcG4wamVhdGcgYnIwbmZqaDYyNjQ1YXJoMmJ1azNzYWY5ODRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;tmsrc=YnIwbmZqaDYyNjQ1YXJoMmJ1azNzYWY5ODRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ" target="_blank"><img src="http://www.google.com/calendar/images/ext/gc_button1.gif" border="0" /></a>
+<a href="http://www.google.com/calendar/event?action=TEMPLATE&amp;tmeid=cXNndWlvbXQwcWdvdnU5aTdkcG4wamVhdGcgYnIwbmZqaDYyNjQ1YXJoMmJ1azNzYWY5ODRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ&amp;tmsrc=YnIwbmZqaDYyNjQ1YXJoMmJ1azNzYWY5ODRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ" target="_blank"><img alt="Add to Google Calendar" src="http://www.google.com/calendar/images/ext/gc_button1.gif" border="0" /></a>

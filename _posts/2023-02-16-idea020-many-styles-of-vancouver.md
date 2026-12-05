@@ -28,7 +28,7 @@ We could make this a group art project where I ask a different person to paint e
 
 Styles of each section: Pencil Sketch, Oil Painting, Watercolor Painting, Charcoal Drawing, Mixed media painting, Pencil Color Drawing, Collage Painting, Kalamkari Painting, Scribble Art, Nib Painting, Ink-wash Painting , Acrylic Painting , Pastel Painting, Glass Painting, Fresco Painting, Encaustic Painting, Gouache Painting, Splash Painting, Sand Painting, Spray painting  , Board Painting , Scroll Painting , Pulling and Scrapping, Body Painting, Impasto Technique, Casein Painting , Warli Painting, Pahad Painting, Madhubani Painting, Gond Paintings, Patachitra Paintings, Picchwai Painting, Mughal Paintings, Cavern Paintings, Texture Painting, Modernism, Impressionism , Expressionism , Cubism, Surrealism, Chinese Painting, The Japanese Painting, Rajput Painting, Mysore Painting , Tanjore Painting, Tenebrism Painting, Display Painting, Viewpoint Painting, Consolidate Paintings, Foreshortening, Sfumato, Sgraffito,
 
-<img src="/public/uploads/2023/vancouver-skyline-paintover.png " alt="Screaming" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/vancouver-skyline-paintover.webp " alt="Screaming" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

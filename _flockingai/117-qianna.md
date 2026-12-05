@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/117-qianna.png
+  teaser    : /public/uploads/flockingai/117-qianna.webp
 prompt: polyvagal theory bird , on a white background
 midjourney: https://www.midjourney.com/app/jobs/eed4920d-feb5-406f-8804-8dac6719048a
 instagram: https://www.instagram.com/p/CmO6oxvBGuq/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid024c6WxGPDy7R9JhALuu4SddBLEdUdWUfABiNJG1B71wYCudqXzvZAN42dxBu1bwA8l
 gallery: 
-  - /public/uploads/flockingai/117-qianna.png
+  - /public/uploads/flockingai/117-qianna.webp
 ---
 
 Meet the Theory Starling! This magnificent bird is a multicolored, blotchy beauty found across the world. It is a polyvagal theory bird, which means it has powerful physical and psychological adaptations that make it both wondeful and kind. It is known for its happy demeanor, and loves to make its presence known with its loud and clear call.

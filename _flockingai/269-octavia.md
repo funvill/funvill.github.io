@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/269-octavia.png
+  teaser    : /public/uploads/flockingai/269-octavia.webp
 prompt: Mutant tmnt bird monster
 midjourney: https://www.midjourney.com/app/jobs/b36a3dd8-6694-41e5-87c8-6afaed662fa3
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/269-octavia.png
+  - /public/uploads/flockingai/269-octavia.webp
 ---
 

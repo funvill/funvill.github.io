@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/297-teresa.png
+  teaser    : /public/uploads/flockingai/297-teresa.webp
 prompt: Bird with frizzy hair
 midjourney: https://www.midjourney.com/app/jobs/c5e5ebc8-c477-4443-869e-db3d94c237bc
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/297-teresa.png
+  - /public/uploads/flockingai/297-teresa.webp
 ---
 

@@ -41,8 +41,8 @@ void CNetworkDlg::MoveControl( int iControl, int top, int left, int sizex, int s
 </code><code>     </code><code> if( wnd_control != NULL ) {
 </code><code>     </code><code>     </code><code> LPRECT lpRect = new RECT ;
 </code><code>     </code><code>     </code><code> wnd_control-&gt;GetClientRect( lpRect ) ;
-</code><code>     </code><code> </code><code>     </code><code>lpRect-&gt;top		= top;
-</code><code>     </code><code>     </code><code> lpRect-&gt;left	= left;
+</code><code>     </code><code> </code><code>     </code><code>lpRect-&gt;top        = top;
+</code><code>     </code><code>     </code><code> lpRect-&gt;left    = left;
 </code><code>     </code><code>     </code><code> if( sizex &gt; 0 || sizey &gt; 0 ) {
 </code><code>     </code><code>     </code><code>     </code><code> lpRect-&gt;right   = sizex + left ;
 </code><code>     </code><code>     </code><code>     </code><code> lpRect-&gt;bottom  = sizey + top;

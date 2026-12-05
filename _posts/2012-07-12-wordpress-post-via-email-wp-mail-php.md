@@ -18,11 +18,11 @@ I found <strong><a href="https://codex.wordpress.org/Post_to_your_blog_using_ema
 
 <strong>Notes on setup of wp-mail.php </strong>
 <ul>
-	<li>You must post in plain text. RTF or HTML will not work and the body of your email will be stripped from the post. use PLAIN TEXT</li>
-	<li>You can force wordpress to check the email box by hitting this url
+    <li>You must post in plain text. RTF or HTML will not work and the body of your email will be stripped from the post. use PLAIN TEXT</li>
+    <li>You can force wordpress to check the email box by hitting this url
 <em>http://example.com/installdir/wp-mail.php</em></li>
-	<li>By default if you send an email from an email account that already has a wordpress account linked to that email. Wordpress will automatically PUBLISH that post.  But if you send an email from an account that does not have publishing access (author) then it will be added with the status of "<em>pending</em>"</li>
-	<li>I kept getting this error message when hitting the wp-mail.php check email url. <strong>"Slow down cowboy, no need to check for new mails so often!" </strong>This is caused because there is a check in the wp-mail.php file that make sure that you don't call this function more then once every 5 mins. This is hard coded in to the source code. You can remove this limitation by commenting out line 28-29 in Wp-Admin.php.
+    <li>By default if you send an email from an email account that already has a wordpress account linked to that email. Wordpress will automatically PUBLISH that post.  But if you send an email from an account that does not have publishing access (author) then it will be added with the status of "<em>pending</em>"</li>
+    <li>I kept getting this error message when hitting the wp-mail.php check email url. <strong>"Slow down cowboy, no need to check for new mails so often!" </strong>This is caused because there is a check in the wp-mail.php file that make sure that you don't call this function more then once every 5 mins. This is hard coded in to the source code. You can remove this limitation by commenting out line 28-29 in Wp-Admin.php.
 <pre><span style="color: #339966;">// if ( $last_checked )</span>
 <span style="color: #339966;">// wp_die(__('Slow down cowboy, no need to check for new mails so often!'));</span></pre>
 </li>

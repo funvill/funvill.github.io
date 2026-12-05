@@ -17,7 +17,7 @@ Your incharge of mutations and creation of your army. You send your army out to 
 
 ## Description
 
-<img src="/public/uploads/2023/farmer-bacteria2.png" alt="farmer-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This game is similar to [Idea 039 - Growth - A game](/idea039-growth-a-game/)
+<img src="/public/uploads/2023/farmer-bacteria2.webp" alt="farmer-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This game is similar to [Idea 039 - Growth - A game](/idea039-growth-a-game/)
 
 This is a tower defense style game, where instead of placing towers you build an army and send waves autonomous of units to kill the opponents. These units can be upgraded and mutated to match the needs on the battlefield.
 
@@ -28,7 +28,7 @@ There are two types of units. A farmer and a warrior.
 - The farmer goes out onto the battlefield, finds a sunny spot and starts farming energy. The energy is automatically returned to the birth mother. The farmers are eaten/killed when an enemy touches them.
 - The warrior goes out onto the battlefield, and attacks the enemies farmers, warriors, and if it gets through all the differences it attacks the enemies birth mother to win the game.
 
-<img src="/public/uploads/2023/warrior2-bacteria2.png" alt="warrior2-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Each unit starts with 3 heath, speed of 1. Farmers produce 1 energy. Warriors do 1 damage per second.
+<img src="/public/uploads/2023/warrior2-bacteria2.webp" alt="warrior2-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Each unit starts with 3 heath, speed of 1. Farmers produce 1 energy. Warriors do 1 damage per second.
 
 The birth mother produces one energy per second automatically. (Always have an income). The birth mother produces one new unit per 10 seconds. The unit that will be created is the last unit selected. You can change the selection at any time.
 
@@ -38,7 +38,7 @@ You can use energy to mutate your Farmers and Warriors. Increase their stats, gi
 
 ### Game play
 
-<img src="/public/uploads/2023/warrior-bacteria2.png" alt="warrior-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The user starts the game.
+<img src="/public/uploads/2023/warrior-bacteria2.webp" alt="warrior-bacteria2" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The user starts the game.
 
 The birth mother's default unit type selected is a farmer. A farmer is created and walks out onto the battlefield. The farmer looks for the first free sunny spot and plants itself into the ground.
 

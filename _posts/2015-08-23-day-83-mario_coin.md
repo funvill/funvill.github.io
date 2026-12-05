@@ -1,7 +1,7 @@
 ---
 title: "Day 83 - Mario coins"
 date: 2015-08-23 01:23:00
-slug: day-83-mario_coin
+slug: day-83-mario-coin
 categories:
   - Year of Making
 tags:

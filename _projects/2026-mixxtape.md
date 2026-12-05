@@ -16,7 +16,7 @@ tags:
   - ideas
 excerpt: "A cassette-shaped PCB you can actually record on"
 header:
-  teaser: /uploads/2026/mixxtape-case-mockup.png
+  teaser: /uploads/2026/mixxtape-case-mockup.webp
 toc: false
 ---
 > A cassette you can actually record on.
@@ -33,7 +33,7 @@ Cassette-shaped Bluetooth players already exist. I couldn't find a cassette-shap
 
 <sub>3D render from KiCad. The front carries the ESP32, two rings of RGB LEDs around the routed-out reel windows, four buttons and a USB-C port. The back is covered edge to edge in a peony line-art silkscreen. The mask reads green in the render, the board ships matte white, which is what makes the sharpie label work.</sub>
 
-<a href='/public/uploads/2026/mixxtape-case-mockup.png'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/mixxtape-case-mockup.png" alt="Cassette and J-card insert, both carrying the same peony line-art"></a>
+<a href='/public/uploads/2026/mixxtape-case-mockup.webp'><img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/mixxtape-case-mockup.webp" alt="Cassette and J-card insert, both carrying the same peony line-art"></a>
 
 ## How you use it
 
@@ -58,7 +58,7 @@ The MCU is a classic Xtensa ESP32, not an S-series or C-series variant, because 
 Every fitted part is stocked at JLCPCB with a minimum of 5,000 in stock, so a production run doesn't stall on one line item. One documented exception: the microphone, which sits around 3,500 in stock because no digital MEMS microphone at JLCPCB clears that bar, and the one analogue part that does would wreck the audio path.
 
 | | |
-|---|---|
+| --- | --- |
 | MCU | ESP32-WROOM-32E-N4 |
 | Microphone | MSM261DHT006, PDM digital MEMS, mono, top-ported |
 | Storage | GD25Q128ESIG, 16 MB NOR flash |

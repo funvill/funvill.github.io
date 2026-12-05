@@ -10,7 +10,7 @@ tags:
   - vancouver
 excerpt: "A giant claw game built for Vancouver Maker Faire 2014, with a motorized gantry, relay-based controls, and several claw prototypes."
 header:
-  teaser: /uploads/2013/05/reference.png
+  teaser: /uploads/2013/05/reference.webp
 ---
 - [Vancouver Maker Faire 2013 project](/the-giant-claw-game-vancouver-maker-faire-2013-project)
 - [Controller](/the-giant-claw-game-controller)

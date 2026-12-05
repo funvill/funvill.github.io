@@ -16,4 +16,3 @@ excerpt: "An Adafruit Untztrument trellis MIDI kit in a laser-cut acrylic case, 
 <script async defer src="//platform.instagram.com/en_US/embeds.js"></script>
 
 Made with the VHS laser cutter, This is a the [Untztrument trellis midi kit](https://learn.adafruit.com/untztrument-trellis-midi-instrument) from Adafruit that I picked up during @miststlkr [group buy](https://talk.hackspace.ca/t/placing-an-adafruit-order-sunday/1796?u=funvill). I still need to put a brain in it and wire up the LEDS but it looks and feels pretty awesome. This is another midi controller like the arcade button one from day 3. I will be using it to control the lighting effects on the dome wirelessly. This controllers is for me while the arcade button one is for everyone else. #laser #lasercutter #acrylic #buttons #arduino
-

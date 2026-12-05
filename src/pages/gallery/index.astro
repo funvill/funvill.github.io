@@ -1,0 +1,16 @@
+---
+import MainLayout from '../../layouts/MainLayout.astro';
+import Gallery from '../../components/Gallery.astro';
+import { getGalleryPhotos } from '../../lib/gallery';
+
+const photos = await getGalleryPhotos();
+// Link preview: the newest photo.
+const cover = photos[0];
+---
+<MainLayout
+  title="Gallery"
+  description="Nature photography by Steven Smethurst: birds, bugs, fungi and landscapes, with where each photo was taken."
+  image={cover?.full}
+>
+  <Gallery photos={photos} />
+</MainLayout>

@@ -24,7 +24,7 @@ Now available directly from Every Day Publishing: <a href="http://www.everydayp
 
 Also available online at:
 <ul>
-	<li>Amazon -- <a href="http://www.amazon.com/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.com/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
-	<li>Amazon Canada -- <a href="http://www.amazon.ca/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.ca/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
-	<li>Amazon UK -- <a href="http://www.amazon.co.uk/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.co.uk/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
+    <li>Amazon -- <a href="http://www.amazon.com/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.com/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
+    <li>Amazon Canada -- <a href="http://www.amazon.ca/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.ca/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
+    <li>Amazon UK -- <a href="http://www.amazon.co.uk/Best-Every-Day-Fiction-Two/dp/0981058426/?tag=everydayficti-20">Hardcover</a> / <a href="http://www.amazon.co.uk/Best-Every-Day-Fiction-Two/dp/0981058434/?tag=everydayficti-20">Paperback</a></li>
 </ul>

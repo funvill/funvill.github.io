@@ -9,7 +9,7 @@ tags:
   - tutorial
 excerpt: "Plans for a USB powered fast charger for two AA NiMH or NiCd cells, based on Stefan Vorkoetter's circuit."
 ---
-<a href="/public/uploads/2007/02/t-completed.jpg" title="NiMH/NiCd Cells charger"><img src="/public/uploads/2007/02/t-completed.thumbnail.jpg" alt="NiMH/NiCd Cells charger" border="0" /></a>
+<a href="/public/uploads/2007/02/t-completed.webp" title="NiMH/NiCd Cells charger"><img src="/public/uploads/2007/02/t-completed.thumbnail.webp" alt="NiMH/NiCd Cells charger" border="0" /></a>
 
 The other day I was looking at a USB cell charger from ThinkGeek.
 A battery that charges while it is connected to my USB port.

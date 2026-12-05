@@ -32,12 +32,12 @@ const projects = selectedCategory
 
   <!-- Filter chips: DS Tag-as-button with active = solid blue. "★ all" label per DS. -->
   <div class="bs-filters" role="navigation" aria-label="Filter by category">
-    <a href="/projects" class={`bs-tag${!selectedCategory ? ' active' : ''}`}>
+    <a href="/projects/" class={`bs-tag${!selectedCategory ? ' active' : ''}`}>
       {!selectedCategory ? '★ all' : 'all'}
     </a>
     {allCategories.map((cat) => (
       <a
-        href={`/projects?category=${cat.slug}`}
+        href={`/projects/?category=${cat.slug}`}
         class={`bs-tag${selectedCategory === cat.slug ? ' active' : ''}`}
       >
         {cat.name.toLowerCase()}
@@ -68,7 +68,7 @@ const projects = selectedCategory
           <polygon points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38" fill="var(--gray-300)" />
         </svg>
         <p>No projects found for that category.</p>
-        <a href="/projects" class="button alt">Clear filter</a>
+        <a href="/projects/" class="button alt">Clear filter</a>
       </div>
     )
   }

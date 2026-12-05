@@ -15,10 +15,10 @@ If you where feeling smart you could enhance this class in to a template class f
 <pre>class CMinMaxAvg
 {
 private :
-int	m_count;
-int	m_total;
-int	m_min;
-int	m_max;
+int    m_count;
+int    m_total;
+int    m_min;
+int    m_max;
 public:
 
 CMinMaxAvg() {

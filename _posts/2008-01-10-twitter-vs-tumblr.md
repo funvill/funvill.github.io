@@ -18,7 +18,7 @@ Two of the biggest players in this field are <a href="http://www.twitter.com">Tw
 One for the first things I do when evaluating two different online communities is look at the usage statistics. I usually will go with the bigger company, more stable, more secure, etc.  According to compete.com twitter.com seems to have a pretty good lead on tumblr.com.
 +1 point for twitter.com
 <a href="http://siteanalytics.compete.com/twitter.com+tumblr.com?metric=uv"></a>
-<p style="text-align: center"><a href="http://siteanalytics.compete.com/twitter.com+tumblr.com?metric=uv"><img src="http://home.compete.com.edgesuite.net/twitter.com+tumblr.com_uv_310.png" /></a></p>
+<p style="text-align: center"><a href="http://siteanalytics.compete.com/twitter.com+tumblr.com?metric=uv"><img alt="Compete.com chart of Twitter and Tumblr unique visitors" src="http://home.compete.com.edgesuite.net/twitter.com+tumblr.com_uv_310.png" /></a></p>
 <strong>Domains</strong>
 I like having my own sub domain, personal preference that comes from the old geocities days. tumblr.com provides a sub domain while twitter.com doesn&quot;t.
 https://twitter.com/funvill

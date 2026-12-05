@@ -1,7 +1,7 @@
 ---
 import MainLayout from '../../layouts/MainLayout.astro';
 import DetailLayout from '../../components/DetailLayout.astro';
-import { getPostBySlug, getPosts } from '../../lib/content';
+import { articleJsonLd, getPostBySlug, getPosts } from '../../lib/content';
 
 export function getStaticPaths() {
   return getPosts().map((post) => ({ params: { slug: post.slug } }));
@@ -19,10 +19,11 @@ const kicker = post.categories[0] ?? 'Blog post';
   title={post.title}
   description={post.description}
   pathname={post.permalink}
-  image={post.header?.teaser}
+  image={post.shareImage}
   type="article"
   publishedTime={post.date}
   tags={post.tags}
+  jsonLd={articleJsonLd(post)}
 >
 
   <DetailLayout

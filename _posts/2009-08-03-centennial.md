@@ -13,9 +13,9 @@ Centennial is a Dice game, also known as Martinetti and Ohio.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>3 dice</li>
-	<li>A sheet of paper with twelve squares to keep track of what number you are on.</li>
-	<li>A token for each player</li>
+    <li>3 dice</li>
+    <li>A sheet of paper with twelve squares to keep track of what number you are on.</li>
+    <li>A token for each player</li>
 </ul>
 <strong>The object of the game</strong>
 Be the first player to make the round trip from position 1 to 12 and back to 1 again.

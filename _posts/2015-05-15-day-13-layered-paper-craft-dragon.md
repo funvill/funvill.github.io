@@ -19,4 +19,4 @@ Shadow puppet picture frame test. I like the way this turned out. I am planning 
 
 [Source files](https://github.com/funvill/LayeredPaperCraft)
 
-#laser #lasercutter #paper #papercut #shadow #shadowpuppets #shadowplay #fantasy #art
+\#laser #lasercutter #paper #papercut #shadow #shadowpuppets #shadowplay #fantasy #art

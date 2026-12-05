@@ -14,8 +14,8 @@ This game is absurdly easy to play but it's a good game to explain what jeopardy
 
 <strong>What you Need to Play</strong>
 <ul>
-	<li>1 die</li>
-	<li>2 or more players</li>
+    <li>1 die</li>
+    <li>2 or more players</li>
 </ul>
 <strong>How to Play the Game</strong>
 Each player takes their turn by rolling the single dice as many times as they like counting up the total of the dice and tring to get as close to 21 as possible with out going over.  If they go 21 over they bust and lose the round.  The person that gets closest to 21, without going over, wins.  If there is a tie a special round between the two players is played.

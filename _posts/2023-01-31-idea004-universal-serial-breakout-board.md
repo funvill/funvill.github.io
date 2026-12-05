@@ -42,7 +42,7 @@ I currently have ~12 dongles and many different connectors and converters on my 
 
 It's ridiculous! We need to develop one universal standard that covers everyone’s use case.
 
-<img src="/public/uploads/2023/xkcd-927-standards_2x.png" alt="xkcd-927-standards" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/xkcd-927-standards_2x.webp" alt="xkcd-927-standards" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 [https://xkcd.com/927/](https://xkcd.com/927/)
 
@@ -63,9 +63,9 @@ The trick is to allow for each of the pins of each of the physical connectors to
 
 Side 1, and 5 would be configured in such a way that would allow for a pass through cable. This allows for man in the middle snooping or spying on serial communication. UART 1 connected to the TX, and UART 5 connected to the RX.
 
-<img src="/public/uploads/2023/universal_serial_breakout_board_boardlayout.png" alt="universal_serial_breakout_board_boardlayout" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/universal_serial_breakout_board_boardlayout.webp" alt="universal_serial_breakout_board_boardlayout" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
-<img src="/public/uploads/2023/universal_serial_breakout_board_pinouts.png" alt="universal_serial_breakout_board_boardlayout" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/universal_serial_breakout_board_pinouts.webp" alt="universal_serial_breakout_board_boardlayout" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

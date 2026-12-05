@@ -15,7 +15,7 @@ excerpt: "LEDs and sound electronics for the button panel, with a Raspberry Pi t
 
 Today I worked on getting the sound effects working on the Raspberry PI. The Pi has to have the ability to play 50+ sound effects all at once, as well as the lighting using two AllPixels. I still need to figure out exactly how I am going to get 50 DI into the Raspberry PI but that's a problem for tomorrow.
 
-Initial source code can be found here 
+Initial source code can be found here
 [https://github.com/funvill/PocketUniverse/tree/master/system](https://github.com/funvill/PocketUniverse/tree/master/system)
 
 @jon came over tonight and helped me from going crazy, while crimped all the cables for the button panel. Thank you !

@@ -10,7 +10,7 @@ tags:
   - canada
 excerpt: "Past world champions carve sand at Harrison Hot Springs from May through October 9, 2006 for the Tournament of Champions."
 ---
-<img src="/public/uploads/2006/07/m_sculpt_image.jpg" id="image14" alt="Harrison Hot Springs Sand Sculpture Tournament of Champions" align="right" />
+<img src="/public/uploads/2006/07/m_sculpt_image.webp" id="image14" alt="Harrison Hot Springs Sand Sculpture Tournament of Champions" align="right" />
 
 The Harrison Hot Springs Sand Sculpture Society has invited former World Champions and multiple-medal winners from the past sixteen years of the World Championships of Sand Sculpture to compete as Doubles in the inaugural Tournament of Champions. These proven winners will submit their design for pre-formed blocks of sand by April and the Society will have them ready to carve when they arrive in Harrison Hot Springs in May.
 

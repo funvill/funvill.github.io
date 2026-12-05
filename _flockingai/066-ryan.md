@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/066-ryan.png
+  teaser    : /public/uploads/flockingai/066-ryan.webp
 prompt: autumn anthropomorphic hornbill, fantasy painting, pretty and expressive eyes, ornate costume, elegant, mythical, ethereal, intricate, elaborate, hyperrealism, hyper detailed, strong expressiveness and emotionality,, 8K, Ultra Realistic, high octane, ultra resolution, amazing detail, perfection, In frame, photorealistic, cinematic lighting, visual clarity, UHD, 32k, 3D shading, Tone Mapping, Ray Tracing , Crystalline, Lumen Reflections, Super-Resolution, gigapixel, color grading, retouch, enhanced, PBR, Blender, Procreate, zBrush, Unreal Engine 5, Cinema 4D, Adobe After Effects, 3DCG, cinematic, volumetric, dramatic, neon lighting, wide angle lens
 midjourney: https://www.midjourney.com/app/jobs/fd1028dd-2873-4e23-be79-b961cc46f83c
 instagram: https://www.instagram.com/p/CkLfTXPvkNh/
 twitter: https://twitter.com/FlockingAI/status/1585270021105688579
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02cSiMhUXfhhXxk2KzCxVpy3jxTXb4qYzWrF6tUYeNgjgsYeV3YLu5dpgDvQmeBDXtl
 gallery: 
-  - /public/uploads/flockingai/066-ryan.png
+  - /public/uploads/flockingai/066-ryan.webp
 ---
 
 The Autumn Hornbill is a shy bird that is found in tropical and subtropical forests. It has a long, curved beak that it uses to reach deep into trees to find insects and spiders to eat. One of its most special adaptations is its long, curved beak. This beak is used to reach deep into trees to find insects and spiders to eat. The Autumn Hornbill also has a very special way of eating. It uses its beak to catch insects and then squeezes them against the hard surface of its tongue. This action breaks the exoskeletons of the insects, making them easier to digest. The Autumn Hornbill also has very large eyes that help it see better in the dense forests where it lives. The Autumn Hornbill makes its nest out of sticks and twigs, and usually builds it in tree cavities. The Autumn Hornbill has a few different ways of avoiding predators, including nesting in tree cavities and using its loud call to warn other birds of danger. A group of Autumn Hornbills is called a "Run-a-way".

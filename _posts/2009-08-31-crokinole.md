@@ -22,8 +22,8 @@ The earliest known Crokinole board was made in Ontario, Canada by craftsman, E
 
 <strong>What you need to play</strong>
 <ul>
-	<li>Crokinole board with 20 stones</li>
-	<li>2 or 4 players</li>
+    <li>Crokinole board with 20 stones</li>
+    <li>2 or 4 players</li>
 </ul>
 <strong>How to play the game</strong>
 The rules for Crokinole are well defined and can be found on the World Crokinole championships website.

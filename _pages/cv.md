@@ -32,10 +32,10 @@ Steven Smethurst is a Vancouver based maker, hacker, and installation artist. St
 - (2016) [Heart of Mount Pleasant](/projects/2016-heart-of-mount-pleasant), Vancouver Foundation  
 - (2016) [Branchy light box](/projects/2016-branchy-light-box), Vancouver Mini Maker Faire, Burning man
 - (2016) [Ball of life](/projects/2016-ball-of-life), Vancouver Mini Maker Faire, Basecoast, Burn in the forest
-- (2016) [CNC Zen Garden](/projects/2016-CNCZenGarden), Vancouver Mini Maker Faire
+- (2016) [CNC Zen Garden](/projects/2016-cnc-zen-garden), Vancouver Mini Maker Faire
 - (2016) [Make the night](https://www.instagram.com/p/BF0HL2Tg5Xi/?taken-by=funvill), Absolute Make the night
 - (2015) [Pocket Universe](/projects/2015-pocketuniverse), Burning man, Burn in the forest, Vancouver Mini Maker Faire, SHHH25
-- (2015) [The 100 Day Project](/projects/2015-The100DayProject), The Great Discontent
+- (2015) [The 100 Day Project](/projects/2015-the-100-day-project), The Great Discontent
 - (2015) [Mapping fairy Doors](https://github.com/funvill/FairyDoors), Vancouver
 - (2014) [Thread map of vancouver](/projects/2014-threadmapofvancouver), Maker labs
 - (2014) [The Giant Claw Game!](/projects/2014-thegiantclawgame), Vancouver Mini Maker Faire
@@ -77,11 +77,11 @@ See [projects page](/projects/) for a full list.
 - (2017) [Asics color changing cloud project](/projects/2017-asics-color-changing-cloud-project/) - A series of color changing clouds for Asics New York popup shop.
 - (2016) [Map of intersting places](/projects/2016-map-of-interesting-places/) - A constantly updated map of interesting places from around the world
 - (2016) [Heart of Mount Pleasant](/projects/2016-heart-of-mount-pleasant/) - Origami style hearts hanging from a tree in the Heart of Mount Pleasant.
-- (2016) [CNC Zen Garden](/projects/2016-CNCZenGarden/) - A Zen garden controlled by a CNC XY platform.
+- (2016) [CNC Zen Garden](/projects/2016-cnc-zen-garden/) - A Zen garden controlled by a CNC XY platform.
 - (2016) [Branchy light box](/projects/2016-branchy-light-box/) - Laser cut silhouette of branches in a tree, illuminated with color changing LEDs
 - (2016) [Blinky the fox head mask](/projects/2016-blinky-the-fox-head-mask/) - A low polygon fox head mask with an array of LEDS create patterns on the faces.
 - (2016) [Ball of life](/projects/2016-ball-of-life/) - A Wooden icosahedron with LEDs used for festivals as a marker
-- (2015) [The 100 Day Project](/projects/2015-The100DayProject/) - A series of single day projects.
+- (2015) [The 100 Day Project](/projects/2015-the-100-day-project/) - A series of single day projects.
 - (2015) [Pocket Universe](/projects/2015-pocketuniverse/) - Mirroed dome
 - (2014) [Thread map of vancouver](/projects/2014-threadmapofvancouver/) - Laser cut map of vancouver with GPS heat map of a years worth of travel.
 - (2014) [The Giant Claw Game!](/projects/2014-thegiantclawgame/) - A large claw game made for Vancouver Maker Faire 2014

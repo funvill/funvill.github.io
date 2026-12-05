@@ -30,8 +30,8 @@ My first thought was to scrape news feeds for content, show an excerpt of the po
 
 I got few ideas on how to get free content, But none of them are that good, any suggestions?
 <ul>
-	<li>Flickr image search</li>
-	<li>Upcoming events post</li>
-	<li>News feed content scraping</li>
-	<li>Technorati keyword blog search scraping.</li>
+    <li>Flickr image search</li>
+    <li>Upcoming events post</li>
+    <li>News feed content scraping</li>
+    <li>Technorati keyword blog search scraping.</li>
 </ul>

@@ -17,7 +17,7 @@ We live in a "<em>almost"</em> broken nation of people that have been beaten d
 
 Some information about Bill C-61
 <ul>
-	<li><a href="http://www.michaelgeist.ca/content/view/3385/125/">http://www.michaelgeist.ca/content/view/3385/125/</a></li>
-	<li><a href="http://www.thestar.com/news/canada/article/816647--copyright-consumer-versus-artists">http://www.thestar.com/news/canada/article/816647--copyright-consumer-versus-artists</a></li>
-	<li><a href="http://cnews.canoe.ca/CNEWS/Canada/2010/05/30/14192651.html">http://cnews.canoe.ca/CNEWS/Canada/2010/05/30/14192651.html</a></li>
+    <li><a href="http://www.michaelgeist.ca/content/view/3385/125/">http://www.michaelgeist.ca/content/view/3385/125/</a></li>
+    <li><a href="http://www.thestar.com/news/canada/article/816647--copyright-consumer-versus-artists">http://www.thestar.com/news/canada/article/816647--copyright-consumer-versus-artists</a></li>
+    <li><a href="http://cnews.canoe.ca/CNEWS/Canada/2010/05/30/14192651.html">http://cnews.canoe.ca/CNEWS/Canada/2010/05/30/14192651.html</a></li>
 </ul>

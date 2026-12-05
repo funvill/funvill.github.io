@@ -16,12 +16,10 @@ Dirty Hearts is a Drinking, Cards game
 
 <strong>
 <ul>
-	<li><span style="font-weight: normal;">1 deck of cards</span></li>
-	<li><span style="font-weight: normal;">3 or more players</span></li>
+    <li><span style="font-weight: normal;">1 deck of cards</span></li>
+    <li><span style="font-weight: normal;">3 or more players</span></li>
 </ul>
 </strong>
-
- 
 
 <strong>How to play the game</strong>
 This game is best played by a smaller group of people,  4 to 6 is good.  Everyone grabs a beverage of choice and sits in a circle.  Place a deck of cards in the center and go around the circle, each player flipping over one card at a time.

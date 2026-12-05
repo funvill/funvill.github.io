@@ -35,6 +35,7 @@ I have been tracking the species of birds using my [iNaturalist](https://www.ina
 I have been using [iBird Pro](https://play.google.com/store/apps/details?id=com.whatbird.pro&hl=en_US&gl=US) and [Merlin Bird ID](https://play.google.com/store/apps/details?id=com.labs.merlinbirdid.app&hl=en_US&gl=US) by Cornell Lab as my field guides for helping identify birds. I found this website to be a good source of [bird photography how-tos and guides](https://www.audubon.org/photography/how-tos).
 
 Some of my favorite photos so far are:
+
 - [Hooded Merganser catching a gunnel fish](https://www.inaturalist.org/observations/69287113)
 - [Juvenile bald eagles fighting](https://www.inaturalist.org/observations/69241646)
 - [Juvenile bald eagles hunting and catching ducks](https://www.inaturalist.org/observations/69241645)
@@ -43,6 +44,7 @@ Some of my favorite photos so far are:
 - [Belted Kingfisher](https://www.inaturalist.org/observations/68526939) looking majestic.
 
 ## Pen Plotting
+
 [Plotter Twitter pen pals](https://twitter.com/BoldMachines/status/1354191730640379907) is a project where people send each other drawings made from a plotter. I have been getting more interested in plotters and CNC over the past few years and this kind of project speaks to me. To find good plotter designs follow the hashtag [#plottertwitter](https://twitter.com/hashtag/plottertwitter) on Twitter.
 
 - [PlotterFiles](https://plotterfiles.com/?s=03) - A website for user-created pen plotter files and SVGs.

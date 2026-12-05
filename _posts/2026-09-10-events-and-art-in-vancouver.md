@@ -35,6 +35,7 @@ Broad, city-wide listings. Good first stop if you just want to see what's on thi
 ## Galleries & artist-run spaces
 
 A partial list, mostly around Mount Pleasant, Chinatown, and the False Creek Flats.
+
 - [Slice of Life](https://www.slicevancouver.ca/) - gallery on Venables St, no upfront cost to show, rotating exhibits, workshops, gift shop of local work.
 - [The Playground Studio](https://www.theplaygroundstudio.ca/) - exhibition space in Mount Pleasant (108 E Broadway), rotating group shows.
 - [The Beaumont Studios](https://thebeaumontstudios.com/open-studios/) - one of Vancouver's original creative collectives, hosts open studio events where you can meet the resident artists directly.

@@ -31,13 +31,12 @@ Doing a workshop or course is a great way to get started with woodworking.
 
 - [Round House](http://roundhouse.ca/programs/adult/) - An amazing set of regulare course to get you started with woodworking. From beginner intro courses to artisan hand tools courses, the round house has it all. They also have drop in nights once a week. Their instructors are experienced and passionate about their craft. [Urban Woodworker](http://www.urbanwoodworker.com/) partners with the *Round House* to provide the hand tools workshops.
 - [Maker Labs](http://www.makerlabs.com/) - Runs regular courses on many different topics with an amazing fully equipped workshop.
-- [Lee Valley](http://www.leevalley.com/en/home/SeminarList.aspx?rs=20) In-Store Seminars offer regulare course from experienced people. Lee Valley is one of the main woodworking stores in Vancouver. 
+- [Lee Valley](http://www.leevalley.com/en/home/SeminarList.aspx?rs=20) In-Store Seminars offer regulare course from experienced people. Lee Valley is one of the main woodworking stores in Vancouver.
 - [Woodshop COOP](https://woodshop.coop/workshops/) - Runs a 1 day (8 hour),  workshop on reclaimed wood furniture. Great for people that are into the design side of woodworking. 51 Southern St in the False Creek Flats near Main & Terminal
 
-## Inspiration 
+## Inspiration
 
-There is a huge amount of online woodworking resources, way too many to list. This is a list of some of my favorite online resources. When I am looking for a new woodworking project I tend to search thought [Instructables woodworking](https://www.instructables.com/howto/woodworking/) how-to guides, [<i class="fab fa-instagram" aria-hidden="true"></i> Instagram #woodworking](https://www.instagram.com/explore/tags/woodworking/) for beautiful finished projects, and [Open Desk](https://www.opendesk.cc/) for woodworking plans. 
-
+There is a huge amount of online woodworking resources, way too many to list. This is a list of some of my favorite online resources. When I am looking for a new woodworking project I tend to search thought [Instructables woodworking](https://www.instructables.com/howto/woodworking/) how-to guides, [<i class="fab fa-instagram" aria-hidden="true"></i> Instagram #woodworking](https://www.instagram.com/explore/tags/woodworking/) for beautiful finished projects, and [Open Desk](https://www.opendesk.cc/) for woodworking plans.
 
 ## Schools
 
@@ -61,7 +60,6 @@ You are going to need some wood for making awesome projects.
 - [Windsor Plywood](http://www.windsorplywood.com/) - Great selection, lots of helpful staff. Better then Homedepo but still on the expensive side.
 - [P.j. White Hardwoods Ltd](http://www.richelieu.com/ca/en/?stateProv=BC) - Great selection. The best prices but they don’t do onsite cuts. 1200 East Kent Ave S, Vancouver, BC V5X 2X8
 
- 
 ## Places to avoid
 
 Vancouver has a lot of great resources for woodworking but there are also some places that are horrible. If you have had the unfortunate experience of going to The [Vancouver Hackspace](/alternatives-to-the-vancouver-hackspace) (VHS), please don't give up on woodworking! and try one of the great alternatives in Vancouver. Their small selection of used recycled tools are constantly broken, dull, or unsafe. Their volunteers are all but useless, and teach bad unsafe habits. They are not adequate insured and are an accident waiting to happen. Their space is too small to a project of any reasonable size. No proper ventilation, the list goes on.

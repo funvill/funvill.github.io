@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/146-sebastian.png
+  teaser    : /public/uploads/flockingai/146-sebastian.webp
 prompt: raptor bird mixed with a dragon
 midjourney: https://www.midjourney.com/app/jobs/8ff5fab2-6d8e-4efd-8b04-bab63caa8d1c
 instagram: https://www.instagram.com/p/CnXA4j0vkIJ/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0SfqaxzVbTRTkNmCNLujCPuAm12JXb9N8P19m1DoeGNcY4ng71aSAVzcedvA98h6Bl
 gallery: 
-  - /public/uploads/flockingai/146-sebastian.png
+  - /public/uploads/flockingai/146-sebastian.webp
 ---
 
 The boneblade runner is a mixed species of bird that can be found in the dense forests of the fictional world of Arcania. It is a carnivorous species that has a particular fondness for human cuisine, particularly sushi and tacos.

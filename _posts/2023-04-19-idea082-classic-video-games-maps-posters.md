@@ -30,7 +30,7 @@ For example:
 - [Super Mario Kart](https://www.mariowiki.com/Super_Mario_Kart) - The race course outlines simple line drawings from above. Tiled across the poster. This could be super minimalistic without any labels.
 - [Doom](https://www.classicdoom.com/doommaps.htm) - Same as Mario Kart with line drawings for each map, titled across the poster. Minimalistic with no labels. If you know then you know.
 - [The Legend of Zelda: A Link to the Past](https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past) - The [world map](https://mikesrpgcenter.com/zelda3/maps.html) is an easy poster.
-- [Chrono Trigger](https://en.wikipedia.org/wiki/Chrono_Trigger) - The world map across the ages. One map for each age. 65 Million BC, 12,000 BC, 600 AD, 1000 AD (altered, and unaltered), 1999 AD, 2300 AD.. For the postere I would make a circle of these different world maps. 
+- [Chrono Trigger](https://en.wikipedia.org/wiki/Chrono_Trigger) - The world map across the ages. One map for each age. 65 Million BC, 12,000 BC, 600 AD, 1000 AD (altered, and unaltered), 1999 AD, 2300 AD.. For the postere I would make a circle of these different world maps.
 - [Metroid](https://en.wikipedia.org/wiki/Metroid) - An overly complex world map of the entire game. Lots of color and very intricate.
 - Others: [Mega Man](https://en.wikipedia.org/wiki/Mega_Man), [DuckTales](https://en.wikipedia.org/wiki/DuckTales),
 
@@ -39,7 +39,7 @@ Different styles
 - I like the minimalist versions of the world maps. Just enough so that people who have played the game would recognize it while others would see it as a bunch of squiggly lines. If you know then you know, Secret knowledge, ingroup
 - Overwhelming detail. Some of the games have huge maps, filling a poster where each level only takes up an inch or more to show how large the game truly is.
 
-<img src='\public\uploads\2023\the-legend-of-zelda.png' alt='the-legend-of-zelda' title='the-legend-of-zelda' style="margin: 10px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\the-legend-of-zelda.webp' alt='the-legend-of-zelda' title='the-legend-of-zelda' style="margin: 10px; border: 1px solid black; padding: 5px">
 
 ## Prior art
 

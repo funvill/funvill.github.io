@@ -1,7 +1,7 @@
 ---
 import MainLayout from '../../../layouts/MainLayout.astro';
 import Comments from '../../../components/Comments.astro';
-import { formatDate, getFlockingAiEntries, getFlockingBySlug } from '../../../lib/content';
+import { articleJsonLd, formatDate, getFlockingAiEntries, getFlockingBySlug } from '../../../lib/content';
 
 export function getStaticPaths() {
   return getFlockingAiEntries().map((entry) => ({ params: { slug: entry.slug } }));
@@ -11,13 +11,14 @@ const entry = getFlockingBySlug(Astro.params.slug ?? '');
 if (!entry) throw new Error(`Missing flocking entry for slug ${Astro.params.slug}`);
 ---
 <MainLayout
-  title={entry.title}
+  title={entry.species ? `${entry.title} (${entry.species})` : entry.title}
   description={entry.description}
   pathname={entry.permalink}
-  image={entry.header?.teaser ?? entry.gallery?.[0]}
+  image={entry.shareImage}
   type="article"
   publishedTime={entry.date}
   tags={entry.tags}
+  jsonLd={articleJsonLd(entry)}
 >
   <section class="split detail section">
     <article class="article-shell article-shell--detail">
@@ -54,7 +55,7 @@ if (!entry) throw new Error(`Missing flocking entry for slug ${Astro.params.slug
       <div class="toc-box">
         <p class="kicker">Collection</p>
         <ol>
-          <li><a href="/flockingai">Back to gallery</a></li>
+          <li><a href="/flockingai/">Back to gallery</a></li>
           <li><a href="/projects/2022-flocking-ai/">Project overview</a></li>
         </ol>
       </div>

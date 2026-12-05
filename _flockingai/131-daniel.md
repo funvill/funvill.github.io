@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/131-daniel.png
+  teaser    : /public/uploads/flockingai/131-daniel.webp
 prompt: cute bird anthropomorphic in a warm cozy sweater infront of a fireplace, drinking hot coco
 midjourney: https://www.midjourney.com/app/jobs/e1771e3e-0d51-40d4-ad1f-79e011578f40
 instagram: https://www.instagram.com/p/CmwY9k-v9HC/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0211XEdp4pCng3NpoXvMzh6vkvRYD69FL19rTc792WtCijERZDe1nCmLT2uR8Ve9zQl
 gallery: 
-  - /public/uploads/flockingai/131-daniel.png
+  - /public/uploads/flockingai/131-daniel.webp
 ---
 
 The Cocoa Chaffinch is a very unique bird found in the tropical forests of South America. It has a very bright orange and white plumage, with a small sweater that it’s given by its parents. Its diet consists mainly of tree sap and other sweet fruits, with its favorite food being bananas.

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/153-zayn.png
+  teaser    : /public/uploads/flockingai/153-zayn.webp
 prompt: bird Camilla D'Errico , on a white background
 midjourney: https://www.midjourney.com/app/jobs/456b861d-5063-41ad-a542-793b92ff42bb
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/153-zayn.png
+  - /public/uploads/flockingai/153-zayn.webp
 ---
 
 The Pearl Puffin is a unique and quirky bird that is native to the cool, coastal regions of the Northern Hemisphere. Its diet consists mostly of small fish, which it catches with its sharp beak while diving into the icy waters. Despite its love for fish, the Pearl Puffin also has a particular fondness for grilled cheese sandwiches and has been known to sneak a bite or two from unsuspecting beachgoers.

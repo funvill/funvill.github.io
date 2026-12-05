@@ -15,9 +15,9 @@ Known as 'Cuckoo', 'Chase the Ace' or sometimes 'Go Round in Britain'.  In the 
 
 <strong>What You Need to Play</strong>
 <ul>
-	<li>A deck of cards</li>
-	<li>3 or more players</li>
-	<li>Coins or chips 2 per person</li>
+    <li>A deck of cards</li>
+    <li>3 or more players</li>
+    <li>Coins or chips 2 per person</li>
 </ul>
 <strong>Object of the Game</strong>
 The object is not to be the player left holding the lowest card.

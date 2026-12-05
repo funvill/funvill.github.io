@@ -10,7 +10,7 @@ tags:
   - bookmark
 excerpt: "Phone numbers for the main Vancouver and GVRD cab companies, plus a note that drivers cannot refuse credit card payment."
 ---
-<a href="/public/uploads/2007/03/lego-yellow-cab-taxi-0.jpg" title="Yellow Cab"><img src="/public/uploads/2007/03/lego-yellow-cab-taxi-0.thumbnail.jpg" alt="Yellow Cab" /></a>
+<a href="/public/uploads/2007/03/lego-yellow-cab-taxi-0.webp" title="Yellow Cab"><img src="/public/uploads/2007/03/lego-yellow-cab-taxi-0.thumbnail.webp" alt="Yellow Cab" /></a>
 
 Often I find that I can find a cab when I need one in this city.  So here is a list of all the major Cab companies in Vancouver.
 

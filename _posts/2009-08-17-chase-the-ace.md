@@ -13,8 +13,8 @@ Chase The Ace is a dice, drinking game
 
 <strong>What you will need to play</strong>
 <ul>
-	<li>2 dice</li>
-	<li>3 or more players, works best with 4+ players</li>
+    <li>2 dice</li>
+    <li>3 or more players, works best with 4+ players</li>
 </ul>
 <strong>How to play the game</strong>
 Everyone sites in a circle and two people sitting across from each other take a dice each.

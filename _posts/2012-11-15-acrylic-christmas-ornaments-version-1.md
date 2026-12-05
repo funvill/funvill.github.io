@@ -11,12 +11,12 @@ tags:
   - vhs
 excerpt: "First cut of acrylic Christmas ornaments at VHS, with notes on letter counters and font choices to fix."
 ---
-<a href="/public/uploads/2012/11/2012-11-15-22.13.401.jpg"><img class="alignright size-medium wp-image-2991" title="2012-11-15 22.13.40" src="/public/uploads/2012/11/2012-11-15-22.13.401-300x175.jpg" alt="" width="300" height="175" /></a>
+<a href="/public/uploads/2012/11/2012-11-15-22.13.401.webp"><img class="alignright size-medium wp-image-2991" title="2012-11-15 22.13.40" src="/public/uploads/2012/11/2012-11-15-22.13.401-300x175.webp" alt="" width="300" height="175" /></a>
 
 I got some time on VHS's laser cuter tonight and was able cut up the first version of the ornaments. They still need some work.
 <ul>
-	<li>The "P" and "O" look dumb with the inner section filled in. I left the filled in because I wanted to keep the strength up from the inner ring and outer ring. It was a mistake.</li>
-	<li>The cut <a href="http://en.wikipedia.org/wiki/Snowflake">snowflake</a> in the center looks rough and out of place.</li>
+    <li>The "P" and "O" look dumb with the inner section filled in. I left the filled in because I wanted to keep the strength up from the inner ring and outer ring. It was a mistake.</li>
+    <li>The cut <a href="http://en.wikipedia.org/wiki/Snowflake">snowflake</a> in the center looks rough and out of place.</li>
 </ul>
 For next time I think I will actually use an image for the snow flake and engrave it in the center instead of cutting it. I am also going to try a few different fonts to see what works.
 

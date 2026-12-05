@@ -26,14 +26,14 @@ echo $form-&gt;end('Search');
 function admin_index( )
 {
 $conditions = array( 'Story.terms !=' =&gt; '0' ) ;
-if( isset( $this-&gt;data['Stories']['search_text'] )  )
+if( isset( $this-&gt;data['Stories']\['search_text'] )  )
 {
-$this-&gt;set('title', ' Search "'. $this-&gt;data['Stories']['search_text'] .'"' );
+$this-&gt;set('title', ' Search "'. $this-&gt;data['Stories']\['search_text'] .'"' );
 $conditions = array(
 'Story.published' =&gt; '1',
 'or' =&gt; array(
-'Story.title LIKE'    =&gt; '%' . $this-&gt;data['Stories']['search_text'] . '%',
-'Author.name LIKE'    =&gt; '%' . $this-&gt;data['Stories']['search_text'] . '%'
+'Story.title LIKE'    =&gt; '%' . $this-&gt;data['Stories']\['search_text'] . '%',
+'Author.name LIKE'    =&gt; '%' . $this-&gt;data['Stories']\['search_text'] . '%'
 ));
 } </code>
 

@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/237-finn.png
+  teaser    : /public/uploads/flockingai/237-finn.webp
 prompt: Happy BIRDS Marshmallows, In Style Of Adventure Time, Intricate Detail, Concept Art, artistic creative 
 midjourney: https://www.midjourney.com/app/jobs/b938f518-5745-41ba-93d0-ca0ca2bb1835
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/237-finn.png
+  - /public/uploads/flockingai/237-finn.webp
 ---
 

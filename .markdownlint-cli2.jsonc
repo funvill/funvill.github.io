@@ -12,7 +12,8 @@
     "MD034": false,                        // bare URLs ok
     "MD036": false,                        // emphasis-as-heading sometimes intentional
     "MD041": false,                        // first line need not be a heading
-    "MD046": { "style": "fenced" }
+    "MD046": { "style": "fenced" },
+    "MD010": { "spaces_per_tab": 4 }        // when fixing, a tab becomes 4 spaces
   },
   "globs": ["_posts/**/*.md", "_projects/**/*.md"],
   "ignores": ["**/node_modules/**", "dist/**", "scripts/**", "_flockingai/**", "_pages/**"]

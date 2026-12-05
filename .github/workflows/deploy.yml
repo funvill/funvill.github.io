@@ -25,16 +25,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       # withastro/action runs `npm ci` (or detected pkg manager) and
       # `npm run build`, then uploads `dist/` as a Pages artifact.
       # Our build script runs `astro build && node scripts/postbuild.mjs`,
       # so postbuild (CNAME, other/, favicon, keybase.txt → dist/) happens here too.
       - name: Build with Astro
-        uses: withastro/action@v4
+        uses: withastro/action@v6
         with:
-          node-version: 22
+          node-version: 24
 
   deploy:
     name: Deploy
@@ -46,4 +46,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

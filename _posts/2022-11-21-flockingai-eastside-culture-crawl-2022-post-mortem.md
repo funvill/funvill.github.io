@@ -15,28 +15,28 @@ tags:
   - photo
 excerpt: "Post mortem from showing the Flocking AI bird gallery at Maker Labs during Eastside Culture Crawl 2022: the wall layout, what people said, and what to fix."
 header:
-  teaser: /uploads/2022/flockingai-wall.jpg
+  teaser: /uploads/2022/flockingai-wall.webp
 ---
 Most mortem for the [Flocking AI](/projects/2022-flocking-ai/) project at [Maker labs](https://www.makerlabs.com/) for [Eastside Culture Crawl](https://culturecrawl.ca) on November 28th, 2022
 
 ## The Gallery Wall
 
-<img src='/public/uploads/2022/flockingai-wall.jpg' alt='Flocking AI Wall' style="margin: 10px; border: 1px solid black; padding: 5px"> 
+<img src='/public/uploads/2022/flockingai-wall.webp' alt='Flocking AI Wall' style="margin: 10px; border: 1px solid black; padding: 5px">
 I set up the photos on the wall to look like a calendar. Each month to show that this project was calendar based. The width of the wall made it so I could not add a buffer horizontally between calendar months. Most people saw the design and thought of a periodic table of birds.
 
 The whole series of photos were 6 inches lower than I was planning. This happened because I miscounted the number of weeks/rows in each month as 6 instead of 5 when I started in the bottom left. October has 6 rows, while every other month only has 5. This turned out to be a good thing as the photos higher up (such as August) were much harder to see, especially by children.
 
-<img src='/public/uploads/2022/flockingai-closeup.jpg' alt='Flocking AI closeup' style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"> The first bird that most people saw was [Milo (Knitted Sparrow)](/flockingai/061-milo/) because it is centered and child height. When parents would ask their children what their favorite one was, it was the first cute one that they saw. It looked the most like a Pixar character.  It was also one of the most anthropomorphized (human looking) looking one because of the knitted scarf and coffee cup. It quickly became the most popular bird by far. Because of its popularity I used it as the example in my main pitch, and that also increased its popularity.
+<img src='/public/uploads/2022/flockingai-closeup.webp' alt='Flocking AI closeup' style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"> The first bird that most people saw was [Milo (Knitted Sparrow)](/flockingai/061-milo/) because it is centered and child height. When parents would ask their children what their favorite one was, it was the first cute one that they saw. It looked the most like a Pixar character.  It was also one of the most anthropomorphized (human looking) looking one because of the knitted scarf and coffee cup. It quickly became the most popular bird by far. Because of its popularity I used it as the example in my main pitch, and that also increased its popularity.
 
 I didn’t have the banner for Thursday, Friday but was able to make it early Saturday morning. I think the banner really ties the gallery wall together. It also gives people a clue what this project is about, and giggles to people who like the play on words.
 
 I spent a lot of time working on how the prints would look on the wall. It would have helped if I was able to add a few bios to the wall as well. It would show that there is more to this project then just the pretty photos.
 
-<img src='/public/uploads/2022/flockingai-postcards.jpg' alt='Flocking AI postcards' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"> In the bottom right corner, I had a few sheets of paper with information about this project. Including QR codes to where they could see the social media pages or find more information about. These helped a ton as people could quickly share the information with people who were not there. But they looked ugly. I wish I thought of a better way to display them. These sheets were also too close to the ground, everyone had to bend over to take a photo of it or read it.
+<img src='/public/uploads/2022/flockingai-postcards.webp' alt='Flocking AI postcards' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"> In the bottom right corner, I had a few sheets of paper with information about this project. Including QR codes to where they could see the social media pages or find more information about. These helped a ton as people could quickly share the information with people who were not there. But they looked ugly. I wish I thought of a better way to display them. These sheets were also too close to the ground, everyone had to bend over to take a photo of it or read it.
 
 I purchased a postcard display rack from Staples on Friday. This helped significantly show that there were postcards for sale that people could buy. This is a definite must for next time.
 
-<img src='/public/uploads/2022/flockingai-buttons.jpg' alt='Flocking AI buttons' style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">There were 104 different postcards, they were in no particular order and even if they were, people wouldn’t have returned them to any order. This turned out to be a good thing as people would start searching for the one that they wanted and see a bunch of other ones that they wanted along the way. People ended up buying more quantity because of it.
+<img src='/public/uploads/2022/flockingai-buttons.webp' alt='Flocking AI buttons' style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">There were 104 different postcards, they were in no particular order and even if they were, people wouldn’t have returned them to any order. This turned out to be a good thing as people would start searching for the one that they wanted and see a bunch of other ones that they wanted along the way. People ended up buying more quantity because of it.
 
 The lighting in MakerLabs’s gallery was unfortunately dim because the other person that was using the gallery wall next to me turned off the lights to show their lamps better. Compromise. It made photos of the whole gallery wall harder to do. This produced worse photos in social media from random people.
 
@@ -97,17 +97,17 @@ It also threw me when someone interrupted me during the pitch with a question. I
 
 Prices were
 
-- Buttons: 1 for $2, 3 for $5 
+- Buttons: 1 for $2, 3 for $5
 - Postcards: 1 for $3, 5 for $10, Full Set of 101 for $175
 - Prints: 6”x6” for $10
 
 I sold 65 buttons, 197 postcards, 41 prints over 4 days.
 
-|Amount|Type|
-|---|---|
-$218 | Cash
-$54 | Etransfers (10)
-$410 | Prints ($10*41)
+| Amount | Type |
+| --- | --- |
+| $218 | Cash |
+| $54 | Etransfers (10) |
+| $410 | Prints ($10*41) |
 
 Sub total income: $682
 
@@ -125,17 +125,17 @@ I ended up giving away a bunch of postcards to people who wanted to buy things b
 
 ## Cost
 
-|Price|Item|
-|---|---|
-$76 | 6x6 Prints for gallery wall (115 prints)
-$113 | 4x6 Postcards ( 357 postcards)
-$35 | 6x6 prints for people (50 prints)
-$5 | Buttons printed paper (10 sheets)
-$20 | Buttons consumables (100 buttons)
-$194 | [Eastside Culture Crawl](https://culturecrawl.ca/) Artist Registration
-$12 | [Makerlabs](https://www.makerlabs.com/) Eastside Culture Crawl group costs
-$120 | [MidJourney](https://www.midjourney.com/) subscription $40*3 months
-$15 | FOAMULAR C-200 XPS Rigid Foam Insulation Board; 1/2-inch x 24-inch x 96-inch R-2.5 Butt Edge
-$15 | Scotch Outdoor Carpet Tape, CT3010, black, 1.38 in x 13.33 yd (34.9 mm x 12.1 m)
+| Price | Item |
+| --- | --- |
+| $76 | 6x6 Prints for gallery wall (115 prints) |
+| $113 | 4x6 Postcards ( 357 postcards) |
+| $35 | 6x6 prints for people (50 prints) |
+| $5 | Buttons printed paper (10 sheets) |
+| $20 | Buttons consumables (100 buttons) |
+| $194 | [Eastside Culture Crawl](https://culturecrawl.ca/) Artist Registration |
+| $12 | [Makerlabs](https://www.makerlabs.com/) Eastside Culture Crawl group costs |
+| $120 | [MidJourney](https://www.midjourney.com/) subscription $40*3 months |
+| $15 | FOAMULAR C-200 XPS Rigid Foam Insulation Board; 1/2-inch x 24-inch x 96-inch R-2.5 Butt Edge |
+| $15 | Scotch Outdoor Carpet Tape, CT3010, black, 1.38 in x 13.33 yd (34.9 mm x 12.1 m) |
 
 Sub total costs: $605

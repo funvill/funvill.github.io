@@ -9,9 +9,10 @@ tags:
   - game-idea
 excerpt: "A daily game idea written to a group-chosen theme, collected as a list of 100 pitches."
 header:
-  teaser: /uploads/2026/smallwords.png
+  teaser: /uploads/2026/smallwords.webp
 toc: false
 ---
+<!-- markdownlint-disable-file MD029 -- numbered steps continue across images on purpose -->
 
 Daily ideas based on a theme chosen by the group.
 
@@ -29,7 +30,9 @@ Some of these ideas are just throw away ideas to satisfy the theme
 8. [New Job for a Kill bot - Story (Theme: Overqualified)](/game-idea-8-new-job-for-a-kill-bot-theme-overqualified) - A fish out of water story: a 10,000 year old AI war machine looks for a new job in a post-scarcity universe
 9. [Monster Guess Who - Field Guide Game (Theme: Urban Legends)](/game-idea-9-monster-guess-who-theme-urban-legends) - 'Guess who' of monsters
 10. ⭐ [Thing explain guess - Web game (Theme: The Fablebound Five)](/game-idea-10-thing-explain-guess-theme-the-fablebound-five) - Can you describe complexity with simple words?
-   - [Demo](/games/smallwords)
+
+- [Demo](/games/smallwords)
+
 11. [DNA Monster Hunter (Theme: Contemporary Epic Fantasy)](/game-idea-11-dna-monster-hunter-theme-contemporary-epic-fantasy) - Hunt monsters, take their genes, make new monsters, repeat
 12. [Tiny machines (Theme: Small, Micro, Minuscule, Teeny, Tiny, Itty-bitty, Infinitesimal)](/game-idea-12-tiny-machines-theme-small) - Tiny racing machines, in an oversized world
 13. [Jazzy vibes (Theme: Jack Box Games #1)](/game-idea-13-jazzy-vibes-theme-jack-box-games) - Vibe out with your fiends

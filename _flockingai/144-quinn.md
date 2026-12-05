@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/144-quinn.png
+  teaser    : /public/uploads/flockingai/144-quinn.webp
 prompt: manga, full color, a bird that dislikes worms
 midjourney: https://www.midjourney.com/app/jobs/bf91f277-6b9f-47bd-a268-63bcb91d055b
 instagram: https://www.instagram.com/p/CnR3Stjv4xe/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0NWhhjW3Dch97UMYiSxNALmrFV8SbtnDkdXDgwiUkPh54es6QWtCjgWdKUrfLP1yNl
 gallery: 
-  - /public/uploads/flockingai/144-quinn.png
+  - /public/uploads/flockingai/144-quinn.webp
 ---
 
 The Teal-headed Trouncer is a strange and mysterious bird native to the enchanted forests of the mythical land of Eldrida. These birds are known for their love of all things sweet and sugary, with their favorite food being rainbow-colored cotton candy. In fact, their mating rituals revolve around gift-giving and courtship through elaborate feasts of sweet treats.

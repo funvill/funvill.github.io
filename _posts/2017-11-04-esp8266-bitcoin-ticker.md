@@ -12,7 +12,7 @@ excerpt: "A Wemos D1 and OLED shield that polls the Coindesk API every five minu
 ---
 # A simple bitcoin price ticker
 
-Requests the current current price of Bitcoin in your local currency via [Coindesk.com](https://coindesk.com/) API. The display is updated with the current price on the top line, and the profit you have made on the bottom line. The price is updated once every 5 mins. 
+Requests the current current price of Bitcoin in your local currency via [Coindesk.com](https://coindesk.com/) API. The display is updated with the current price on the top line, and the profit you have made on the bottom line. The price is updated once every 5 mins.
 
 ## Hardware
 
@@ -21,4 +21,4 @@ Requests the current current price of Bitcoin in your local currency via [Coinde
 
 Software can be downloaded from my github [https://github.com/funvill/esp8266BitCoinTracker](https://github.com/funvill/esp8266BitCoinTracker)
 
-<img src="/public/uploads/bitcointracker.jpg" alt="ESP8266 Bitcoin tracker"/>
+<img src="/public/uploads/bitcointracker.webp" alt="ESP8266 Bitcoin tracker"/>

@@ -10,7 +10,7 @@ tags:
   - canada
 excerpt: "The free Yaletown Flamin' Hot Classic Car Show runs Saturday July 29, 2006 with vintage cars and live entertainment."
 ---
-<img src="/public/uploads/2006/07/cars-dock.jpg" id="image26" alt="cars-dock.jpg" align="right" />
+<img src="/public/uploads/2006/07/cars-dock.webp" id="image26" alt="cars-dock.jpg" align="right" />
 Heineken presents the Yaletown 06 Flamin' Hot Classic Car Show and Summer Celebration, now revved up for its sixth year. This free event features one of the best boutique vintage car shows found anywhere, plus live entertainment and things to do for everyone in the family.
 
 <strong>Who:</strong> <a href="http://www.heineken.com/">Heineken </a>

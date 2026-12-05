@@ -13,9 +13,9 @@ Twenty-One Aces is a dice drinking game.
 
 <strong>What you Need to Play</strong>
 <ul>
-	<li>5 dice</li>
-	<li>2 or more players</li>
-	<li>A few different types of liquor (you can play with one but its not as fun)</li>
+    <li>5 dice</li>
+    <li>2 or more players</li>
+    <li>A few different types of liquor (you can play with one but its not as fun)</li>
 </ul>
 <strong>How to Play the Game</strong>
 Each player takes a turn rolling five dice.

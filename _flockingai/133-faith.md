@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/133-faith.png
+  teaser    : /public/uploads/flockingai/133-faith.webp
 prompt: new years party, at time square, cute, beautiful, quaint, adorable, rainbow rufous BIRD, having a party on new years. manga
 midjourney: https://www.midjourney.com/app/jobs/e5992190-79b5-4c31-88ae-685548dc11e3
 instagram: https://www.instagram.com/p/Cm1ikMTvA3p/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid035N1nmvUVKgztvXRiJ6PNSdJLAqnzGzxvLdntcP4TGQv7vBrh6yx1FeJC4EWduYgwl
 gallery: 
-  - /public/uploads/flockingai/133-faith.png
+  - /public/uploads/flockingai/133-faith.webp
 ---
 
 Introducing the Party Rufous, the most festive and wild bird you'll ever meet! With its bright orange and red feathers, this tiny avian is known for its love of celebration and decoration. It can often be found in the tropical rainforests of South America, hanging out in the branches of tall trees and putting on elaborate feather displays for the holiday season.

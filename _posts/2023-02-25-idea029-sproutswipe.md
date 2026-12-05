@@ -52,8 +52,8 @@ A plant recommendation engine. Really play up the dating app functionality for p
 
 ## Prior art
 
-- [Plantsome plant finder](https://plantsome.ca/pages/plantfinder) - A wizard like Q/A system to find the plant that works best for you. 
-- [Plant Life Balance app](https://mashable.com/article/plant-life-balance-app-ar) - Augmented reality but without the sensors or Q/A system to find out if the plant would actually be happy there. 
+- [Plantsome plant finder](https://plantsome.ca/pages/plantfinder) - A wizard like Q/A system to find the plant that works best for you.
+- [Plant Life Balance app](https://mashable.com/article/plant-life-balance-app-ar) - Augmented reality but without the sensors or Q/A system to find out if the plant would actually be happy there.
 - [Inaturalist Seek](https://www.inaturalist.org/pages/seek_app) - Machine learning for plant ID detection. It can be used to find plants that you like the look of and find their house plant equivalent. It has a huge database of stats about each plant and what it likes. There data is open and can be used to feed this app.
 
 ## Market

@@ -1,3 +1,6 @@
 ---
-return Astro.redirect('/about', 302);
+// The home page and /about show the same page. Both name "/" as the
+// canonical address, so search engines index the home page.
+import AboutPage from '../components/AboutPage.astro';
 ---
+<AboutPage />

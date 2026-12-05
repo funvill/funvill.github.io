@@ -22,7 +22,7 @@ Most bathroom, or kitchen back splash tiles are boring periodic tiling of square
 
 There are many other geometric shapes, and tiling patterns that are much more interesting. Some of them are easy to install but still visually interesting.
 
-<img src="/public/uploads/2023/truchet-tiles-quarter-circles.png" alt="truchet-tiles-quarter-circles" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/truchet-tiles-quarter-circles.webp" alt="truchet-tiles-quarter-circles" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 > [Truchet tiles](https://en.wikipedia.org/wiki/Truchet_tiles) are square tiles decorated with patterns that are not rotationally symmetric. When placed in a square tiling of the plane, they can form varied patterns, and the orientation of each tile can be used to visualize information associated with the tile's position within the tiling.
 
@@ -30,17 +30,17 @@ A common version of the [truchet tiles](https://en.wikipedia.org/wiki/Truchet_ti
 
 If you randomly place this tile on the wall it will create interesting patterns. It's a square tile and should be easy as the existing tiles to install but much more interesting and has a story behind it. I have made laser cut wood versions of this kind of tiling for art projects.
 
-<img src="/public/uploads/2023/truchet-tiles-quarter-circles_full.png" alt="truchet-tiles-quarter-circles_full" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/truchet-tiles-quarter-circles_full.webp" alt="truchet-tiles-quarter-circles_full" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 > [Aperiodic tiling](https://en.wikipedia.org/wiki/Aperiodic_tiling) - is a non-periodic tiling with the additional property that it does not contain arbitrarily large periodic regions or patches. The [Penrose tilings](https://en.wikipedia.org/wiki/Penrose_tiling) are a well-known example of aperiodic tilings.
 
-<img src="/public/uploads/2023/penrose_tiling_dart_kite.png" alt="Penrose_tiling_dart_kite" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A common example of [Aperiodic tiling](https://en.wikipedia.org/wiki/Aperiodic_tiling) is [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling). This can tile a plane (the wall) with a non repeating for an infinity distance. No matter how you place them on the wall you will not get a repeating pattern. Penrose tilings may have both [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry) and fivefold [rotational symmetry](https://en.wikipedia.org/wiki/Rotational_symmetry).
+<img src="/public/uploads/2023/penrose_tiling_dart_kite.webp" alt="Penrose_tiling_dart_kite" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A common example of [Aperiodic tiling](https://en.wikipedia.org/wiki/Aperiodic_tiling) is [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling). This can tile a plane (the wall) with a non repeating for an infinity distance. No matter how you place them on the wall you will not get a repeating pattern. Penrose tilings may have both [reflection symmetry](https://en.wikipedia.org/wiki/Reflection_symmetry) and fivefold [rotational symmetry](https://en.wikipedia.org/wiki/Rotational_symmetry).
 
 [The Infinite Pattern That Never Repeats](https://www.youtube.com/watch?v=48sCx-wBs34) by [Veritasium](https://www.veritasium.com/) is a great video that goes into detail about how amazing [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling) is.
 
 Consisting of a Kite and dart tiles it is more complex for installation on a bathroom wall but it's much more interesting with a great back story.
 
-<img src="/public/uploads/2023/penrose_tiling.png" alt="penrose_tiling" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/penrose_tiling.webp" alt="penrose_tiling" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 Examples of [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling) in the real world.
 
@@ -48,7 +48,7 @@ Examples of [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling) in th
 - [The foyer of the Mitchell Institute for Fundamental Physics and Astronomy](https://en.wikipedia.org/wiki/Penrose_tiling#/media/File:RogerPenroseTileTAMU2010.jpg) - Roger Penrose standing on a floor with a Penrose tiling
 - [Three mathematical bathroom floors](https://www.math.ucdavis.edu/~greg/floors.html)
 
-<img src="/public/uploads/2023/danzers-7-fold-original.png" alt="danzers-7-fold-original" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>There are many other examples of different tiling that would be more interesting than the normal tiles used for kitchen backsplash and bathroom tiling. Here are a few more examples
+<img src="/public/uploads/2023/danzers-7-fold-original.webp" alt="danzers-7-fold-original" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>There are many other examples of different tiling that would be more interesting than the normal tiles used for kitchen backsplash and bathroom tiling. Here are a few more examples
 
 - [Monnier Trapezium and Diamond](https://tilings.math.uni-bielefeld.de/substitution/monnier-trapezoid-diamond/) - uses a trapezium and a rhomb
 - [Ammann-Beenker](https://tilings.math.uni-bielefeld.de/substitution/ammann-beenker/) - Aperiodic tiles, 8 fold symmetry
@@ -56,9 +56,9 @@ Examples of [Penrose tiling](https://en.wikipedia.org/wiki/Penrose_tiling) in th
 - [Semi-detached House](https://tilings.math.uni-bielefeld.de/substitution/semi-detached-house/) - Weird and interesting.
 - [Wanderer (rotations)](https://tilings.math.uni-bielefeld.de/substitution/wanderer-rot/) - Simple square rotation.
 - [Quartic pinwheel](https://tilings.math.uni-bielefeld.de/substitution/quartic-pinwheel/) - Complex but interseting.
-- [More](https://tilings.math.uni-bielefeld.de/glossary/with-decoration/) - A whole bunch of other interesting tiling shapes
+- [More decorated tilings](https://tilings.math.uni-bielefeld.de/glossary/with-decoration/) - A whole bunch of other interesting tiling shapes
 
-Inspiration for this post came from this hackernews post [Mathematicians discover shape that can tile a wall and never repeat ](https://news.ycombinator.com/item?id=35273707)
+Inspiration for this post came from this hackernews post [Mathematicians discover shape that can tile a wall and never repeat](https://news.ycombinator.com/item?id=35273707)
 
 The idea is to create these ceramic tiles for bathroom and kitchen backsplashes.
 

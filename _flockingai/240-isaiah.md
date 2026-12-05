@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/240-isaiah.png
+  teaser    : /public/uploads/flockingai/240-isaiah.webp
 prompt: Goldfinch 1930s gangster in a pinstripe suit
 midjourney: https://www.midjourney.com/app/jobs/c23d7643-d6bf-4f0a-b90a-615b46f84cb9
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/240-isaiah.png
+  - /public/uploads/flockingai/240-isaiah.webp
 ---
 

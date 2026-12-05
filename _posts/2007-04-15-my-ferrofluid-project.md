@@ -19,7 +19,7 @@ So me and my artist friend decided to make our own. We choose to start small fir
 
 At first we tried to <a href="http://chemistry.about.com/od/demonstrationsexperiments/ss/liquidmagnet.htm">make our own Ferrofluid</a> but that didn't work out too well. It turned out to be more of a brown mud that sort reacted to magnets but it wasn't very impressive nothing like the videos that we had seen. After a few attempts at creating home made Ferrofluid we decided to buy some of the good stuff online. It was pretty expensive I think it was $230 CAN for a 1 liter bottle. I don't remember where we bought it from.
 
-<a href="/public/uploads/fluid_demo.jpg" rel="lightbox"><img src="/public/uploads/fluid_demo.jpg" alt="fluid_demo.jpg" title="fluid_demo.jpg" align="right" border="0" height="160" width="240" /></a>
+<a href="/public/uploads/fluid_demo.webp" rel="lightbox"><img src="/public/uploads/fluid_demo.webp" alt="fluid_demo.jpg" title="fluid_demo.jpg" align="right" border="0" height="160" width="240" /></a>
 
 The stuff is messy very messy, it stained my skin for a good week and imposable to get out of anything fabric.
 
@@ -37,7 +37,7 @@ Any suggestions would be welcome.
 
 <strong>Materials list</strong>
 <ul>
-	<li>Ferrofluid 1 liter $230</li>
-	<li>Holding electric magnet 500 lb  $170</li>
-	<li>Set of 30 different sized rare earth (Neodymium-Iron-Boron)  magnet $50</li>
+    <li>Ferrofluid 1 liter $230</li>
+    <li>Holding electric magnet 500 lb  $170</li>
+    <li>Set of 30 different sized rare earth (Neodymium-Iron-Boron)  magnet $50</li>
 </ul>

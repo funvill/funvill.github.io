@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/130-charlotte.png
+  teaser    : /public/uploads/flockingai/130-charlotte.webp
 prompt: quantam level bird, manga, full color, xmas
 midjourney: https://www.midjourney.com/app/jobs/094e465b-f2c3-41fe-9985-a0d5ebe08af7
 instagram: https://www.instagram.com/p/Cmt0LFTB_8H/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0XN6gs1Qe3Tper54CnjBMGreFbrcnfCPnfXXviHK95ciYAuMPsxwX9f9MRK7qAVnxl
 gallery: 
-  - /public/uploads/flockingai/130-charlotte.png
+  - /public/uploads/flockingai/130-charlotte.webp
 ---
 
 The Cozy Sparrow is a unique species of bird found in temperate deciduous forests worldwide. This small, plump bird has an affinity for collecting fabric and yarn to line its nests. In the wild, it can often be found nestled amongst the branches of trees, its colorful plumage blending in with the surrounding foliage.

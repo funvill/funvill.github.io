@@ -1,7 +1,7 @@
 ---
 title: "RGB LED POV Globe - Software"
 date: 2011-05-16 21:07:00
-slug: rgb-led-pov-globe-%e2%80%93-software
+slug: rgb-led-pov-globe-software
 categories:
   - Projects
 tags:
@@ -13,7 +13,7 @@ tags:
   - maker-faire
 excerpt: "Software progress on the POV globe with a frame buffer class, bluetooth serial loading, and an ADXL345 accelerometer."
 ---
-<a href="/public/uploads/2011/05/IMG_3300.jpg"><img class="size-thumbnail wp-image-1481 alignright" title="IMG_3300" src="/public/uploads/2011/05/IMG_3300-150x150.jpg" alt="" width="150" height="150" /></a>I been travailing a lot the past few weeks making it hard to work on the mechanics of this project and with only 50 days left till <a href="http://makerfaire.ca/">Maker Faire</a> I am running short on time. Travailing doesn't prevent me from working on the software side of things though but it make it hard to test it. I have created this testing board to use while I finish the mechanics parts.
+<a href="/public/uploads/2011/05/IMG_3300.webp"><img class="size-thumbnail wp-image-1481 alignright" title="IMG_3300" src="/public/uploads/2011/05/IMG_3300-150x150.webp" alt="" width="150" height="150" /></a>I been travailing a lot the past few weeks making it hard to work on the mechanics of this project and with only 50 days left till <a href="http://makerfaire.ca/">Maker Faire</a> I am running short on time. Travailing doesn't prevent me from working on the software side of things though but it make it hard to test it. I have created this testing board to use while I finish the mechanics parts.
 
 I created a base class (<em>CFrameBase</em>) for the frame animation then inherited from it for the algorithmic generated animations (test patterns, etc...). I also created a frame buffer class that inherited from <em>CFrameBase </em>that is basically just a big memory block that you can load via the serial port.
 
@@ -29,12 +29,12 @@ This source code is still a work in progress but functionally its working.
 
 <strong>RGB LED POV Globe</strong>
 <ol>
-	<li><a href="/rgb-led-pov-globe-research/">RGB LED POV Globe - Research</a><strong>
+    <li><a href="/rgb-led-pov-globe-research/">RGB LED POV Globe - Research</a><strong>
 </strong></li>
-	<li><a href="/rgb-led-pov-globe-%E2%80%93-research-led/">RGB LED POV Globe - Research LED</a></li>
-	<li><a href="/rgb-led-pov-globe-parts-shopping/">RGB LED POV Globe</a><a href="/rgb-led-pov-globe-%E2%80%93-research-led/"> - Parts shopping</a></li>
-	<li><a href="http://http//www.abluestar.com/blog/rgb-led-pov-globe-%E2%80%93-research-other-peoples-projects">RGB LED POV Globe - Research other peoples projects.</a></li>
-	<li><a href="/rgb-led-pov-globe-%e2%80%93-software/">RGB LED POV Globe - Software</a></li>
+    <li><a href="/rgb-led-pov-globe-%E2%80%93-research-led/">RGB LED POV Globe - Research LED</a></li>
+    <li><a href="/rgb-led-pov-globe-parts-shopping/">RGB LED POV Globe</a><a href="/rgb-led-pov-globe-%E2%80%93-research-led/"> - Parts shopping</a></li>
+    <li><a href="/rgb-led-pov-globe-research-other-peoples-projects/">RGB LED POV Globe - Research other peoples projects.</a></li>
+    <li><a href="/rgb-led-pov-globe-software/">RGB LED POV Globe - Software</a></li>
 </ol>
 &nbsp;
 

@@ -18,7 +18,7 @@ Connect old style phones together in a point to point telephone network
 
 ## Description
 
-<img src='\public\uploads\2023\corded-phones.png' alt='the coolest 90s style phones in a tree house, treehouse, corded phones, wires, transpartent, 90s, neon' title='the coolest 90s style phones in a tree house, treehouse, corded phones, wires, transpartent, 90s, neon' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">A device that allows you to connect any two old style phones using RJ11 cables together. The phones can “call” each other, the bells in the phones will ring.
+<img src='\public\uploads\2023\corded-phones.webp' alt='the coolest 90s style phones in a tree house, treehouse, corded phones, wires, transpartent, 90s, neon' title='the coolest 90s style phones in a tree house, treehouse, corded phones, wires, transpartent, 90s, neon' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">A device that allows you to connect any two old style phones using RJ11 cables together. The phones can “call” each other, the bells in the phones will ring.
 
 RJ11 cables are cheap but harder to get these days, instead allowing for standard RJ45 (Ethernet) cables as well. Or any 3 wire cable.
 

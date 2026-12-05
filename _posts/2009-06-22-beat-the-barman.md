@@ -13,8 +13,8 @@ Beat the Barman is a Drinking game
 
 <strong>What you need to play</strong>
 <ul>
-	<li>A semi quiet bar with seats up next to the bar.</li>
-	<li>A bunch of money 200+ in bills</li>
+    <li>A semi quiet bar with seats up next to the bar.</li>
+    <li>A bunch of money 200+ in bills</li>
 </ul>
 <strong>How to play the game</strong>
 You order a shot and pay with a banknote that will require the barman to get you change. You must have your drink finished by the time he returns. Then order anther one. continue until the bar closes (you win), you get kicked out, you run out of money, you puke, the bar tender returns with your money before you are done your shot.

@@ -14,8 +14,8 @@ excerpt: "Intro to password security: long passwords, multi-factor auth, passwor
 <strong>Long passwords</strong>
 Longer passwords are better than random shorter passwords. The more entropy the more attempts a brute force attack will have to do to crack your password.
 <ul>
-	<li>Comic <a href="http://xkcd.com/936/">http://xkcd.com/936/</a></li>
-	<li>Password brute force attack <a href="https://www.grc.com/haystack.htm">https://www.grc.com/haystack.htm</a></li>
+    <li>Comic <a href="http://xkcd.com/936/">http://xkcd.com/936/</a></li>
+    <li>Password brute force attack <a href="https://www.grc.com/haystack.htm">https://www.grc.com/haystack.htm</a></li>
 </ul>
 Some websites limit the size of your password (such as banks). This is bad because either they are storing your password as plain text or they are using outdated password rules.
 
@@ -39,8 +39,8 @@ This is not secure and if possible you shouldn&quot;t do this but it is easy.
 
 Take something about the website that is constant, like the domain name. Alter the constant, and add some salt to it. This will give you a random password for every web site but if the bad guy get a hold of your password they may be able to figure out your password scheme and use it to log in to other sites.
 <ul>
-	<li>You could take the first three letters of the domain of the website and add the last three letters of the domain then increment all the letters by one, then add 123 to the end.</li>
-	<li>Take the domain of the website add a constant word to the end and hashing it with some salt.</li>
+    <li>You could take the first three letters of the domain of the website and add the last three letters of the domain then increment all the letters by one, then add 123 to the end.</li>
+    <li>Take the domain of the website add a constant word to the end and hashing it with some salt.</li>
 </ul>
 <strong>Password databases</strong> (much more secure, pretty easy, use this one)
 This is the best way of storing your passwords. Basically its a database of all your passwords encrypted under one master password. You can generate a different random password for each and every site you visit and you don&quot;t have to remember them.
@@ -49,7 +49,7 @@ I use Last pass (<a href="https://lastpass.com/">https://lastpass.com/</a>) as m
 
 Other password interesting information on passwords.
 <ul>
-	<li>A MD5 password lookup table <a href="http://www.tobtu.com/leaderborder.php">http://www.tobtu.com/leaderborder.php</a></li>
-	<li>A MD5 encoder <a href="http://www.miraclesalad.com/webtools/md5.php">http://www.miraclesalad.com/webtools/md5.php</a></li>
+    <li>A MD5 password lookup table <a href="http://www.tobtu.com/leaderborder.php">http://www.tobtu.com/leaderborder.php</a></li>
+    <li>A MD5 encoder <a href="http://www.miraclesalad.com/webtools/md5.php">http://www.miraclesalad.com/webtools/md5.php</a></li>
 </ul>
 Password brute force attack <a href="https://www.grc.com/haystack.htm">https://www.grc.com/haystack.htm</a>

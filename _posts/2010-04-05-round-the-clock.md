@@ -13,7 +13,7 @@ Round the Clock is a dice game.
 
 <strong>What you need to play this game</strong>
 <ul>
-	<li>2 dice</li>
+    <li>2 dice</li>
 </ul>
 <strong>Object of the game</strong>
 To be the first person to reach 12 o'clock

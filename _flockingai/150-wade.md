@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/150-wade.png
+  teaser    : /public/uploads/flockingai/150-wade.webp
 prompt: Magical Realism bird
 midjourney: https://www.midjourney.com/app/jobs/24cd8fe3-a81e-40f5-a4ed-5e6ed7c9c8a7
 instagram: https://www.instagram.com/p/CnhUD8LPZRV/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid027QWSb3G82yPBZZ6jXeFHiGUNk2VJdGrXZYkvr9EkHpnDRqyqAKx3Wcjxxp2Ar4Jpl
 gallery: 
-  - /public/uploads/flockingai/150-wade.png
+  - /public/uploads/flockingai/150-wade.webp
 ---
 
 The Ghostly Glimmer is a magical bird found in the fantasy land of Eldrida, where it roams the misty forests and shimmering meadows. This bird is known for its transparent body and glowing, ethereal appearance, which gives it the ability to fade in and out of sight and blend seamlessly into its surroundings.

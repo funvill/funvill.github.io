@@ -14,7 +14,7 @@ tags:
   - vancouver
 excerpt: "A two-month treasure hunt in Burnaby, BC where players scan QR code posters of local animals hidden around the city."
 header:
-  teaser: /uploads/2025/medallion-hunt-header.png
+  teaser: /uploads/2025/medallion-hunt-header.webp
 toc: false
 ---
 
@@ -145,7 +145,7 @@ To keep the story cohesive, every five chapters included a **main storyline even
 
 ## Technical Details
 
-<a href='/public/uploads/2025/medallion-hunt-webpage-screenshot.png'><img style="float: center; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/medallion-hunt-webpage-screenshot.png" alt="Website screenshot"></a>
+<a href='/public/uploads/2025/medallion-hunt-webpage-screenshot.webp'><img style="float: center; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/medallion-hunt-webpage-screenshot.webp" alt="Website screenshot"></a>
 
 I wanted the project to be free to host and permanently accessible, so everything was done **client-side** using JavaScript and precompiled data.  
 The goal was to make the experience self-contained — an artifact that would live on even after the physical posters were gone.
@@ -177,7 +177,7 @@ Each QR code contained a unique URL with an 8-character alphanumeric slug — sm
 
 The posters were printed in full color and laminated for outdoor use.
 
-<a href='/public/uploads/2025/Bighorn_Sheep.png'><img style="float: center; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/Bighorn_Sheep.png" alt="Bighorn_Sheep poster"></a>
+<a href='/public/uploads/2025/Bighorn_Sheep.webp'><img style="float: center; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2025/Bighorn_Sheep.webp" alt="Bighorn_Sheep poster"></a>
 
 ## Stats
 

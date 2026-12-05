@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/135-harper.png
+  teaser    : /public/uploads/flockingai/135-harper.webp
 prompt: BIRD, a void in space-time, sparrowhawk, black, red, blue, green, yellow, drippy, strange, abstract surrealism
 midjourney: https://www.midjourney.com/app/jobs/77493a92-4705-4aa8-918f-0ebd2f8d9c2c
 instagram: https://www.instagram.com/p/Cm6sJCSJ--X/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid06j5tJLLkAaaSMa9w9HKEvMzCegbM6iqvqqXzcrMteoRza2iFpPe3J1Szn2W97LYml
 gallery: 
-  - /public/uploads/flockingai/135-harper.png
+  - /public/uploads/flockingai/135-harper.webp
 ---
 
 The Void Sparrowhawk is an unusual and mysterious bird that is native to the voids of space and time. These birds have shimmering black feathers and a bold red crest, which makes them stand out in their dark and otherworldly habitat. The Void Sparrowhawk is a picky eater and has a particular fondness for exotic fruit that can only be found in the most remote and uncharted corners of the universe. In addition to their native habitat in the voids of space, these birds are also known to inhabit the more mundane realms of Earth, appearing in the dreams of humans who have strayed too far from reality.

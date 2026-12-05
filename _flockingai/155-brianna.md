@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/155-brianna.png
+  teaser    : /public/uploads/flockingai/155-brianna.webp
 prompt: BIRD, a frogmouth, local park, abstract, vector, abstract, ultramodern, simple, random, natural shapes, organic, 2024, futuristic, mid-century, vintage palette
 midjourney: https://www.midjourney.com/app/jobs/f5b11b66-647f-4434-87a5-b52b45b37124
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/155-brianna.png
+  - /public/uploads/flockingai/155-brianna.webp
 ---
 
 The Mid-century Mosaic bird is native to the lush and vibrant forests of South America. It has a varied diet, with a particular fondness for fresh fruit and nuts. In fact, its favorite food is a crisp and juicy apple, which it savors with great gusto.

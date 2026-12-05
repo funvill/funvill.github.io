@@ -14,7 +14,7 @@ tags:
   - ideas
 excerpt: "A family of LED polyhedron lamps, each face its own welded PCB panel"
 header:
-  teaser: /uploads/2024/rhombic-dodecahedron-front.png
+  teaser: /uploads/2024/rhombic-dodecahedron-front.webp
 toc: false
 ---
 > A 3D shape built out of PCBs instead of paper.
@@ -27,8 +27,8 @@ So far there are three shapes in the family.
 
 ## Rhombic Dodecahedron
 
-<a href='/public/uploads/2024/rhombic-dodecahedron-front.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/rhombic-dodecahedron-front.png" alt="Rhombic Dodecahedron PCB, front"></a>
-<a href='/public/uploads/2024/rhombic-dodecahedron-back.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/rhombic-dodecahedron-back.png" alt="Rhombic Dodecahedron PCB, back"></a>
+<a href='/public/uploads/2024/rhombic-dodecahedron-front.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/rhombic-dodecahedron-front.webp" alt="Rhombic Dodecahedron PCB, front"></a>
+<a href='/public/uploads/2024/rhombic-dodecahedron-back.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/rhombic-dodecahedron-back.webp" alt="Rhombic Dodecahedron PCB, back"></a>
 
 <div style="clear: both;"></div>
 
@@ -36,8 +36,8 @@ A [rhombic dodecahedron](https://en.wikipedia.org/wiki/Rhombic_dodecahedron) is 
 
 ## Tetragonal Trapezohedron
 
-<a href='/public/uploads/2024/tetragonal-trapezohedron-pcb-front.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/tetragonal-trapezohedron-pcb-front.png" alt="Tetragonal Trapezohedron PCB, front"></a>
-<a href='/public/uploads/2024/tetragonal-trapezohedron-pcb-back.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/tetragonal-trapezohedron-pcb-back.png" alt="Tetragonal Trapezohedron PCB, back"></a>
+<a href='/public/uploads/2024/tetragonal-trapezohedron-pcb-front.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/tetragonal-trapezohedron-pcb-front.webp" alt="Tetragonal Trapezohedron PCB, front"></a>
+<a href='/public/uploads/2024/tetragonal-trapezohedron-pcb-back.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/tetragonal-trapezohedron-pcb-back.webp" alt="Tetragonal Trapezohedron PCB, back"></a>
 
 <div style="clear: both;"></div>
 
@@ -45,8 +45,8 @@ A [tetragonal trapezohedron](https://en.wikipedia.org/wiki/Tetragonal_trapezohed
 
 ## Dodecahedron
 
-<a href='/public/uploads/2024/2024-march-30-front.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/2024-march-30-front.png" alt="Dodecahedron pentagon PCB, front"></a>
-<a href='/public/uploads/2024/2024-march-30-back.png'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/2024-march-30-back.png" alt="Dodecahedron pentagon PCB, back"></a>
+<a href='/public/uploads/2024/2024-march-30-front.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/2024-march-30-front.webp" alt="Dodecahedron pentagon PCB, front"></a>
+<a href='/public/uploads/2024/2024-march-30-back.webp'><img style="float: left; margin: 10px; max-width: 340px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/2024-march-30-back.webp" alt="Dodecahedron pentagon PCB, back"></a>
 
 <div style="clear: both;"></div>
 

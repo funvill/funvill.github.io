@@ -45,17 +45,17 @@ It's about 200 mm high and 120 mm wide. About the size of a small eggplant. It f
 
 The first [Dodecahedron](https://blog.abluestar.com/dodecahedron-pcb-retrospective/) was a was about 30% larger and doesn’t fit in your hands. I am glad that I shrunk the size down.
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-good-size.png' alt='tetragonal-trapezohedron in hands' title='tetragonal-trapezohedron in hands' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\tetragonal-trapezohedron-good-size.webp' alt='tetragonal-trapezohedron in hands' title='tetragonal-trapezohedron in hands' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ### Smaller and more LEDs
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-small-leds.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>On the first [dodecahedron](https://blog.abluestar.com/dodecahedron-pcb-retrospective/) I only had 10x 5mm LEDs on each face. It worked but the resolution only allows me to make atmospheric colors without any patterns.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-small-leds.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>On the first [dodecahedron](https://blog.abluestar.com/dodecahedron-pcb-retrospective/) I only had 10x 5mm LEDs on each face. It worked but the resolution only allows me to make atmospheric colors without any patterns.
 
 On this project I used much smaller 1.5mm LEDs [XL-1615RGBC-WS2812B](https://www.lcsc.com/product-detail/Light-Emitting-Diodes-LED_XINGLIGHT-XL-1615RGBC-WS2812B_C5349954.html) and tightly packed 101 LEDs per panel. 808 LEDs across the whole project. The tightly packed LEDs allow for much more complex patterns. It looks impressive with this many LEDs on it.
 
 ### LED Layout
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-layout.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>I used a grind to lay out the LEDs. This made each panel symmetrical and ended up being visually appealing.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-layout.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>I used a grind to lay out the LEDs. This made each panel symmetrical and ended up being visually appealing.
 
 I was considering putting the LEDs in concentric circles or in a curve to add some complexity to the design but ended up going with the grid for simplicity. I am glad that I did.
 
@@ -75,7 +75,7 @@ A full white LED test consumed ```~10 Watts (2,148 mA * 5v)```
 
 Under actual test of normal patterns it uses closer to 3 Watts (481mA * 5v). Well within the range of a normal USB-C power bank.
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-power.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\tetragonal-trapezohedron-power.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ### White PCB
 
@@ -95,7 +95,7 @@ I am hoping to figure out all the issues with this process in the less expensive
 
 ### Ground planes for the edge pads
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-edge.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>In the previous version I added corner connectors that I used to weld the panels together. This worked well and added enough strength to the shape to keep it together.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-edge.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>In the previous version I added corner connectors that I used to weld the panels together. This worked well and added enough strength to the shape to keep it together.
 
 In this version I created a 2mm edge plate that wrapped the whole panel. The idea was that I could weld the panels together along the entire edge making them look more visually appealing than just the corners.
 
@@ -129,7 +129,7 @@ For example:
 
 The height in Fusion360 and Inkscape is both 85.065mm as expected. While the height is 52.618mm in Inkscape and 52.573mm in fusion. A difference of 0.045mm.
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-mesurements.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\tetragonal-trapezohedron-mesurements.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 This isn’t an issue when mechanically fitting them together as the variants don’t add up enough to cause problems.
 
@@ -137,7 +137,7 @@ The issue comes into play when using the Fusion360 dimensions to design a 3D pri
 
 I redesigned the panels twice thinking my math was wrong, only to come to the same resulting models. I was feeling a lot of insecurities as this isn’t hard math, and yet I kept getting it wrong.
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-fishingline.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Once I measured the physical panel using calipers and found that I was out by 1-2mm. I went through the process again and found out where the error came in. Fusion360 to Inkscape conversion.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-fishingline.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Once I measured the physical panel using calipers and found that I was out by 1-2mm. I went through the process again and found out where the error came in. Fusion360 to Inkscape conversion.
 
 Instead of redesigning the internal skeleton for the third time, I just tied the panels together using the mounting holes and some transparent fishing line.
 
@@ -148,7 +148,7 @@ Instead of redesigning the internal skeleton for the third time, I just tied the
 
 ### Mechanical welding the edge pull traces near the edge
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-ripped-traces.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>After trying to weld the edges of the panels together and getting cold solder joins. I left the existing cold solder joins on the edges and tied the panels together using transparent fishing line.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-ripped-traces.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>After trying to weld the edges of the panels together and getting cold solder joins. I left the existing cold solder joins on the edges and tied the panels together using transparent fishing line.
 
 While showing the project off at [HackADay](https://hackaday.com/)’s [SuperCon](https://hackaday.io/superconference/) 8, I dropped and squished the panels. Half of the project’s panels stopped working.
 
@@ -197,7 +197,7 @@ This turned out to not be too much of a problem as I couldn’t put the micro-co
 
 ### Power and data wiring and mounting options
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-wiring.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Since the micro-controller had to be removed from within the object, and the battery wasn’t going to be able to power the LEDs. I needed to run wires from within the object to the outside.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-wiring.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Since the micro-controller had to be removed from within the object, and the battery wasn’t going to be able to power the LEDs. I needed to run wires from within the object to the outside.
 
 I had to snake the data and power calves out of one of the sets of mounting holes. This physically worked well as it also gave me a place to hang the object from.
 
@@ -205,7 +205,7 @@ The issue is that it looks appealing. I need to spend more time thinking about h
 
 ### Throughhole
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-holes.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The [Seeed Studio Xiao ESP32-S3](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html) micro-controller has castellated edge connectors that allow for the micro controller to be SMD welded to the panels.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-holes.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The [Seeed Studio Xiao ESP32-S3](https://www.seeedstudio.com/XIAO-ESP32S3-p-5627.html) micro-controller has castellated edge connectors that allow for the micro controller to be SMD welded to the panels.
 
 When I created the footprint for the Seeed Studio Xiao board, I added both thought holes and SMD pads just in case I needed to attach some wires to other pins.
 
@@ -219,7 +219,7 @@ In the next version, I won’t be placing the micro-controller inside and won’
 
 ### Tiny pads for welding
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-tiny-pads.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Each panel has a set of power and data pins. I use these pins to connect each panel to each other using some flexible wire.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-tiny-pads.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>Each panel has a set of power and data pins. I use these pins to connect each panel to each other using some flexible wire.
 
 I had the same problem that I had with the [Dodecahedron](https://blog.abluestar.com/dodecahedron-pcb-retrospective/) where the default pads in KiCad for welding are too small. This makes it difficult to solder the connection wires.
 
@@ -232,7 +232,7 @@ I wanted to keep the connection in a standard 2.54mm spacing 01x03 connector. I 
 
 ### Two missing LEDs
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-missing-led.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>When laying out the LEDs on the panels, I tried to maximize the amount of LEDs that I placed without getting too close to the edge. For the most part it worked well but there was one place that I removed two LEDs that should be there.
+<img src='\public\uploads\2024\tetragonal-trapezohedron-missing-led.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>When laying out the LEDs on the panels, I tried to maximize the amount of LEDs that I placed without getting too close to the edge. For the most part it worked well but there was one place that I removed two LEDs that should be there.
 
 I doubt most people would notice but I do.
 
@@ -250,4 +250,4 @@ For the next shape I am considering one of the following shapes.
 
 [Pentagrammatic dipyramid](https://mathworld.wolfram.com/PentagrammicDipyramid.html) - 20 panels and visually appealing but the math is harder.
 
-<img src='\public\uploads\2024\tetragonal-trapezohedron-fhombic-triacontahedron.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'><img src='\public\uploads\2024\tetragonal-trapezohedron-pentagrammatic-dipyramid.png' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\tetragonal-trapezohedron-fhombic-triacontahedron.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'><img src='\public\uploads\2024\tetragonal-trapezohedron-pentagrammatic-dipyramid.webp' alt='tetragonal-trapezohedron' title='tetragonal-trapezohedron' style='border: 1px solid black; margin: 5px; padding: 5px;'>

@@ -15,4 +15,3 @@ excerpt: "The title panel for the Pocket Universe dome so people know what the p
 <script async defer src="//platform.instagram.com/en_US/embeds.js"></script>
 
 This is the title panel for the pocket universe dome project. The last time I brought our the dome for fund raising event, no one knew what my project was called and people stumbled on donating to it. A title is important
-

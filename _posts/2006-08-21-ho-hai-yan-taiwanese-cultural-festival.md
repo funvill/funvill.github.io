@@ -10,7 +10,7 @@ tags:
   - canada
 excerpt: "The Ho-Hai-Yan Taiwanese Cultural Festival runs September 2 to 4 at Plaza of Nations with dragon boat races, a cooking contest, and food fairs."
 ---
-<a href="/public/uploads/2006/tcf2006.jpg" rel="lightbox"><img src="/public/uploads/2006/tcf2006.jpg" alt="tcf2006.jpg" title="tcf2006.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="65" width="200" /></a>
+<a href="/public/uploads/2006/tcf2006.webp" rel="lightbox"><img src="/public/uploads/2006/tcf2006.webp" alt="tcf2006.jpg" title="tcf2006.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="65" width="200" /></a>
 
 <strong>HO-HAI-YAN TAIWANESE CULTURAL FESTIVAL</strong>
 TAIWANESE CANADIAN CULTURAL SOCIETY

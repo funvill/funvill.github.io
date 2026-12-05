@@ -16,7 +16,7 @@ For more than two hundred years it has been a favorite game among the sailors of
 
 <strong>What You Need to Play</strong>
 <ul>
-	<li>A shut the box board or a sheet of paper with 9 numbers written on it.  See game board below.</li>
+    <li>A shut the box board or a sheet of paper with 9 numbers written on it.  See game board below.</li>
 </ul>
 <strong>Object of the game</strong>
 To be the last player still in the game with a score of less than 45.

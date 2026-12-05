@@ -25,7 +25,7 @@ A robotic marionettes that dances and makes generative art during a music festiv
 
 This idea is based on [Idea 58 - In a million parts](/idea058-a-quotable-book-in-a-million-parts/). Of splitting a written work into many parts and making transformative art from each part.
 
-<img src="/public/uploads/2023/japanese-calligraphy.png" alt="japanese-calligraphy" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Think of a [seismograph](https://en.wikipedia.org/wiki/Seismometer) for a music festival. A record of what happened at a specific time and place.
+<img src="/public/uploads/2023/japanese-calligraphy.webp" alt="japanese-calligraphy" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Think of a [seismograph](https://en.wikipedia.org/wiki/Seismometer) for a music festival. A record of what happened at a specific time and place.
 
 This is a robot that has a microphone to listen to the audio that it hears throughout a music festival. (Other sensors like vibration, weather, etc…). The robot then uses the audio as an input to generate a series of artworks. Each artwork is a frame of time at the Music festival, say 30-60 mins per section. A series of artworks will be generated over the whole festival. A 4 day festival has 96 parts.
 
@@ -33,7 +33,7 @@ These artworks are unique pieces that are specific to the time and place. I hope
 
 ### What this robot looks like
 
-<img src="/public/uploads/2023/marionettes.png" alt="marionettes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The top is two puppets hanging from wires like [Marionettes](https://en.wikipedia.org/wiki/Marionette). Their wires are controlled by a series of servos that give them motion based on what the microphone and other sensors collect. They rotate, and bounce up and down to look like they are dancing. Their feet are made of ink brushes with feeder tubes in them. When they are “up”, the ink drips out of the feeder tubes onto the ink brushes and drips onto the paper below. When they are “down” the ink brushes do strokes of ink onto the paper.
+<img src="/public/uploads/2023/marionettes.webp" alt="marionettes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The top is two puppets hanging from wires like [Marionettes](https://en.wikipedia.org/wiki/Marionette). Their wires are controlled by a series of servos that give them motion based on what the microphone and other sensors collect. They rotate, and bounce up and down to look like they are dancing. Their feet are made of ink brushes with feeder tubes in them. When they are “up”, the ink drips out of the feeder tubes onto the ink brushes and drips onto the paper below. When they are “down” the ink brushes do strokes of ink onto the paper.
 
 Over time the paper should have a series of sweeping ink brush strokes and ink droplets scattered across the paper. The swirls should look like dancing feet paths.
 
@@ -52,7 +52,7 @@ This could be used as installation art for the festival. Possible grants from th
 
 ## Prior art
 
-<img src="/public/uploads/2023/giant-marionettes.png" alt="giant-marionettes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>I've been to music festivals where there are acrylic or watercolor painters on the side of the dance floor doing their thing and selling the art work at the end of the event. Normally it is one pieces over the entire event.
+<img src="/public/uploads/2023/giant-marionettes.webp" alt="giant-marionettes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>I've been to music festivals where there are acrylic or watercolor painters on the side of the dance floor doing their thing and selling the art work at the end of the event. Normally it is one pieces over the entire event.
 
 - [Sun Yuan and Peng Yu: Can’t Help Myself](https://www.youtube.com/watch?v=ZS4Bpr2BgnE) - [Video] Of an industrial robot trying to sweep up the blood in a gallery. [Article](https://hannahroseprendergast.com/sun-yuan-peng-yu-cant-help-myself/)
 - [Giant Marionettes](http://www.royal-de-luxe.com/en/) - Street festival

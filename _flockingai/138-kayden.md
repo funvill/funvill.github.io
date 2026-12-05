@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/138-kayden.png
+  teaser    : /public/uploads/flockingai/138-kayden.webp
 prompt: BIRD, hyperrealistic dahlia opening a nuclear void, intense colors, flying lights, intricately stunning petals,
 midjourney: https://www.midjourney.com/app/jobs/2029df80-c3ca-4fec-8aa0-57d6eab94023
 instagram: https://www.instagram.com/p/CnCaikAhLYH/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid036bsi6WjJ2cuDyYv3Gm4pRRXyoLytthdCuQJ39MeKathTnQWJRFfqhZidFArNLosgl
 gallery: 
-  - /public/uploads/flockingai/138-kayden.png
+  - /public/uploads/flockingai/138-kayden.webp
 ---
 
 The Flameflower is a truly unique and extraordinary bird, known for its incredible beauty and magical abilities. These birds are native to the fantastical land of Aradia, where they thrive in the hot, glowing deserts and bring life to barren landscapes with their presence.

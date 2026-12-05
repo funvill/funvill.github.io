@@ -12,7 +12,7 @@ tags:
   - ideas
 excerpt: "A Magic 8 Ball with a tiny LLM living inside it, writing your fortune from scratch"
 header:
-  teaser: /uploads/2026/llm-magic-8-ball-diagnostics.jpg
+  teaser: /uploads/2026/llm-magic-8-ball-diagnostics.webp
 toc: false
 ---
 > Shake the ball. A neural network living inside a toy tells your fortune.
@@ -23,7 +23,7 @@ toc: false
 
 No cloud, no API keys. Every fortune is generated one token at a time, by a transformer small enough to fit inside a toy, trained on a desktop PC, then squeezed onto a ~$20 microcontroller.
 
-<a href='/public/uploads/2026/llm-magic-8-ball-diagnostics.jpg'><img style="max-width: 400px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/llm-magic-8-ball-diagnostics.jpg" alt="LLM Magic 8 Ball diagnostics screen, showing the on-device model self-test" title="The diagnostics screen, mid self-test, on the bench"></a>
+<a href='/public/uploads/2026/llm-magic-8-ball-diagnostics.webp'><img style="max-width: 400px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/llm-magic-8-ball-diagnostics.webp" alt="LLM Magic 8 Ball diagnostics screen, showing the on-device model self-test" title="The diagnostics screen, mid self-test, on the bench"></a>
 
 > *"Signs point to yes, the connection pool is down."* - the actual on-device model
 
@@ -35,7 +35,7 @@ At this size, coherence is the limit. It stays on the rails for a few words and 
 
 ## How it works
 
-```
+```text
    DESKTOP (one-time)                     INSIDE THE BALL
    ─────────────────                      ───────────────
    Claude (via Claude Code) writes        shake -> IMU wakes the nRF52840
@@ -62,7 +62,7 @@ The software stack works end-to-end on real hardware. The physical build is what
 ## Hardware
 
 | Part | ~Price |
-|---|---|
+| --- | --- |
 | [Seeed XIAO nRF52840 Sense Plus](https://www.seeedstudio.com/Seeed-Studio-XIAO-nRF52840-Sense-Plus-p-6360.html) (onboard IMU, LiPo charger) | ~$16 |
 | [Round Display for XIAO](https://www.seeedstudio.com/1-28-Round-Touch-Display-for-Seeed-Studio-XIAO-ESP32.html) (1.28" 240x240 GC9A01, touch) | ~$18 |
 | Mattel Magic 8 Ball + a 3.7 V LiPo (JST 1.25) | ~$23 |

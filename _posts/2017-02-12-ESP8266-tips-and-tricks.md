@@ -21,7 +21,7 @@ This is a list of tips and tricks for the [ESP8266](https://en.wikipedia.org/wik
 Where to look for help and support.
 
 - [ESP Community forums](http://www.esp8266.com/viewforum.php?f=25)
-- [Gitter for ESP8266](https://gitter.im/esp8266/Arduino) - A group chat for the ESP8266 and the Arduino library. 
+- [Gitter for ESP8266](https://gitter.im/esp8266/Arduino) - A group chat for the ESP8266 and the Arduino library.
 - [Stackoverflow](https://stackoverflow.com/questions/tagged/esp8266), and [electronics.stackexchange](https://electronics.stackexchange.com/questions/tagged/esp8266) are great for asking questions.
 
 ## Documtation
@@ -43,7 +43,7 @@ Where to look for help and support.
 - Under normal operation the ESP8266 chip consumes around 70mA at 3.3v with spikes of 300mA. These spikes are really anying while building a power supply. A 1000-2200uF cap and reduce these spikes. Source: [#47 Power Saving with ESP8266](https://www.youtube.com/watch?v=6SdyImetbp8).
 - The ESP.deepSleep() function doesn't work unless there is a delay of 100 after this command.
   
-  ~~~~
+  ~~~~text
   ESP.deepSleep(1000*10000*3, WAKE_RF_DEFAULT) ; 
   delay(100); 
   ~~~~

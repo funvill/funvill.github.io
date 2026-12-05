@@ -10,7 +10,7 @@ tags:
   - ideas
 excerpt: "Why the WordPress DoFollow plugin and its public user list make blogs an easy target for comment spammers."
 ---
-<img src="/public/uploads/2007/06/bzlogo.png" alt="bzlogo.png" align="right" />Back in the day, there was a major problem with people posting garbage comments on blogs or forms so they could get back links to there site. Every time they made a new post they would get anther back link and there ranking would rise.
+<img src="/public/uploads/2007/06/bzlogo.webp" alt="bzlogo.png" align="right" />Back in the day, there was a major problem with people posting garbage comments on blogs or forms so they could get back links to there site. Every time they made a new post they would get anther back link and there ranking would rise.
 
 Then google and yahoo introduced the nofollow link parameter that tells a search engine not to add rank to link in a comments section. Over night all the sites that have been posting garbage on blogs and forms dropped out of the ranking. The level of garbage comments dropped significantly but so did the lagitamit comments too. Since people where not getting any benefit from making a comment people stopped taking the time to leave them.
 

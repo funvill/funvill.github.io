@@ -20,7 +20,7 @@ A mesh network of birdhouses that chirp messages to each other using audio for t
 
 ## Description
 
-<img src='\public\uploads\2023\birdnet.png' alt='birdnet' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">A series of bird houses strapped to trees at a festival. Each birdhouse has a display for showing the previous messages it has received, and a keyboard for entering in new messages to send out on the network
+<img src='\public\uploads\2023\birdnet.webp' alt='birdnet' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">A series of bird houses strapped to trees at a festival. Each birdhouse has a display for showing the previous messages it has received, and a keyboard for entering in new messages to send out on the network
 
 Users can use these birdhouses to send messages between each of the birdhouses in a festival wide communication network.
 

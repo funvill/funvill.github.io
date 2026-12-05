@@ -20,7 +20,7 @@ At the end of the [Montréal Métro post](/montreal-metro-pcb/) I said Tokyo wou
 
 This one isn't done. The map is finished, the KiCad board is built from it, and the chain is routed. This week I moved the power off tracks and onto copper pours. There are still 38 connections that aren't connected, and I haven't ordered anything.
 
-<a href='/public/uploads/2026/tokyo-metro-pcb-map.png'><img style="max-width: 100%; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/tokyo-metro-pcb-map.png" alt="The Tokyo Metro PCB map, gold water on dark green with white lines and station labels"></a>
+<a href='/public/uploads/2026/tokyo-metro-pcb-map.webp'><img style="max-width: 100%; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/tokyo-metro-pcb-map.webp" alt="The Tokyo Metro PCB map, gold water on dark green with white lines and station labels"></a>
 
 ## What it is
 
@@ -50,7 +50,7 @@ Scope moved too. Phase 0 settled on 216 LEDs and a 400 × 289 mm board, and it e
 
 **The core.** Ōtemachi, Ginza, Tokyo, Kasumigaseki, Nihombashi. Montréal taught me the dense cluster decides the board, and it did again here. The first label pass put 55 labels on top of a route, white on white.
 
-<a href='/public/uploads/2026/tokyo-metro-pcb-core-labels.png'><img style="max-width: 100%; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/tokyo-metro-pcb-core-labels.png" alt="Before and after of the central Tokyo labels, 55 labels on a track reduced to 14"></a>
+<a href='/public/uploads/2026/tokyo-metro-pcb-core-labels.webp'><img style="max-width: 100%; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/tokyo-metro-pcb-core-labels.webp" alt="Before and after of the central Tokyo labels, 55 labels on a track reduced to 14"></a>
 
 The fix was giving each name a capsule that knocks the route out behind it, so a name can sit across a line and still be read. That got it to 14, and those are hand work in KiCad, frozen back into the data file so a rebuild doesn't eat them.
 

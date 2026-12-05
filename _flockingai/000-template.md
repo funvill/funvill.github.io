@@ -10,13 +10,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/000-NAME.png
+  teaser    : /public/uploads/flockingai/000-NAME.webp
 prompt: XXXXXXXXXX
 midjourney: https://www.midjourney.com/app/jobs/
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/000-NAME.png
+  - /public/uploads/flockingai/000-NAME.webp
 ---
 

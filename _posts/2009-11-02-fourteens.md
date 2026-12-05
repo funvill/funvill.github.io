@@ -16,7 +16,7 @@ This game is very similar to twenty-six.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>10 dice</li>
+    <li>10 dice</li>
 </ul>
 <strong>The object of the game</strong>
 To get as many points by rolling the point number on ten dice.

@@ -106,11 +106,11 @@ My music tastes are concentrating on a fewer and fewer artists and I am listing 
 
 These stats come from [Last.fm](https://www.last.fm/user/Funvill/).
 
-<img src='\public\uploads\2025\2025-top-tags.png' alt='2025-top-tags' title='2025-top-tags' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\2025-top-tags.webp' alt='2025-top-tags' title='2025-top-tags' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
-<img src='\public\uploads\2025\2025-music-by-decade.png' alt='2025-music-by-decade' title='2025-music-by-decade' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\2025-music-by-decade.webp' alt='2025-music-by-decade' title='2025-music-by-decade' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
-### Top Artist
+## Top Artist
 
 Top three places are the same as last year, [Janelle Monáe](https://en.wikipedia.org/wiki/Janelle_Mon%C3%A1e) drop down to 5th place and [Glass Animals](https://en.wikipedia.org/wiki/Glass_Animals) joined the list at 4th place. [Daft Punk](https://en.wikipedia.org/wiki/Daft_Punk) is more then 25% higher then anyone else on this list. I don't see them dropping out of first place anytime soon. This is because I listen to [Daft Punk](https://en.wikipedia.org/wiki/Daft_Punk) - Discovery on repeat while I am working for distraction free background music.
 
@@ -120,7 +120,7 @@ Top three places are the same as last year, [Janelle Monáe](https://en.wikipedi
 4. [Glass Animals](https://en.wikipedia.org/wiki/Glass_Animals)
 5. [Janelle Monáe](https://en.wikipedia.org/wiki/Janelle_Mon%C3%A1e)
 
-### Top Albums
+## Top Albums
 
 1. Discovery - [Daft Punk](https://en.wikipedia.org/wiki/Daft_Punk)
 2. Random Access Memories - [Daft Punk](https://en.wikipedia.org/wiki/Daft_Punk)
@@ -128,7 +128,7 @@ Top three places are the same as last year, [Janelle Monáe](https://en.wikipedi
 4. Dirty Computer - [Janelle Monáe](https://en.wikipedia.org/wiki/Janelle_Mon%C3%A1e)
 5. Mirrored - [Battles](https://en.wikipedia.org/wiki/Battles_(band))
 
-### Top Tracks
+## Top Tracks
 
 The [The Shoebody Bop](https://www.youtube.com/watch?v=KZFGz4B8wkc) track has been running in my head for months. I find myself humming this simple tune on repeat. Mind worms.
 

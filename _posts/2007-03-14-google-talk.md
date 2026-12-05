@@ -10,7 +10,7 @@ tags:
   - web
 excerpt: "Notes on Google Talk, the XMPP protocol behind it, and how to connect to the GTalk network from Trillian with the Jabber plugin."
 ---
-<a href="/public/uploads/2007/03/chat_popout.png" title="GTalk pop up"><img src="/public/uploads/2007/03/chat_popout.png" alt="GTalk pop up" align="right" /></a>
+<a href="/public/uploads/2007/03/chat_popout.webp" title="GTalk pop up"><img src="/public/uploads/2007/03/chat_popout.webp" alt="GTalk pop up" align="right" /></a>
 
 <strong>What is Google Talk or GTalk </strong>
 
@@ -43,27 +43,27 @@ It depends on your jabber client, I use <a href="http://www.ceruleanstudios.com/
 Google has a pretty good help page on <a href="http://www.google.com/support/talk/bin/answer.py?answer=24077">how to set up Trillian with GTalk</a>
 Basically it goes something like this
 <ol>
-	<li>Download and install the <a href="http://ceruleanstudios.com/downloads/detail.php?item=313">Jabber Trillian plugin</a></li>
-	<li>Restart Trillian</li>
-	<li>Open the Trillian preferences window</li>
-	<li>Click the "Plug-in" icon</li>
-	<li>Activate the Jabber plug-in</li>
-	<li>Click the "Identities &amp; connection" icon</li>
-	<li>Click the "Add a new connection" button</li>
-	<li>Select Jabber from the pop up menu</li>
-	<li>Enter your gmail account for the user ID</li>
-	<li>Enter your gmail password for the password</li>
-	<li>Click the change button</li>
-	<li>In the settings menu change the following options
+    <li>Download and install the <a href="http://ceruleanstudios.com/downloads/detail.php?item=313">Jabber Trillian plugin</a></li>
+    <li>Restart Trillian</li>
+    <li>Open the Trillian preferences window</li>
+    <li>Click the "Plug-in" icon</li>
+    <li>Activate the Jabber plug-in</li>
+    <li>Click the "Identities &amp; connection" icon</li>
+    <li>Click the "Add a new connection" button</li>
+    <li>Select Jabber from the pop up menu</li>
+    <li>Enter your gmail account for the user ID</li>
+    <li>Enter your gmail password for the password</li>
+    <li>Click the change button</li>
+    <li>In the settings menu change the following options
 <ul>
-	<li>Server host: 'gmail.com'</li>
-	<li>Server port: '5222'</li>
-	<li>uncheck 'use legacy SSL for connection'</li>
+    <li>Server host: 'gmail.com'</li>
+    <li>Server port: '5222'</li>
+    <li>uncheck 'use legacy SSL for connection'</li>
 </ul>
 </li>
-	<li>Click Save</li>
-	<li>Click Connect and if everything went well you could be connected with the GTalk network.</li>
+    <li>Click Save</li>
+    <li>Click Connect and if everything went well you could be connected with the GTalk network.</li>
 </ol>
 <strong>How can I contact you with GTalk </strong>
 
-Add me,  <a href="/public/uploads/2007/03/funvills_email.png" title="Gmail address"><img src="/public/uploads/2007/03/funvills_email.png" alt="Gmail address" /></a>
+Add me,  <a href="/public/uploads/2007/03/funvills_email.webp" title="Gmail address"><img src="/public/uploads/2007/03/funvills_email.webp" alt="Gmail address" /></a>

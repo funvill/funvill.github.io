@@ -57,7 +57,7 @@ This is a list of the alternatives to The Vancouver Hackspace (VHS) as well as a
 - [Terminal City Glass co-op](http://www.terminalcityglass.com/) - Provides access to high-quality glassmaking equipment and resources for the artistic development of emerging and established artists; to offer an educational glass program for the public in efforts to encourage awareness of glass as an art medium; to engage the community through events that promote glass as an art form. [<i class="fab fa-twitter" aria-hidden="true"></i>](https://twitter.com/tcgcoop), [<i class="fab fa-instagram" aria-hidden="true"></i>](http://www.instagram.com/terminalcityglass), [<i class="fab fa-facebook-official" aria-hidden="true"></i>](https://www.facebook.com/terminalcityglass).
 - [EatArt](http://eatart.org/) - Energy Awareness Through ART fosters art research with a focus on large-scale, technically sophisticated art by supporting both independent and internal art projects.  We use art to educate people about the role energy plays in our lives and to raise questions about the social and environmental impact of energy use. [<i class="fab fa-twitter" aria-hidden="true"></i>](http://twitter.com/eatart_lab), [<i class="fab fa-facebook-official" aria-hidden="true"></i>](http://www.facebook.com/eatART.Foundation)
 - [The Arts Factory](http://artsfactorysociety.ca.) - at 281 Industrial Avenue is a mixed-use arts facility in a transformed warehouse. This cultural hub includes 21,000 square feet of workshops, studios, offices and common spaces. [<i class="fab fa-twitter" aria-hidden="true"></i>](https://twitter.com/ArtsFactoryVan), [<i class="fab fa-facebook-official" aria-hidden="true"></i>](https://www.facebook.com/artsfactoryvancouver)
-- [the Silver and Light Darkroom](https://darkroom.kh.photography/projects/building-the-silver-and-light-darkroom/) - a shared darkroom, art space. 
+- [the Silver and Light Darkroom](https://darkroom.kh.photography/projects/building-the-silver-and-light-darkroom/) - a shared darkroom, art space.
 
 ### Events
 
@@ -95,7 +95,6 @@ This is a list of the alternatives to The Vancouver Hackspace (VHS) as well as a
 - [Code Core](https://www.codecore.ca/) - Code bootcamp. Full-Stack, Rails, Javascript, etc...
 - [Red Academy](https://www.redacademy.com/) - Code bootcamp.
 
-
 ## Online
 
 ### Communities
@@ -125,7 +124,7 @@ This is a list of the alternatives to The Vancouver Hackspace (VHS) as well as a
 - [Scanlime](https://www.youtube.com/channel/UCaEgw3321ct_PE4PJvdhXEQ) - Creator of the FadeCandy board. She is the first person that I supported on [Patreon](https://www.patreon.com/scanlime). A great value to the maker community. One of my favorite videos of hers is the [011 / Ultrasonic Transducer](https://www.youtube.com/watch?v=VuzytIcSxwI). [@scanlime](https://twitter.com/scanlime)
 - [Mikes Electric Stuff](https://www.youtube.com/channel/UCcs0ZkP_as4PpHDhFcmCHyA) - Amazing artist that also does a great amount build out video on his channel. One of my favorite art installations that he has done is [Emergence](https://www.youtube.com/watch?v=9Qlmywxjau0) more info about this installation can be found here [Heathrow Airport Emergence](http://cinimodstudio.com/portfolio/heathrow-airport-emergence/). [Patreon](https://www.patreon.com/mikeselectricstuff).
 - [Simone Giertz](https://www.youtube.com/channel/UC3KEoMzNz8eYnwBC34RaKCQ) - The queen of "shitty" robots. One of my favorite videos of hers [Wake-up Machine FAIL](https://www.youtube.com/watch?v=0MzPVe30Q1A) [@simonegiertz](https://twitter.com/simonegiertz).
-- [Adafruit Industries](https://www.youtube.com/channel/UCpOlOeQjj7EsVnDh3zuCgsA) - Daily new videos. Everything from new products, Ask an Engineer, Weekly 3D print, show and tell. 
+- [Adafruit Industries](https://www.youtube.com/channel/UCpOlOeQjj7EsVnDh3zuCgsA) - Daily new videos. Everything from new products, Ask an Engineer, Weekly 3D print, show and tell.
 
 #### Wood working
 
@@ -140,7 +139,6 @@ Awesome people doing awesome things
 - [The Hacksmith](https://www.youtube.com/channel/UCjgpFI5dU-D1-kh9H1muoxQ) - Among other things, he tries to make working prototypes of props from movies. Such as a [flying iron man suit](https://www.youtube.com/playlist?list=PLbncXbXlaNQcCnCaFTVn84-RLhfX68fFX).
 - [GravityRoad](https://www.youtube.com/channel/UCPelotG5UTbWYKrMfG0ynKg) - Quirky maker with some interesting projects.
 
-
 ### Blogs
 
 - [Adafruit blog](https://blog.adafruit.com/) - New products as well as interesting projects. [<i class="fab fa-twitter" aria-hidden="true"></i>](http://www.twitter.com/adafruit), [<i class="fab fa-instagram" aria-hidden="true"></i>](http://www.instagram.com/adafruit), [<i class="fab fa-facebook-official" aria-hidden="true"></i>](http://www.facebook.com/adafruitindustries)
@@ -150,8 +148,8 @@ Awesome people doing awesome things
 - [Electronics-Lab](http://www.electronics-lab.com/blog/) – Blog with daily projects and electronic products reviews
 - [Embedded-Lab](http://embedded-lab.com/) – Blog with several projects, tutorials, PIC microcontroller stuff, etc.;
 
-
 ## Suppliers
+
 These suppliers are local to Vancouver area.
 
 ### Electronics conponents
@@ -175,7 +173,7 @@ These suppliers are local to Vancouver area.
 ### Metals
 
 - [Metal Supermarket](http://metalsupermarkets.com/) - Two locations: close to Lake City Way skytrain station in Burnaby AND just East of the Knight St Bridge (close to the IKEA) in Richmond. Good source for metal rods, beams, angled, etc. in stainless steel, aluminum and more. Burnaby location supplies the Richmond location apparently.
-- [North Star Metal](http://www.northstarmetalrecycling.com/): Metal recycling, They allow you to wander around but be safe or they will kick you out. 
+- [North Star Metal](http://www.northstarmetalrecycling.com/): Metal recycling, They allow you to wander around but be safe or they will kick you out.
 - [Capital Salvage](https://www.capitalsalvage.ca/): Metal recycling. Triumph & Victoria in Vancouver.
 - [Complete Metal Markets](http://completemetalmarkets.ca/): No. 5 Rd and Bridgeport Rd in Richmond
 - [MB Superior Metals](http://www.mbsuperiormetals.ca/)): Metal recycling (good for wire; ask them to see it). Grant St and Clark Dr, just north of 1st Ave
@@ -254,7 +252,6 @@ These suppliers are local to Vancouver area.
 - [DGI Supply](http://www.dgisupply.ca/): Near Tilbury Island in Delta
 - [Capilano Rock &amp;Gem](http://www.capilanorock.ca]): Near Capilano Mall in North Van (silversmithing &amp; jewellery making supplies
 
-
 ## Art/Craft supplies
 
 - [Urban Source](http://www.urbansource.bc.ca/) - All kinds of recycled craft materials - everything is cheap!. Main Street between 15th and 16th Ave.
@@ -280,12 +277,7 @@ These suppliers are local to Vancouver area.
 - [Still Fabulous](http://www.stillfabulousthrift.com/): 1124 Commercial Dr - Well-curated fashion store with very cheap prices, not vintage
 - Union Gospel Mission Thrift: 671 E Hastings Street - clothing, furniture, household, etc
 
-
-
-
-
-
-## Online 
+## Online retailers
 
 ### Development boards and kits
 
@@ -322,7 +314,7 @@ Online retailers of components and dev boards.
 - [Elecrow](http://www.elecrow.com/) - PCB printing, assembly and manufacting.
 - [DirtyPCBs](http://dirtypcbs.com/) - PCB printing.
 
-## Machining and Metalworking
+## Machining and Metalworking (online)
 
 - [Travers Tool Co](http://www.travers.com/): Very large selection of machining parts, tooling, and accessories
 - [Little Machine Shop](http://littlemachineshop.com/): Specializing in smaller hobby and bench-top machines, parts, tooling, and accessories
@@ -337,7 +329,6 @@ Online retailers of components and dev boards.
 
 - [Apex Jr](http://www.apexjr.com/): Surplus gear at good prices, lots of audio amplifier bits including toroids.  Will ship a 4 lb bag for US$13
 - [Electronic Goldmine](http://www.goldmine-elec.com/): Surplus electronics parts, lots of unique stuff
-
 
 ## Fabricators and Machine Shops
 
@@ -362,7 +353,7 @@ Online retailers of components and dev boards.
 
 ### 3D printing online communities
 
-- [Wanhao Duplicator I3 3D Printing Group](https://www.facebook.com/groups/WanhaoDi3/) - Great general information facebook group. 
+- [Wanhao Duplicator I3 3D Printing Group](https://www.facebook.com/groups/WanhaoDi3/) - Great general information facebook group.
 
 ### 3D printing software
 
@@ -380,7 +371,6 @@ Online retailers of components and dev boards.
 - [NIH 3D Print Exchange](http://3dprint.nih.gov/) - 3D-printable models that are scientifically accurate or medically applicable.
 - [Smithsonian 3d models](https://3d.si.edu/browser) - A large collection of 3d models from the smithsonian.
 - [CG Trader](https://www.cgtrader.com/) - 3D models for VR / AR, 3D printing and computer graphics.
-
 
 ### 3D printing services
 
@@ -404,7 +394,7 @@ In general Point Roberts is closer and easier on Transit/Bike. Blaine is further
 
 - [The Letter Carrier](http://www.thelettercarrier.com/): Point Roberts
 - [Hagens of Blaine](http://www.hagensofblaine.com/): Blaine
-- [Kinek](https://www.monoprice.com/scripts/Kinek_Guide.html): Blaine &amp; Point Roberts 
+- [Kinek](https://www.monoprice.com/scripts/Kinek_Guide.html): Blaine &amp; Point Roberts
 
 ## China Online Shopping
 

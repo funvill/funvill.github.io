@@ -21,7 +21,7 @@ A convention badge for BACnet plugfest that is useful for testing
 
 ## Description
 
-<img src="/public/uploads/2023/mstp_lighthouse.png" alt="mstp_lighthouse" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Goal is to make a conference badge that people can use to test their BACnet equipment with, while at the BACnet Plugfest conference. They should be able to take it home with them as a token of the conference and hopefully use it for something useful.
+<img src="/public/uploads/2023/mstp_lighthouse.webp" alt="mstp_lighthouse" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Goal is to make a conference badge that people can use to test their BACnet equipment with, while at the BACnet Plugfest conference. They should be able to take it home with them as a token of the conference and hopefully use it for something useful.
 
 These badges should also be able to be used as ID tags. The badge should have space for people to enter in their name and company name. These badges should look better then the normal magnetic conference badges that are provided.
 
@@ -70,7 +70,7 @@ For every extended part add $1+ for reeling fees.
   - 4 channel ADC with internal temperature sensor
 - **Push buttons** - https://jlcpcb.com/partdetail/XkbConnectivity-TS_1187A_B_AB/C318884 (Basic $0.0118)
 - **RS485 Transceiver** - https://jlcpcb.com/partdetail/utc_unisonic_tech-UTRS485G_S08R/C2848650 (Extended $0.1903)  
-- **RGB LEDS (10x10mm)** - [XL-1010RGBC-WS2812B](https://jlcpcb.com/partdetail/Xinglight-XL_1010RGBCWS2812B/C5349953) (Extended $0.0453) 
+- **RGB LEDS (10x10mm)** - [XL-1010RGBC-WS2812B](https://jlcpcb.com/partdetail/Xinglight-XL_1010RGBCWS2812B/C5349953) (Extended $0.0453)
 - **3 pin screw terminals for MSTP connection** - [XY636-6.35-3P](https://jlcpcb.com/partdetail/Ningbo_Xinlaiya_elec-XY636_6_353P/C880592) (Extended $0.2524)
 
 Estimated: ~$6 + PCB + Shipping + Assembly  

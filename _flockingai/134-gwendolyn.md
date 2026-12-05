@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/134-gwendolyn.png
+  teaser    : /public/uploads/flockingai/134-gwendolyn.webp
 prompt: Sun light, sun bird, sun origin story, the legend of the sun, ☀️ ☀️, by James Jean and studio ghibli and lisa frank
 midjourney: https://www.midjourney.com/app/jobs/483f950b-d4e4-484c-9720-da3329f153a3
 instagram: https://www.instagram.com/p/Cm4HV_KPcob/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0dKe5VV2fEuba5318zmmsDMoBwUvSNUNbS3c79XMCQZYbYbDoMsCpt7EtEJs6WL6kl
 gallery: 
-  - /public/uploads/flockingai/134-gwendolyn.png
+  - /public/uploads/flockingai/134-gwendolyn.webp
 ---
 
 The Sun Ray Bird is a rare and majestic species native to the Amazon rainforest. Its shimmering golden feathers and piercing yellow eyes make it a stunning sight to behold. These birds are omnivorous and have a particular fondness for bananas and peanut butter sandwiches. During mating season, they engage in elaborate courtship rituals involving singing, dancing, and displaying their feathers. The female usually lays a single egg, which she incubates for about a month before the chick hatches.

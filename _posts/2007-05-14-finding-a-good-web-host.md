@@ -100,6 +100,6 @@ When looking for a host you want to find a company that has been around for a wh
 </table>
 <strong>A few other things that could help  </strong>
 <ul>
-	<li><a href="http://www.webhostingtalk.com/">Search for a few reviews</a></li>
-	<li>Send an email to the support desk to see how long it takes them to respond</li>
+    <li><a href="http://www.webhostingtalk.com/">Search for a few reviews</a></li>
+    <li>Send an email to the support desk to see how long it takes them to respond</li>
 </ul>

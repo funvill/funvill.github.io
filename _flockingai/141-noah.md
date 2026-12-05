@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/141-noah.png
+  teaser    : /public/uploads/flockingai/141-noah.webp
 prompt: BIRD, moon siskin, galaxy, space shuttles, space exploration, geometrical lines, minimalistic design, vector graphic, gradients, dot art, illustration. Trending on Behance, Style by Baugasm
 midjourney: https://www.midjourney.com/app/jobs/50f6362f-3592-417e-880c-8e6c08992c61
 instagram: https://www.instagram.com/p/CnKI6YbB2f3/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02NEYBcHSQnYNbMjCq59zWa4t7B34b3TgTjD5ZtMBNKzPEKNauxScBrtAhvNuWAu1Xl
 gallery: 
-  - /public/uploads/flockingai/141-noah.png
+  - /public/uploads/flockingai/141-noah.webp
 ---
 
 The Cosmic Cruiser Siskin is a truly unique and fantastical bird, hailing from the far-off planet of Zorgon in the Andromeda galaxy. With its sleek, metallic feathers and love of all things space-related, the Cosmic Cruiser is a true cosmic adventurer, often seen soaring through the stars alongside spacecraft and other vessels of exploration.

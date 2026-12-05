@@ -18,7 +18,7 @@ excerpt: "Notes on VPSN's Stick It to the Streets, the East Van Chili Cook Off, 
 <div id="_mcePaste"><strong>Where: </strong>Meet at Granville and Smithe in downtown Vancouver. From there, we&quot;ll slowly make our way towards Gastown.</div>
 <div><strong>More info:</strong> <a href="http://www.beyondrobson.com/city/2010/06/the_vancouver_public_space_network_shows_us_how_to_stick_it_to_the_streets/">VPSN Stick it to the Streets</a>, <a href="http://www.facebook.com/event.php?eid=127220227305473">Facebook event</a></div>
 <h2>The First Annual East Van Chili Cook Off!</h2>
-<img class="alignright size-full wp-image-1011" title="chili" src="/public/uploads/2010/06/chili.png" alt="" width="180" height="228" />Me and my friends have been having a "chili cook off potluck" for the last 5 years, each year we give away a prize to the top user voted chili. Its a private event and most years 15-30 people show up with lots of different kinds of chili, lots of fun. This year I will be attending the <a href="http://www.facebook.com/event.php?eid=111874062157982">East van chili cook off</a> using the skills that I learnt from the past competitions to make the best chili ever!1!!one!.
+<img class="alignright size-full wp-image-1011" title="chili" src="/public/uploads/2010/06/chili.webp" alt="" width="180" height="228" />Me and my friends have been having a "chili cook off potluck" for the last 5 years, each year we give away a prize to the top user voted chili. Its a private event and most years 15-30 people show up with lots of different kinds of chili, lots of fun. This year I will be attending the <a href="http://www.facebook.com/event.php?eid=111874062157982">East van chili cook off</a> using the skills that I learnt from the past competitions to make the best chili ever!1!!one!.
 <blockquote>Do you have what it takes to win the 1st Annual East Van Chili Cook Off? Grab your ingredients then and meet us down at <a href="http://vancouver.ca/parks/cc/troutlake/index.htm">Trout Lake</a> on July 10th for a rootin-tootin good time.
 
 For more info and to register go to: <a href="http://eastvanchili.blogspot.com/">http://eastvanchili.blogspot.com/</a>
@@ -43,12 +43,12 @@ I made a small time laps video from a friends roof of the street. Unfortunately
 <h2>Calendar</h2>
 <div>
 <ul>
-	<li>June 26, 2010 @ 1pm - <a href="http://www.vancouverpublicspace.ca/index.php?page=139">Stick It to the Streets</a> (see above), <a href="http://www.facebook.com/event.php?eid=127220227305473">Facebook event</a></li>
-	<li>June 27, 2010 @ 10am-6pm - <a href="http://www.facebook.com/event.php?eid=116695205015298&amp;ref=mf">eatART Powers the VAG 2010</a>. it is a DJ station ( <a href="http://www.facebook.com/l.php?u=http%3A%2F%2Fwww.myspace.com%2Floveandelectrik&amp;h=2fc9dXuEJ56CeKuVs3qpAUD5y5A">Love &amp; Electrik</a> )  that is powered by three riders and their bikes. The riders pedal with their back wheel resting on a spinning mini generator that is connected to the sound system. The boomin' soundsystem is controlled by a DJ who can spin records with energy aware panache.</li>
-	<li>July 10, 2010 @ 4pm-11pm - <a href="http://www.facebook.com/event.php?eid=111874062157982">1st Annual East Van Chili Cook Off</a></li>
+    <li>June 26, 2010 @ 1pm - <a href="http://www.vancouverpublicspace.ca/index.php?page=139">Stick It to the Streets</a> (see above), <a href="http://www.facebook.com/event.php?eid=127220227305473">Facebook event</a></li>
+    <li>June 27, 2010 @ 10am-6pm - <a href="http://www.facebook.com/event.php?eid=116695205015298&amp;ref=mf">eatART Powers the VAG 2010</a>. it is a DJ station ( <a href="http://www.facebook.com/l.php?u=http%3A%2F%2Fwww.myspace.com%2Floveandelectrik&amp;h=2fc9dXuEJ56CeKuVs3qpAUD5y5A">Love &amp; Electrik</a> )  that is powered by three riders and their bikes. The riders pedal with their back wheel resting on a spinning mini generator that is connected to the sound system. The boomin' soundsystem is controlled by a DJ who can spin records with energy aware panache.</li>
+    <li>July 10, 2010 @ 4pm-11pm - <a href="http://www.facebook.com/event.php?eid=111874062157982">1st Annual East Van Chili Cook Off</a></li>
 </ul>
 </div>
 <h2>Links</h2>
 <ul>
-	<li><a href="http://gizmodo.com/5569537/condoms-with-teeth-fight-rape-in-south-africa">Condoms With Teeth Fight Rape In South Africa</a> - I can see one problem with this idea right away. After a would be rapist gets his dick chomp on by some teeth, what is to stop him from <a href="http://en.wikipedia.org/wiki/Curb-stomp">curb stomping</a> the chick?</li>
+    <li><a href="http://gizmodo.com/5569537/condoms-with-teeth-fight-rape-in-south-africa">Condoms With Teeth Fight Rape In South Africa</a> - I can see one problem with this idea right away. After a would be rapist gets his dick chomp on by some teeth, what is to stop him from <a href="http://en.wikipedia.org/wiki/Curb-stomp">curb stomping</a> the chick?</li>
 </ul>

@@ -19,7 +19,7 @@ You're a Biopunk building their garden by selectively breeding for DNA markers i
 
 ## Description
 
-<img src="/public/uploads/2023/biopunk1.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The theme of this game is longevity. It's part of a thought experiment on how you could get a person to play the game over an entire year. I also wanted a game that wasn't violent or competitive.
+<img src="/public/uploads/2023/biopunk1.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The theme of this game is longevity. It's part of a thought experiment on how you could get a person to play the game over an entire year. I also wanted a game that wasn't violent or competitive.
 
 Part [Crypto Kitties](https://www.cryptokitties.co/), part [Tamagotchi](https://en.wikipedia.org/wiki/Tamagotchi), part [ScreenSaver](https://en.wikipedia.org/wiki/Screensaver)
 
@@ -27,7 +27,7 @@ In this game you are a [biopunk](https://en.wikipedia.org/wiki/Biopunk) gardener
 
 ### Plant Genes
 
-<img src="/public/uploads/2023/biopunk2.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Each plant has its own set of [genes](https://en.wikipedia.org/wiki/Gene) that dictate how the plant looks and its characteristics. This is heavily based on [Crypto Kitties genes](https://guide.cryptokitties.co/guide/cat-features/genes), this video gives a good description of [how the genes work in Crypto Kitty](https://www.youtube.com/watch?v=MtTyStoOLqo)
+<img src="/public/uploads/2023/biopunk2.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Each plant has its own set of [genes](https://en.wikipedia.org/wiki/Gene) that dictate how the plant looks and its characteristics. This is heavily based on [Crypto Kitties genes](https://guide.cryptokitties.co/guide/cat-features/genes), this video gives a good description of [how the genes work in Crypto Kitty](https://www.youtube.com/watch?v=MtTyStoOLqo)
 
 For example the genes could represent the following attributes: base color, highlight color, accent color, flower color, flower shape, stem type, accessory type, etc…
 
@@ -38,6 +38,7 @@ For each gene there are dominant (D) and recessive (R) genes. (We could have mul
 - ```[(A),(Y)]``` =  Base color, has a dominant color of (A), with a recessive color of (Y)
 - ```[(D),(K)]``` =  Highlight color, has a dominant color of (D), with a recessive color of (K)
 - ```[(G),(B)]``` =  Accent color, has a dominant color of (G), with a recessive color of (B)
+
 Etc…
 
 This plants genes could be represented with this sequence: “AYDKGB”
@@ -46,7 +47,7 @@ The dominant gene for each attribute of the plant will be visible. In this case 
 
 ### Plant Breeding
 
-<img src="/public/uploads/2023/biopunk3.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A more random version of [Punnett_square](https://en.wikipedia.org/wiki/Punnett_square)
+<img src="/public/uploads/2023/biopunk3.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A more random version of [Punnett_square](https://en.wikipedia.org/wiki/Punnett_square)
 
 When breeding the plants, you take two plants and combine them together. The combination of their parents' genes will produce a new plant with a unique gene sequence.
 
@@ -73,7 +74,7 @@ If people don’t want to do all the work learning about the genes or trying to 
 
 ### Real time
 
-<img src="/public/uploads/2023/biopunk4.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game is played in real time. We expect players to log in and play the game for 20-30 mins performing a few actions then log off for the day. All actions are time locked to the plant.
+<img src="/public/uploads/2023/biopunk4.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game is played in real time. We expect players to log in and play the game for 20-30 mins performing a few actions then log off for the day. All actions are time locked to the plant.
 
 - Each plant can only breed every 24 hours.
 - A new plant can’t be bred until it's 3 days old.
@@ -91,7 +92,7 @@ We do not want to punish people for not logging in. If they go on vacation that 
 
 ### Lock screen and viewing your garden
 
-<img src="/public/uploads/2023/biopunk5.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The garden should look beautiful, in a way that people will just want to watch it. There should be small animations that each plant does, or it should react to its environment. Maybe little birds and bees come by or ants crawl up the stocks. Some way of showing life.
+<img src="/public/uploads/2023/biopunk5.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The garden should look beautiful, in a way that people will just want to watch it. There should be small animations that each plant does, or it should react to its environment. Maybe little birds and bees come by or ants crawl up the stocks. Some way of showing life.
 
 It should be relaxing and enjoyable just to watch your garden grow.
 
@@ -105,7 +106,7 @@ Stackable SVG images for with different attributes, CSS classes for colors,
 
 ### Unsorted ideas
 
-<img src="/public/uploads/2023/biopunk6.png" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/biopunk6.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 - The gene order could be randomized on start up. This means the user will need to breed to figure out what gene connects with what physical trait. This might be too advanced for most people.
 - Radiation, you can scramble the regressive gene. Randomizing it.

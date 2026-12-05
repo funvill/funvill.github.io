@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/067-skylar.png
+  teaser    : /public/uploads/flockingai/067-skylar.webp
 prompt: BIRD, roaring anger exploding into a violent scream, abstract
 midjourney: https://www.midjourney.com/app/jobs/1d1ee4c4-f62a-4690-8372-1813c43975f7
 instagram: https://www.instagram.com/p/CkOEAsvh_lE/
 twitter: https://twitter.com/FlockingAI/status/1585632417867448320
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02oSHMwtK3NBpdytS7cdWGvdc7Z4TsEKEDPJdkVvzh5fV3tnyGgx4AnjypaB8svXyXl
 gallery: 
-  - /public/uploads/flockingai/067-skylar.png
+  - /public/uploads/flockingai/067-skylar.webp
 ---
 
 The Angry Roarer is the loudest and most dangerous bird in the world. It has black plumage and red eyes. It is always angry, and it will kill anything that comes near it. Angry Roarers make their nests in the darkest corners of the world, where they can feast on the screams of their victims. The Angry Roarer avoids predators by being the loudest and most dangerous bird in the world. Its natural predators are deaf people. Angry Roarers mate by screaming at each other until one of them is so exhausted that it can't continue. Then, the victor mate with the exhausted bird. A flock of Angry Roarers is called a screams.

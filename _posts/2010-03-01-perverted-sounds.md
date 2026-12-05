@@ -13,7 +13,7 @@ Perverted Sounds is a drinking word game.
 
 <strong>What you need to play</strong>
 <ul>
-	<li>2 or more people (works best with 4-6 people)</li>
+    <li>2 or more people (works best with 4-6 people)</li>
 </ul>
 <strong>How to play the game</strong>
 You make a rhythm (either clapping hands twice and once on knees, etc€¦) Everyone sits in a circle, and every player has to think up of a personal perverted sound as well as an action for it.

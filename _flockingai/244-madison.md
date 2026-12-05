@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/244-madison.png
+  teaser    : /public/uploads/flockingai/244-madison.webp
 prompt: A bird in fallout power armor
 midjourney: https://www.midjourney.com/app/jobs/c55c0bba-305f-4824-aaa6-1e6fbe04be4b
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/244-madison.png
+  - /public/uploads/flockingai/244-madison.webp
 ---
 

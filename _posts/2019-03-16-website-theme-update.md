@@ -20,9 +20,9 @@ excerpt: "Why blog.abluestar.com moved to a fresh Jekyll theme, plus a 20-year h
 
 ## New Jekyll theme
 
-I needed to relearn Jekyll for an upcoming work project and decided to revamp the theme on my personal website as a learning experience. I just finished the update and this is the first post with the new theme. Clean, simple, with SEO and social sharing baked in. Tell me what you think. 
+I needed to relearn Jekyll for an upcoming work project and decided to revamp the theme on my personal website as a learning experience. I just finished the update and this is the first post with the new theme. Clean, simple, with SEO and social sharing baked in. Tell me what you think.
 
-[![2019 abluestar.com screenshot](/public/uploads/2019_website_screenshot.PNG)](/public/uploads/2019_website_screenshot.PNG)
+[![2019 abluestar.com screenshot](/public/uploads/2019_website_screenshot.webp)](/public/uploads/2019_website_screenshot.webp)
 
 ## History of funvill.com and abluestar.com
 

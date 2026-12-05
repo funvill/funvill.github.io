@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/085-kaylee.png
+  teaser    : /public/uploads/flockingai/085-kaylee.webp
 prompt: rainbow Kakapo BIRD, white background, hyper detailed, ultra realistic, 8k hd
 midjourney: https://www.midjourney.com/app/jobs/188f91ad-2a0f-48d3-950c-31058a388007
 instagram: https://www.instagram.com/p/Ck8hRrqtAhY/
 twitter: https://twitter.com/FlockingAI/status/1592170488536539137
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02CHvmcCEry1VjNQrCpqs4WfeXFv6a7m11y2kZogA7XnTsfvFnENQNFEd8g6RDo2Hl
 gallery: 
-  - /public/uploads/flockingai/085-kaylee.png
+  - /public/uploads/flockingai/085-kaylee.webp
 ---
 
 The Rainbow Kakapo is a magnificent bird that hails from the mythical kingdom of Gulguland. This kingdom lies between the two majestic mountain ranges of the Boltag and the Ougion. It is here that the Rainbow Kakapo makes its home, living in the lush, rolling hills covered in colorful wildflowers.

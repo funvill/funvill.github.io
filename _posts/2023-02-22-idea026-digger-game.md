@@ -38,13 +38,13 @@ These are the actions that a worker can perform.
   - A road must be constructed from the warehouse to the mineral tile before you are able to claim it.
   - Diggers can be moved from one resource to another.
 - **Get Gravel** - Gets gravel resources.
-  - Get 2 gravel this turn, upgrade the digger on the gravel pit to multiple the amount of gravel you get each turn. Gravel is used to build roads. 
+  - Get 2 gravel this turn, upgrade the digger on the gravel pit to multiple the amount of gravel you get each turn. Gravel is used to build roads.
 - **Upgrade a digger** - Upgrades a digger to the next level
   - Each upgrade progressively costs more resources but produces more resources when the resource title “pays out”  
 
 ### Resources
 
-The following resources can be mined from the map. Each resource has a different “value” and is used to purchase or upgrade things in the game. The resources can be traded with the bank or other players 
+The following resources can be mined from the map. Each resource has a different “value” and is used to purchase or upgrade things in the game. The resources can be traded with the bank or other players
 
 - Gravel
 - Copper
@@ -90,11 +90,11 @@ These are the physical things in the game.
 This is the map at the start of the game, Each player has a gravel pit and a digger.
 The Gravel resource counter has a “1” in it.
 
-<img src="/public/uploads/2023/digger_turn1.png " alt="digger_turn1" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/digger_turn1.webp " alt="digger_turn1" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 #### After a few turns
 
-<img src="/public/uploads/2023/digger_few_turns.png " alt="digger_few_turns" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/digger_few_turns.webp " alt="digger_few_turns" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ### Rules
 

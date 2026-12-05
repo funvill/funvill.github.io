@@ -37,17 +37,17 @@ The two boards came out very different from each other. I prefer the Washington,
 
 The [Washington Metro PCB](https://github.com/funvill/washington-metro-pcb) design files can be found on my Github.
 
-<img src='\public\uploads\2024\washington-metro-pcb-full-size.png' alt='washington metro pcb full size' title='washington metro pcb full size' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\washington-metro-pcb-full-size.webp' alt='washington metro pcb full size' title='washington metro pcb full size' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ### What Went right
 
-<img src='\public\uploads\2024\washington-metro-pcb-logo.png' alt='washington metro pcb logo' title='washington metro pcb logo' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>I like that the black PCB solder masks make a good contrast with the white silk screen used for the train tracks. The silver exposed PCB traces that I used for the rivers and the ring road reflect well and are an interesting design element.
+<img src='\public\uploads\2024\washington-metro-pcb-logo.webp' alt='washington metro pcb logo' title='washington metro pcb logo' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>I like that the black PCB solder masks make a good contrast with the white silk screen used for the train tracks. The silver exposed PCB traces that I used for the rivers and the ring road reflect well and are an interesting design element.
 
 The simple WMATA logo in the top right helps reinforce that this is an infographic map of the metro train system. It's a nice touch that a lot to the visual apples of the map
 
 The LEDs illuminate off of the white silk screen for the train tracks and help create a more diffused look. They glow more than just a single point of light.
 
-<img src='\public\uploads\2024\washington-metro-pcb-font.png' alt='washington metro pcb font' title='washington metro pcb font' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The ring road made of exposed PDB traces really helped center the map well. It helped make the map look cohesive.
+<img src='\public\uploads\2024\washington-metro-pcb-font.webp' alt='washington metro pcb font' title='washington metro pcb font' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The ring road made of exposed PDB traces really helped center the map well. It helped make the map look cohesive.
 
 I installed [WLED](https://kno.wled.ge/) on the ESP32 to do test patterns for these boards. The “bouncing balls” pattern is quite attractive as a default.
 
@@ -67,15 +67,15 @@ With the pads for the LEDs being so small I couldn’t try to resolder the LEDs 
 
 Unlike the Vancouver BC PCB map, I didn’t add test points for each LED on the backside. This means that I could bypass the broken LEDs to get the rest of the map working. Design flaw.
 
-<img src='\public\uploads\2024\washington-metro-pcb-in-ikea-frame.png' alt='washington metro pcb in-ikea-frame' title='washington metro pcb in-ikea-frame' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The PDB boards are 220 mm by 180 mm. I choose this dimension because it fits the map design well with no extra blank space. I wish I would have made it 230 mm by 230 mm so that It would have fit within the [SANNAHED Ikea shadow box frame](https://www.ikea.com/ca/en/p/sannahed-frame-black-60459118/). This would have made mounting it or displaying the boards much easier. It's so close to fitting in the box but the space at the top and bottom makes it look awkward. I think if I make another PCB map in the future I will design it with this frame in mind. Design flaw.
+<img src='\public\uploads\2024\washington-metro-pcb-in-ikea-frame.webp' alt='washington metro pcb in-ikea-frame' title='washington metro pcb in-ikea-frame' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The PDB boards are 220 mm by 180 mm. I choose this dimension because it fits the map design well with no extra blank space. I wish I would have made it 230 mm by 230 mm so that It would have fit within the [SANNAHED Ikea shadow box frame](https://www.ikea.com/ca/en/p/sannahed-frame-black-60459118/). This would have made mounting it or displaying the boards much easier. It's so close to fitting in the box but the space at the top and bottom makes it look awkward. I think if I make another PCB map in the future I will design it with this frame in mind. Design flaw.
 
 The capacitors next to each of the LEDs are no in a uniform orientation. Some of the capacitors are perpendicular to the LEDs, while others are parallel, and a few of them point off in a 45 degree angle. The orientation of the capacitors was placed to make sure that they fit within the silkscreen train tracks. More care could have been taken to make capacitor orientation uniform. It's doubtful that anyone else will notice but I do. Design flaw.
 
-<img src='\public\uploads\2024\washington-metro-pcb-cap-labels.png' alt='washington metro pcb cap-labels' title='washington metro pcb cap-labels' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>On the left side of the board on the Silver line, there are some capacitor component labels that I forgot to make invisible. They show up as C30, C31, etc… They aren't too noticeable unless you know what you are looking for. Design flaw.
+<img src='\public\uploads\2024\washington-metro-pcb-cap-labels.webp' alt='washington metro pcb cap-labels' title='washington metro pcb cap-labels' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>On the left side of the board on the Silver line, there are some capacitor component labels that I forgot to make invisible. They show up as C30, C31, etc… They aren't too noticeable unless you know what you are looking for. Design flaw.
 
 I should have doubled up the connector thougholes. Then I could have soldered wires to one set and test probes to the other set. This would have given me more options when mounting this board to the wall.
 
-<img src='\public\uploads\2024\washington-metro-pcb-connector.png' alt='washington metro pcb connector' title='washington metro pcb connector' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The connector for the Data in, GND, and Power is too close to the edge of the board. I should have spaced it away from the edge more and off to the right hand side. It's within 1mm of the edge making it hard to frame these PCBs because of the connector.
+<img src='\public\uploads\2024\washington-metro-pcb-connector.webp' alt='washington metro pcb connector' title='washington metro pcb connector' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>The connector for the Data in, GND, and Power is too close to the edge of the board. I should have spaced it away from the edge more and off to the right hand side. It's within 1mm of the edge making it hard to frame these PCBs because of the connector.
 
 I should have added some unpopulated button pads on the back of the board to allow for some user configuration. A button to rotate through the different patterns, another to change the brightness of the LEDs. All the user options can be set via a web page but it's nice to have physical buttons as an option.
 
@@ -100,7 +100,7 @@ $148.74 USD Total for 5 boards ($29.75 USD per board)
 
 The [Vancouver, BC, Skytrain PCB](https://github.com/funvill/vancouver-skytrain-pcb) design files can be found on my Github.
 
-<img src='\public\uploads\2024\vancouver-skytrain-pcb-full-size.png' alt='vancouver skytrain pcb full-size' title='vancouver skytrain pcb full-size' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\vancouver-skytrain-pcb-full-size.webp' alt='vancouver skytrain pcb full-size' title='vancouver skytrain pcb full-size' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ### What Went right
 
@@ -110,7 +110,7 @@ In general I am not too happy with this design.
 
 3 of the 5 boards had the same flaws with the LEDs that the Washington Metro map had. I remembered to add test points to the back side of the board that allowed me to bypass the broken LEDs. This allowed me to salvage some of the broken boards.
 
-<img src='\public\uploads\2024\vancouver-skytrain-pcb-4-leds.png' alt='vancouver skytrain pcb ' title='vancouver skytrain pcb ' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\vancouver-skytrain-pcb-4-leds.webp' alt='vancouver skytrain pcb ' title='vancouver skytrain pcb ' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>
 
 In the Vancouver map I put two LEDs for each station. One for the incoming train and one for the outgoing train. Station hubs where two different lines meet I put four LEDs. Most of the LED flaws are on the stations where there are 4 LEDs next to each other.
 
@@ -126,7 +126,7 @@ The silver exposed PCB traces that I used for the water are connected to the gro
 
 The silver exposed PCB traces that I used for the water show finger prints and oil.
 
-<img src='\public\uploads\2024\vancouver-skytrain-pcb-esp32.png' alt='vancouver skytrain pcb esp32' title='vancouver skytrain pcb esp32' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2024\vancouver-skytrain-pcb-esp32.webp' alt='vancouver skytrain pcb esp32' title='vancouver skytrain pcb esp32' style='float: right; border: 1px solid black; margin: 5px; padding: 5px;'>
 I embedded the ESP32 into the board. This seemed like a good idea when designing the board, but it added a lot of the cost of the boards without a lot of value. The Washington DC map has the ESP hot glued to the back of the board so that the front is nice and clean. Having the CPU separate from the board allows for more flexibility.
 
 I didn’t round the corners of the PCB

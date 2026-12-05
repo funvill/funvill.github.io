@@ -1,7 +1,7 @@
 ---
 title: "Glitch in the CounterProductive Button – June 28 to July 4"
 date: 2025-07-04 00:01:00
-slug: glitch-in-the-counterproductive-button–june28-to-july4
+slug: glitch-in-the-counterproductive-button-june28-to-july4
 categories:
   - Projects
 tags:

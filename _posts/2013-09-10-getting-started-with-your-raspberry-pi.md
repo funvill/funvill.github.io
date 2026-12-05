@@ -20,24 +20,24 @@ A good place to start is the <a href="http://www.raspberrypi.org/wp-content/uplo
 
 The Raspberry PI will run several different specialty prepared versions of Linux that have been compiled specifically for the Raspberry PI. The Raspberry PI team have created an image of several different compatible Raspberry PI Operating systems that can fit on a 4gb SD card. They called this image <em>New Out of Box Software </em>(NOOBS) and it can be <a href="http://www.raspberrypi.org/downloads">downloaded from the Raspberry PI</a> main site. The NOOBS Image makes this whole process a lot easier.
 <ol>
-	<li>Format your SD card using the SD Card Association&quot;s formatting tool. <a href="https://www.sdcard.org/downloads/formatter_4/ ">https://www.sdcard.org/downloads/formatter_4/ </a></li>
-	<li>Download the NOOBS image file
+    <li>Format your SD card using the SD Card Association&quot;s formatting tool. <a href="https://www.sdcard.org/downloads/formatter_4/ ">https://www.sdcard.org/downloads/formatter_4/ </a></li>
+    <li>Download the NOOBS image file
 <a href="http://www.raspberrypi.org/downloads">http://www.raspberrypi.org/downloads</a></li>
-	<li>Unpack the NOOBS zip file onto the SD card (in to the root not a sub directory)</li>
-	<li>Insert the SD card in to the Raspberry PI, Connect the monitor, keyboard and power.</li>
+    <li>Unpack the NOOBS zip file onto the SD card (in to the root not a sub directory)</li>
+    <li>Insert the SD card in to the Raspberry PI, Connect the monitor, keyboard and power.</li>
 </ol>
 For this tutorial we will be using the Raspbian OS. Raspbian is an unofficial port of Debian Wheezy and has been specifically modified to work with the Raspberry PI. Its also part of the NOOBS image provided by the Raspberry PI team.
 <ol>
-	<li>On start up you will be asked what OS you want to boot to, Select the Raspbian OS</li>
-	<li>After the Raspbian has been installed, Your Raspberry PI should restart and display the Rasppi-Configuration screen. Select "advanced options" from the menu and change the Host name to something unique. The new hostname will not come in to effect until you restart your device.</li>
-	<li>Before restarting your Raspberry PI, write down its MAC address (HWaddr) and IP address (inet addr)
+    <li>On start up you will be asked what OS you want to boot to, Select the Raspbian OS</li>
+    <li>After the Raspbian has been installed, Your Raspberry PI should restart and display the Rasppi-Configuration screen. Select "advanced options" from the menu and change the Host name to something unique. The new hostname will not come in to effect until you restart your device.</li>
+    <li>Before restarting your Raspberry PI, write down its MAC address (HWaddr) and IP address (inet addr)
 <ol>
-	<li>From the terminal window type
+    <li>From the terminal window type
 <pre><span style="color: #008000;">ifconfig</span></pre>
-<a href="/public/uploads/2013/09/ifconfig.png"><img alt="ifconfig" src="/public/uploads/2013/09/ifconfig-300x151.png" width="300" height="151" /></a></li>
+<a href="/public/uploads/2013/09/ifconfig.webp"><img alt="ifconfig" src="/public/uploads/2013/09/ifconfig-300x151.webp" width="300" height="151" /></a></li>
 </ol>
 </li>
-	<li>Restart your Raspberry PI</li>
+    <li>Restart your Raspberry PI</li>
 </ol>
 <strong>Connecting to your Raspberry PI with SSH (running headless) </strong>
 
@@ -59,7 +59,7 @@ More details: <a href="/raspberry-pi-and-the-gpio-pins/">/raspberry-pi-and-the-g
 
 <strong>Hardware </strong>
 
-<a href="/public/uploads/2013/02/2013-01-31-23.07.11.jpg"><img class="alignright" alt="Home made Raspberry PI GPIO ribbon cable" src="/public/uploads/2013/02/2013-01-31-23.07.11-225x300.jpg" width="225" height="300" /></a>The Raspberry PI has a 26pin mail connector that connects to its GPIO pins. These ribbon cables and breakout boards can be found on <a href="http://www.adafruit.com/products/862">adafruit.com</a> ($2.95) and <a href="https://www.sparkfun.com/products/11489">Sparkfun</a> ($2.95)
+<a href="/public/uploads/2013/02/2013-01-31-23.07.11.webp"><img class="alignright" alt="Home made Raspberry PI GPIO ribbon cable" src="/public/uploads/2013/02/2013-01-31-23.07.11-225x300.webp" width="225" height="300" /></a>The Raspberry PI has a 26pin mail connector that connects to its GPIO pins. These ribbon cables and breakout boards can be found on <a href="http://www.adafruit.com/products/862">adafruit.com</a> ($2.95) and <a href="https://www.sparkfun.com/products/11489">Sparkfun</a> ($2.95)
 
 You can also make your own. <a href="http://www.raspberrypi.org/archives/1404">Hardware lesson with Gert: make your own ribbon cable connector</a>.
 
@@ -67,9 +67,10 @@ You can also make your own. <a href="http://www.raspberrypi.org/archives/1404">
 
 Since I am using <a href="https://bitbucket.org/">bitbucket</a> <a href="https://github.com/funvill/RaspberryPIExamples/tree/master/examples">all my source code is public</a>. I created a few learning scripts to understand how the GPIO pins work on the Raspberry PI. The first script I made was a simple <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/Blinky.py?at=master">blinking LED</a>, just like the <a href="https://gist.github.com/anonymous/4728721">arduino blinking LED script</a>. Next was to read the <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/DigitalRead.py?at=master">current state of a switch</a> and print the results to the screen.
 
-This image was tremendously helpful in figuring out what pins go where<a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.png"><img alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.png" width="300" height="141" /></a>
+This image was tremendously helpful in figuring out what pins go where<a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.webp"><img alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.webp" width="300" height="141" /></a>
 
-<code># Blinkly Script
+```python
+# Blinkly Script
 # This script will blink a LED ON and OFF again.
 #
 # Created on Feb 2, 2013 by Steven Smethurst
@@ -80,13 +81,14 @@ This image was tremendously helpful in figuring out what pins go where<a href=
 #
 from time import sleep
 import RPi.GPIO as GPIO
+
 # print about info
 print "Blinky script, v1.0"
 GPIO.setmode(GPIO.BOARD)
 GPIO.setup(12, GPIO.OUT )
 while 1:
-GPIO.output(12, GPIO.HIGH )
-sleep(1)
-GPIO.output(12, GPIO.LOW )
-sleep(1)
-</code>
+    GPIO.output(12, GPIO.HIGH )
+    sleep(1)
+    GPIO.output(12, GPIO.LOW )
+    sleep(1)
+```

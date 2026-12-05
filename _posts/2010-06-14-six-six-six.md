@@ -13,8 +13,8 @@ A simple gambling game where the object is to bluff your roll on three dice.
 
 <strong>What You Need to Play</strong>
 <ul>
-	<li>3 dice</li>
-	<li>2 or more players</li>
+    <li>3 dice</li>
+    <li>2 or more players</li>
 </ul>
 <strong>How to Play the Game</strong>
 The first player rolls all three dice in a dice cup and looks at the results keeping them secret from the other players.  The player then announces what they rolled (the player may lie about their roll).  The dice are announced highest to lowest with 6,6,6 =18 being the highest roll and 1,1,1=3 being the lowest.

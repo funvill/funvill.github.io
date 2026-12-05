@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/103-chloe.png
+  teaser    : /public/uploads/flockingai/103-chloe.webp
 prompt: kit bashing Lego bird
 midjourney: https://www.midjourney.com/app/jobs/4f40e6d1-41e1-4b72-8c38-b20ebe81a8d9
 instagram: https://www.instagram.com/p/Clq3gN2pvBL/
 twitter: https://twitter.com/FlockingAI/status/1598693482167762947
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02Hm9W3YMeKtnWfrTw8mi3xjtMdCmi2R3i1d7w5A956GLajFWaWJwDrjoSZV6BSEH2l
 gallery: 
-  - /public/uploads/flockingai/103-chloe.png
+  - /public/uploads/flockingai/103-chloe.webp
 ---
 
 The Bricklet, is a magical bird with a kit-bashed body made of Lego with a bright yellow chest and light blue body with a single red spot on its chest. The Bricklet is a voracious eater and loves the sweet taste of fruits and grains. Native to the forested valleys of the Andes mountains, the Bricklet loves to perch in the treetops of tall conifers and use its pointed beak to snap up any morsel of food it finds. When mating season arrives, the male Bricklet will perform a dazzling aerial dance in the sky to attract a mate. The female will lay up to 100 eggs at a time and the differences between male and female Bricklets are quite subtle.

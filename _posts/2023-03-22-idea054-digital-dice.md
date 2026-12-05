@@ -20,7 +20,7 @@ A dice that when rolled shows a random number within a range on a screen
 
 ## Description
 
-<img src="/public/uploads/2023/digital-dice.png" alt="digital-dice" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A six sided dice, each face of the die has a LCD embedded in the face. An accelerometer and battery are hidden inside. The whole die is sealed with epoxy and uses wireless charging to charge the internal battery. When the dice is rolled a random number is shown on the top face between two ranges.
+<img src="/public/uploads/2023/digital-dice.webp" alt="digital-dice" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>A six sided dice, each face of the die has a LCD embedded in the face. An accelerometer and battery are hidden inside. The whole die is sealed with epoxy and uses wireless charging to charge the internal battery. When the dice is rolled a random number is shown on the top face between two ranges.
 
 To program it with a new range, rotate the die to a face then tap it to activate the side
 

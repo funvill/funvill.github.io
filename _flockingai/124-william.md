@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/124-william.png
+  teaser    : /public/uploads/flockingai/124-william.webp
 prompt: manga, full color, a bird that dislikes worms on xmas
 midjourney: https://www.midjourney.com/app/jobs/1db89e1b-9601-4591-a2c4-bbedd2a0999f
 instagram: https://www.instagram.com/p/CmeXZz5hldh/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02dZiMv7fJYS5Sw3NSeuGRDGvcQkHauhZujZt7Q8LDcvojrgxeRWNr1kcHEjhb2DCfl
 gallery: 
-  - /public/uploads/flockingai/124-william.png
+  - /public/uploads/flockingai/124-william.webp
 ---
 
 The Elven Jay is a quirky, exotic bird that is native to the frigid, wintery regions of the Arctic and Antarctic. It is a small, brightly colored bird that is known for its mischievous and playful behavior. It is a full-color, with vibrant blues, greens, and reds that bring a magical touch of life to the cold, white landscape.

@@ -36,7 +36,7 @@ As the shared resources increase and become more desirable. A membership tier co
 
 The property can be used for anything that the group decides is appropriate. A board game group, a smoking room, an art show, store seasonal equipment, billiards/games room, theater room, workshop, parties, etc… Majority vote required for change of usage.
 
-The business can be dissolved with a majority vote and value is split by shareholder amount. 
+The business can be dissolved with a majority vote and value is split by shareholder amount.
 
 ### Example 1
 

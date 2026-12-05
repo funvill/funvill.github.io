@@ -12,14 +12,14 @@ tags:
   - ai
 excerpt: "An e-paper panel that generates and draws a new fish, or an insect, every day on the ESP32-C3 inside it."
 header:
-  teaser: /uploads/2026/daily-fish-panel.jpg
+  teaser: /uploads/2026/daily-fish-panel.webp
 toc: false
 ---
 > A new made-up fish every day, drawn on e-paper
 
 ## Overview
 
-![The e-paper panel held in a hand, showing a line drawing of a fish named Pseuca helus](/uploads/2026/daily-fish-panel.jpg)
+![The e-paper panel held in a hand, showing a line drawing of a fish named Pseuca helus](/uploads/2026/daily-fish-panel.webp)
 
 Daily Fish is a [Seeed Studio XIAO 7.5" ePaper Panel](https://www.seeedstudio.com/XIAO-7-5-ePaper-Panel-p-6416.html) that draws a different fish every day. Each fish is generated from scratch by the [XIAO ESP32-C3](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/) inside the panel, gets a pseudo-Latin species name, and stays on the screen for 24 hours. Then the panel wakes up, makes the next one, and goes back to sleep.
 
@@ -35,19 +35,19 @@ fishdraw builds every line of a fish in memory before drawing it, which takes me
 
 Here is the original on top and the port underneath, for two names.
 
-![Two fish drawn by the original fishdraw, and the same two fish drawn by the C++ port](/uploads/2026/daily-fish-original-vs-port.png)
+![Two fish drawn by the original fishdraw, and the same two fish drawn by the C++ port](/uploads/2026/daily-fish-original-vs-port.webp)
 
 These are the 800x480 images the panel draws.
 
-![A deep-bodied fish with large scales](/uploads/2026/daily-fish-fish-1.png)
+![A deep-bodied fish with large scales](/uploads/2026/daily-fish-fish-1.webp)
 
-![A slender fish with a cross-hatched back](/uploads/2026/daily-fish-fish-2.png)
+![A slender fish with a cross-hatched back](/uploads/2026/daily-fish-fish-2.webp)
 
-![A striped fish](/uploads/2026/daily-fish-fish-3.png)
+![A striped fish](/uploads/2026/daily-fish-fish-3.webp)
 
-![A speckled fish](/uploads/2026/daily-fish-fish-4.png)
+![A speckled fish](/uploads/2026/daily-fish-fish-4.webp)
 
-![A fish with small scales and a forked tail](/uploads/2026/daily-fish-fish-5.png)
+![A fish with small scales and a forked tail](/uploads/2026/daily-fish-fish-5.webp)
 
 ## The insects
 
@@ -57,15 +57,15 @@ fishdraw has no insects, so these are a new generator written for this project i
 
 There are beetles, butterflies and moths, dragonflies and damselflies, bees, wasps and flies, and ants.
 
-![A butterfly with dark wing borders and spots](/uploads/2026/daily-fish-insect-1.png)
+![A butterfly with dark wing borders and spots](/uploads/2026/daily-fish-insect-1.webp)
 
-![A dragonfly](/uploads/2026/daily-fish-insect-2.png)
+![A dragonfly](/uploads/2026/daily-fish-insect-2.webp)
 
-![A long-horned beetle](/uploads/2026/daily-fish-insect-3.png)
+![A long-horned beetle](/uploads/2026/daily-fish-insect-3.webp)
 
-![A striped bee](/uploads/2026/daily-fish-insect-4.png)
+![A striped bee](/uploads/2026/daily-fish-insect-4.webp)
 
-![An ant](/uploads/2026/daily-fish-insect-5.png)
+![An ant](/uploads/2026/daily-fish-insect-5.webp)
 
 ## Using it
 

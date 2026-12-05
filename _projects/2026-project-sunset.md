@@ -12,14 +12,14 @@ tags:
   - vancouver
 excerpt: "A five-year time-lapse of the sunset over Vancouver, one frame every five minutes from a window in Burnaby, starting on the 2026 winter solstice."
 header:
-  teaser: /uploads/2026/project-sunset-oct10-long-exposure.jpg
+  teaser: /uploads/2026/project-sunset-oct10-long-exposure.webp
 toc: false
 ---
 > Five years of sunsets from one window
 
 ## Overview
 
-![A long exposure on my phone from the window on October 10, just after sunset: red cloud over an orange horizon, with two nearby towers in the middle](/uploads/2026/project-sunset-oct10-long-exposure.jpg)
+![A long exposure on my phone from the window on October 10, just after sunset: red cloud over an orange horizon, with two nearby towers in the middle](/uploads/2026/project-sunset-oct10-long-exposure.webp)
 
 My apartment window in Burnaby faces due west, toward downtown Vancouver. The sun sets somewhere in that view every evening, but where it sets moves a long way over the year. In December it goes down left of the city. In June it sets far off to the right, behind the mountains.
 
@@ -53,13 +53,13 @@ I've done long time-lapses before, and they always stopped too early. Something 
 
 ## What it sees
 
-![An hour of the November 17 sunset, from 4:52 pm to 6:04 pm, twelve minutes apart](/uploads/2026/project-sunset-nov17-hour.jpg)
+![An hour of the November 17 sunset, from 4:52 pm to 6:04 pm, twelve minutes apart](/uploads/2026/project-sunset-nov17-hour.webp)
 
 Downtown is about 10 to 12 km away and the mountains behind it are more than 50 km away, so most days there's a layer of haze between the camera and the skyline. Most November days in Vancouver are grey. The camera doesn't care; it keeps them anyway. Picking the good ones comes later.
 
-![Dusk on November 17, 25 minutes after sunset, with the city lights coming on](/uploads/2026/project-sunset-nov17-dusk.jpg)
+![Dusk on November 17, 25 minutes after sunset, with the city lights coming on](/uploads/2026/project-sunset-nov17-dusk.webp)
 
-![The wide camera at night on November 12, before it was turned to its final aim](/uploads/2026/project-sunset-wide-camera-night.jpg)
+![The wide camera at night on November 12, before it was turned to its final aim](/uploads/2026/project-sunset-wide-camera-night.webp)
 
 The nearby towers are blurred in every camera frame I post. The neighbours didn't sign up for a five-year time-lapse.
 
@@ -67,11 +67,11 @@ The nearby towers are blurred in every camera frame I post. The neighbours didn'
 
 The sun sets at about 234° (true north) on the December solstice and about 309° on the June one. That's a 75° swing, and the camera has to see all of it from one spot without moving.
 
-![A chart of where the sun sets over the first year of the run against what each camera can see. The wide camera covers the whole swing; the downtown camera misses early November to early February](/uploads/2026/project-sunset-sun-swing-current.png)
+![A chart of where the sun sets over the first year of the run against what each camera can see. The wide camera covers the whole swing; the downtown camera misses early November to early February](/uploads/2026/project-sunset-sun-swing-current.webp)
 
 The pilot started with a 6 mm lens, about 58° wide. It couldn't see the sunset from late November to mid-January, or for about three months around June ([issue #4](https://github.com/funvill/project-sunshine/issues/4)). The fix is a 3.2 mm lens, now the main camera. Since November 17 it's aimed at about 272°, so the equinox sunset is near the middle of the frame. My estimate is that it sees about 225° to 320°, which leaves about 8° spare past the December sunset and 11° past the June one. The lens has barrel distortion, so the real view is probably a little wider. On November 17 the sun set at about 238°, in the left third of the frame.
 
-![The sun just above the horizon on November 17, left of the downtown skyline, on the 3.2 mm camera](/uploads/2026/project-sunset-nov17-sun-in-frame.jpg)
+![The sun just above the horizon on November 17, left of the downtown skyline, on the 3.2 mm camera](/uploads/2026/project-sunset-nov17-sun-in-frame.webp)
 
 The 6 mm camera now points at downtown instead. It isn't meant to see every sunset.
 

@@ -24,17 +24,17 @@ A staircase tunnel of glowing dried flowers in shards of glass
 
 ## Description
 
-<img src='\public\uploads\2023\rebecca-louise-law.png' alt='rebecca-louise-law' title='rebecca-louise-law' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have a staircase that goes up to the 2nd floor of my townhouse. It's dark with no windows and bad light. Framed photos look terrible but I have found that plastic plants and silk flowers work well. I don’t want to use plastic plants as they look terrible close up and silk flowers are too expensive to buy or make.
+<img src='\public\uploads\2023\rebecca-louise-law.webp' alt='rebecca-louise-law' title='rebecca-louise-law' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have a staircase that goes up to the 2nd floor of my townhouse. It's dark with no windows and bad light. Framed photos look terrible but I have found that plastic plants and silk flowers work well. I don’t want to use plastic plants as they look terrible close up and silk flowers are too expensive to buy or make.
 
 I like having fresh flowers in my house, they are a cheap way of cheering up my place, and there are several florists around me.
 
 Instead of artificial flowers, I was thinking of drying some of the flowers that I am already buying. After I have a few hundred flowers, I can compose them and sandwich them between acrylic plates. The acrylic plates can be placed as an arch over the staircase with a slot lighting behind it. It should look like a tube of glowing flowers.
 
-Something similar to these [flower installation ](https://mymodernmet.com/flower-installation-art-rebecca-louise-law/) by [Rebecca Louise Law ](https://www.rebeccalouiselaw.com/)
+Something similar to these [flower installation](https://mymodernmet.com/flower-installation-art-rebecca-louise-law/) by [Rebecca Louise Law](https://www.rebeccalouiselaw.com/)
 
 The acrylic plates can be cut to form different shapes like diamonds or spades. Each one would have a small LED embedded in it so that it would glow. The power cables can be what suspends it from the ceiling. Something similar to [Glass Cloud](https://www.umbraluxstudio.com/gallery?pgid=kx468gwm-37595e0f-3ae6-4b8a-ab27-f098629bf160) or [Feuillage Lumineux Gold](https://www.umbraluxstudio.com/gallery?pgid=kx468gwm-20c1498e-42f0-4ce1-a19d-6c42c65897a8) by [Umbra Lux Studio](https://www.umbraluxstudio.com/) (Local Vancouver artist)
 
-<img src='\public\uploads\2023\flowers2.png' alt='Flower Press Studio flowers2' title='Flower Press Studio flowers2' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">Many individual hanging acrylic shards with pressed flowers in between will be hard to clean. Imagine dusting this art installation. For ease of cleaning instead of making  individual hanging acrylic shards this could be some large standard glass photo frames/panels with LEDs embedded in the frame to make them glow. Then cleaning would be just like any photo frame.
+<img src='\public\uploads\2023\flowers2.webp' alt='Flower Press Studio flowers2' title='Flower Press Studio flowers2' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">Many individual hanging acrylic shards with pressed flowers in between will be hard to clean. Imagine dusting this art installation. For ease of cleaning instead of making  individual hanging acrylic shards this could be some large standard glass photo frames/panels with LEDs embedded in the frame to make them glow. Then cleaning would be just like any photo frame.
 
 ## Prior art
 

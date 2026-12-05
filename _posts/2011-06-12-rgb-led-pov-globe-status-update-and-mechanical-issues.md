@@ -23,7 +23,7 @@ At <a href="http://www.burningman.com/">burning man</a> 2010 I saw the <a href="
 <strong>Example animations:</strong>
 Click the images to see a simulation.
 
-<a href="http://cwd.co.uk/hbd5000/view.php?id=10"><img class="alignnone size-medium wp-image-1514" title="hbd5000_eg2" src="/public/uploads/2011/06/hbd5000_eg2-300x297.png" alt="" width="180" height="178" /></a> <a href="http://cwd.co.uk/hbd5000/view.php?id=3"><img class="alignnone size-medium wp-image-1515" title="hbd5000_eg3" src="/public/uploads/2011/06/hbd5000_eg3-300x294.png" alt="" width="180" height="176" /></a> <a href="http://cwd.co.uk/hbd5000/view.php?id=9"><img class="alignnone size-medium wp-image-1516" title="hbd5000_eg9" src="/public/uploads/2011/06/hbd5000_eg9-300x294.png" alt="" width="180" height="176" /></a>
+<a href="http://cwd.co.uk/hbd5000/view.php?id=10"><img class="alignnone size-medium wp-image-1514" title="hbd5000_eg2" src="/public/uploads/2011/06/hbd5000_eg2-300x297.webp" alt="" width="180" height="178" /></a> <a href="http://cwd.co.uk/hbd5000/view.php?id=3"><img class="alignnone size-medium wp-image-1515" title="hbd5000_eg3" src="/public/uploads/2011/06/hbd5000_eg3-300x294.webp" alt="" width="180" height="176" /></a> <a href="http://cwd.co.uk/hbd5000/view.php?id=9"><img class="alignnone size-medium wp-image-1516" title="hbd5000_eg9" src="/public/uploads/2011/06/hbd5000_eg9-300x294.webp" alt="" width="180" height="176" /></a>
 
 Please <a href="http://cwd.co.uk/hbd5000/edit.php">generate your own animations</a> with the editor. We need more animations!
 
@@ -39,23 +39,23 @@ At this point I decided to shrink my project down from a 6 foot tall ring to the
 
 I drilled some holes in the rim for wires to run though and buffered the LEDs with expanding foam. Its not pretty but it works surprisingly well.
 
-<a href="/public/uploads/2011/06/IMG_3351.jpg"><img class="alignnone size-thumbnail wp-image-1520" title="IMG_3351" src="/public/uploads/2011/06/IMG_3351-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3354.jpg"><img class="alignnone size-thumbnail wp-image-1521" title="IMG_3354" src="/public/uploads/2011/06/IMG_3354-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3412.jpg"><img class="alignnone size-thumbnail wp-image-1523" title="IMG_3412" src="/public/uploads/2011/06/IMG_3412-150x150.jpg" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2011/06/IMG_3351.webp"><img class="alignnone size-thumbnail wp-image-1520" title="IMG_3351" src="/public/uploads/2011/06/IMG_3351-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3354.webp"><img class="alignnone size-thumbnail wp-image-1521" title="IMG_3354" src="/public/uploads/2011/06/IMG_3354-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3412.webp"><img class="alignnone size-thumbnail wp-image-1523" title="IMG_3412" src="/public/uploads/2011/06/IMG_3412-150x150.webp" alt="" width="150" height="150" /></a>
 
 Next I secured the Led boards, wires and the controller boards to the spokes of the bicycle rim. These components will be spinning at great speeds so I took extra care to make sure that they won't be going anywhere.
 
-<a href="/public/uploads/2011/06/IMG_3415.jpg"><img class="alignnone size-thumbnail wp-image-1524" title="IMG_3415" src="/public/uploads/2011/06/IMG_3415-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3416.jpg"><img class="alignnone size-thumbnail wp-image-1525" title="IMG_3416" src="/public/uploads/2011/06/IMG_3416-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3417.jpg"><img class="alignnone size-thumbnail wp-image-1526" title="IMG_3417" src="/public/uploads/2011/06/IMG_3417-150x150.jpg" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2011/06/IMG_3415.webp"><img class="alignnone size-thumbnail wp-image-1524" title="IMG_3415" src="/public/uploads/2011/06/IMG_3415-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3416.webp"><img class="alignnone size-thumbnail wp-image-1525" title="IMG_3416" src="/public/uploads/2011/06/IMG_3416-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3417.webp"><img class="alignnone size-thumbnail wp-image-1526" title="IMG_3417" src="/public/uploads/2011/06/IMG_3417-150x150.webp" alt="" width="150" height="150" /></a>
 
 Next I attached the bolts to a tuning fork like mount that <em><a href="http://atechodyssey.blogspot.com/">Arthur Hazleden</a></em> a fellow <a href="http://vancouver.hackspace.ca/wp/">Vancouver Hackspace</a> member made for me.
 
-<a href="/public/uploads/2011/06/IMG_3419.jpg"><img class="alignnone size-thumbnail wp-image-1528" title="IMG_3419" src="/public/uploads/2011/06/IMG_3419-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3421.jpg"><img class="alignnone size-thumbnail wp-image-1529" title="IMG_3421" src="/public/uploads/2011/06/IMG_3421-150x150.jpg" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2011/06/IMG_3419.webp"><img class="alignnone size-thumbnail wp-image-1528" title="IMG_3419" src="/public/uploads/2011/06/IMG_3419-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3421.webp"><img class="alignnone size-thumbnail wp-image-1529" title="IMG_3421" src="/public/uploads/2011/06/IMG_3421-150x150.webp" alt="" width="150" height="150" /></a>
 
 Next I made a box out of wood with two pillows bolted to a center brace. A pillow is ball baring mount that should let the center shaft spin freely while saying in position.
 
-<a href="/public/uploads/2011/06/IMG_3425.jpg"><img class="alignnone size-thumbnail wp-image-1531" title="IMG_3425" src="/public/uploads/2011/06/IMG_3425-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3426.jpg"><img class="alignnone size-thumbnail wp-image-1532" title="IMG_3426" src="/public/uploads/2011/06/IMG_3426-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3427.jpg"><img class="alignnone size-thumbnail wp-image-1533" title="IMG_3427" src="/public/uploads/2011/06/IMG_3427-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3428.jpg"><img class="alignnone size-thumbnail wp-image-1534" title="IMG_3428" src="/public/uploads/2011/06/IMG_3428-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3429.jpg"><img class="alignnone size-thumbnail wp-image-1535" title="IMG_3429" src="/public/uploads/2011/06/IMG_3429-150x150.jpg" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2011/06/IMG_3425.webp"><img class="alignnone size-thumbnail wp-image-1531" title="IMG_3425" src="/public/uploads/2011/06/IMG_3425-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3426.webp"><img class="alignnone size-thumbnail wp-image-1532" title="IMG_3426" src="/public/uploads/2011/06/IMG_3426-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3427.webp"><img class="alignnone size-thumbnail wp-image-1533" title="IMG_3427" src="/public/uploads/2011/06/IMG_3427-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3428.webp"><img class="alignnone size-thumbnail wp-image-1534" title="IMG_3428" src="/public/uploads/2011/06/IMG_3428-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3429.webp"><img class="alignnone size-thumbnail wp-image-1535" title="IMG_3429" src="/public/uploads/2011/06/IMG_3429-150x150.webp" alt="" width="150" height="150" /></a>
 
 In this video/pictures you can see the LEDs lit up. I used a C Camp to keep the wheel from falling over. Ignore the voices in the background they are from the scary ally behind Vancouver Hackspace.
 
-<a href="/public/uploads/2011/06/IMG_3433.jpg"><img class="alignnone size-thumbnail wp-image-1537" title="IMG_3433" src="/public/uploads/2011/06/IMG_3433-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3434.jpg"><img class="alignnone size-thumbnail wp-image-1538" title="IMG_3434" src="/public/uploads/2011/06/IMG_3434-150x150.jpg" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3436.jpg"><img class="alignnone size-thumbnail wp-image-1539" title="IMG_3436" src="/public/uploads/2011/06/IMG_3436-150x150.jpg" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2011/06/IMG_3433.webp"><img class="alignnone size-thumbnail wp-image-1537" title="IMG_3433" src="/public/uploads/2011/06/IMG_3433-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3434.webp"><img class="alignnone size-thumbnail wp-image-1538" title="IMG_3434" src="/public/uploads/2011/06/IMG_3434-150x150.webp" alt="" width="150" height="150" /></a> <a href="/public/uploads/2011/06/IMG_3436.webp"><img class="alignnone size-thumbnail wp-image-1539" title="IMG_3436" src="/public/uploads/2011/06/IMG_3436-150x150.webp" alt="" width="150" height="150" /></a>
 
 <iframe width="425" height="349" src="http://www.youtube.com/embed/z-efDKEh8uU" frameborder="0" allowfullscreen></iframe>
 
@@ -80,18 +80,18 @@ With the top mount and the PET-G even if this project does spin honorably out 
 
 <strong>Issues </strong>
 <ul>
-	<li>The bluetooth receiver broke while I was mounting it to the Arduino board. Ordered another one and it should be here 2 days before Maker Faire. If it does not get here in time I will pre program the POV with a single image and use that to demo it.</li>
-	<li>I have no welding skills and I'm reliant on others to do the welds that I need for this project.</li>
-	<li>I have burnt out two used motors testing this project. I have purchased a bran new motor for Maker faire but if it burns out on site I will not be able to replace it.</li>
-	<li>Spinning speed, there is a controversy on what speed I should spin the ring at. Its safer at slower speeds but I will get less frame rate. The POV is not spinning yet so I can not test it at different speeds.</li>
+    <li>The bluetooth receiver broke while I was mounting it to the Arduino board. Ordered another one and it should be here 2 days before Maker Faire. If it does not get here in time I will pre program the POV with a single image and use that to demo it.</li>
+    <li>I have no welding skills and I'm reliant on others to do the welds that I need for this project.</li>
+    <li>I have burnt out two used motors testing this project. I have purchased a bran new motor for Maker faire but if it burns out on site I will not be able to replace it.</li>
+    <li>Spinning speed, there is a controversy on what speed I should spin the ring at. Its safer at slower speeds but I will get less frame rate. The POV is not spinning yet so I can not test it at different speeds.</li>
 </ul>
 <strong>What's left to do </strong>
 <ul>
-	<li>Add the top mount for safety</li>
-	<li>Add the PET-G container for safety</li>
-	<li>Get it spinning</li>
-	<li>Mount the power supply</li>
-	<li>Add the slip ring to transfer power to the wheel.</li>
+    <li>Add the top mount for safety</li>
+    <li>Add the PET-G container for safety</li>
+    <li>Get it spinning</li>
+    <li>Mount the power supply</li>
+    <li>Add the slip ring to transfer power to the wheel.</li>
 </ul>
 &nbsp;
 

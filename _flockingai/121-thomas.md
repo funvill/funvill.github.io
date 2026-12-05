@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/121-thomas.png
+  teaser    : /public/uploads/flockingai/121-thomas.webp
 prompt: BIRD, 2d vector style, christmas cute bird, christmas tree and colorful lights, incredibly high detail, pixar style, vivid color, natural light, simple background with pure color
 midjourney: https://www.midjourney.com/app/jobs/098a7e94-cb95-4ca6-b97d-372b51c4fdf2
 instagram: https://www.instagram.com/p/CmWpArBvIGL/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0BTjNeduuRzkHmjMVNkaQveDm4bXw6WVWU7WMPSsDHpyNaGp5JJtYNrsBDBQHxprQl
 gallery: 
-  - /public/uploads/flockingai/121-thomas.png
+  - /public/uploads/flockingai/121-thomas.webp
 ---
 
 The Illuminated Thrush is a brightly colored bird that is native to the enchanted forest of the North Pole. With its cute appearance and love of Christmas trees and colorful lights, this bird is a favorite among those who celebrate the holiday season.

@@ -21,7 +21,7 @@ Recreate the German Enigma machine cipher device as a kit using PCBs
 
 ## Description
 
-<img src="/public/uploads/2023/enigma-museum.png" alt="enigma-machine" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Enigma machine](https://en.wikipedia.org/wiki/Enigma_machine) is a part of computer history. Germany created and used the Enigma machine during World War 2 as a cipher device to create secret messaging for the war effort.
+<img src="/public/uploads/2023/enigma-museum.webp" alt="enigma-machine" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Enigma machine](https://en.wikipedia.org/wiki/Enigma_machine) is a part of computer history. Germany created and used the Enigma machine during World War 2 as a cipher device to create secret messaging for the war effort.
 
 > The Enigma has an electromechanical rotor mechanism that scrambles the 26 letters of the alphabet. In typical use, one person enters text on the Enigma's keyboard and another person writes down which of the 26 lights above the keyboard illuminated at each key press. If plain text is entered, the illuminated letters are the ciphertext. Entering ciphertext transforms it back into readable plaintext. The rotor mechanism changes the electrical connections between the keys and the lights with each keypress.
 
@@ -35,17 +35,17 @@ The Enigma machine is electro-mechanical using rotors. No processors required. A
 
 The Enigma machine can be broken down into several different parts.
 
-#### Keyboard mechanism
+### Keyboard mechanism
 
 A series of 26 switches that correspond to each letter of the alphabet. This could be created with SMT pushbuttons. In a similar fashion to this project [40% club](https://www.40percent.club/2020/09/smt-assembly.html)
 
-The output of these keys are 27 pin header. 1 pin for +5v, and 26 pins for alphabet. 
+The output of these keys are 27 pin header. 1 pin for +5v, and 26 pins for alphabet.
 
-#### Plugboard
+### Plugboard
 
 26 standard headphone jacks. Using GND and +v for the two wires.
 
-#### Roters
+### Roters
 
 This is the hardest section to reproduce with PCB boards.
 
@@ -57,7 +57,7 @@ Rotating the routers is done manually.
 
 There are 5x rotors, Each router has 26 points on it.
 
-#### Output LEDS
+### Output LEDS
 
 26 LEDs, one LED for each letter of the alphabet.
 

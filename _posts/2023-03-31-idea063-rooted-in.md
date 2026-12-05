@@ -20,7 +20,7 @@ A generated a social media platform for trees in a city.
 
 ## Description
 
-<img src="/public/uploads/2023/akebono-flowering-cherry.png" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Vancouver Open Data](https://opendata.vancouver.ca/) has a dataset for all [public trees on boulevards](https://opendata.vancouver.ca/explore/dataset/street-trees/information/) in the City of Vancouver and provides data on tree coordinates, species and other related characteristics.
+<img src="/public/uploads/2023/akebono-flowering-cherry.webp" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Vancouver Open Data](https://opendata.vancouver.ca/) has a dataset for all [public trees on boulevards](https://opendata.vancouver.ca/explore/dataset/street-trees/information/) in the City of Vancouver and provides data on tree coordinates, species and other related characteristics.
 
 There are over 100,000 trees, each with an ID, and a species name. Kwanzan Flowering Cherry, Pissard Plum, Norway Maple, Crimean Linden, Pyramidal European Hornbeam, Night Purple Leaf Plum, Red Maple, Kobus Magnolia, Bowhall Red Maple, Akebono Flowering Cherry
 
@@ -32,7 +32,7 @@ The conversations could be generated, new messages could pop up on the social ne
 
 The trees should be able to reply to the human comments as if they were a tree with context from what the humans leave. Thanks to [ChatGPT](https://chat-gpt.org/).
 
-<img src="/public/uploads/2023/tree2.png" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The Tree name of each tree should be a pun on their species name and location. Use ChatGPT to help generate the names. All names should be unique and used for key lookups in the database.
+<img src="/public/uploads/2023/tree2.webp" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The Tree name of each tree should be a pun on their species name and location. Use ChatGPT to help generate the names. All names should be unique and used for key lookups in the database.
 
 - Kwanzan Flowering Cherry - Cherry Potter
 - Pissard Plum - Sir Pissard Plum
@@ -49,7 +49,7 @@ The profile pictures can be generated using [Stable Diffusion](https://stabledif
 
 Users of the site should be able to leave the tree's messages. Write on their wall. Give status updates, or upload photos of each of the trees.
 
-<img src="/public/uploads/2023/tree3.png" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>My hope is that giving people a way to interact with the public will make people care about the trees and water them, etc…
+<img src="/public/uploads/2023/tree3.webp" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>My hope is that giving people a way to interact with the public will make people care about the trees and water them, etc…
 
 If this project takes off we can make little dog tags for each tree with a QR code back to the social media page for that tree. Then random people walking by the tree can interact with the tree in front of them.
 

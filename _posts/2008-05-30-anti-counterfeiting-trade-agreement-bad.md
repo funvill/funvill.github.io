@@ -45,12 +45,12 @@ Its also seemed to me that it  attempts to circumvent the democratic process by
 Please please contact your member of parliament and tell them what you think about this.
 <a href="http://webinfo.parl.gc.ca/MembersOfParliament/MainMPsCompleteList.aspx?TimePeriod=Current&amp;Language=E"> List of all parliament members</a>
 <ul>
-	<li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=565&amp;Language=E"> Vancouver East </a></li>
-	<li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=564&amp;Language=E"> Vancouver center</a></li>
-	<li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=562&amp;Language=E">White rock, south surrey: </a></li>
+    <li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=565&amp;Language=E"> Vancouver East </a></li>
+    <li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=564&amp;Language=E"> Vancouver center</a></li>
+    <li><a href="http://webinfo.parl.gc.ca/MembersOfParliament/ProfileConstituency.aspx?Key=562&amp;Language=E">White rock, south surrey: </a></li>
 </ul>
 More information
 <ul>
-	<li><a href="http://www.canada.com/topics/technology/science/story.html?id=ae997868-220b-4dae-bf4f-47f6fc96ce5e&amp;p=2"> Copyright deal could toughen rules governing info on iPods, computers</a></li>
-	<li><a href="http://yro.slashdot.org/article.pl?sid=08/05/26/2312244&amp;from=rss"> Slashdot</a></li>
+    <li><a href="http://www.canada.com/topics/technology/science/story.html?id=ae997868-220b-4dae-bf4f-47f6fc96ce5e&amp;p=2"> Copyright deal could toughen rules governing info on iPods, computers</a></li>
+    <li><a href="http://yro.slashdot.org/article.pl?sid=08/05/26/2312244&amp;from=rss"> Slashdot</a></li>
 </ul>

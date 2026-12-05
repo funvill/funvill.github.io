@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/151-xanthus.png
+  teaser    : /public/uploads/flockingai/151-xanthus.webp
 prompt: swirling void of darkness with a small yellow bird in the center trying to escape , on a white background
 midjourney: https://www.midjourney.com/app/jobs/a9723f18-6873-4f3f-8a0c-ffdb4e154aa9
 instagram: https://www.instagram.com/p/Cnj422PpBV7/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0iL2gNNsPn78fp3rbog9u2GaUpeHmRuSaX9kA7TeFtSwCdT8U1BVZE17czPfx7vNal
 gallery: 
-  - /public/uploads/flockingai/151-xanthus.png
+  - /public/uploads/flockingai/151-xanthus.webp
 ---
 
 The Swirling Shadow Swallow is a mysterious and magical bird native to the shadowy forests of the Otherworld. It has a diet that consists mainly of enchanted fruit and rare herbs, with a particular fondness for moonflower nectar.

@@ -22,21 +22,21 @@ The website for original developer of this project has been shut down. I have mi
 
 <strong>Features</strong>
 <ul>
-	<li>No Database required</li>
-	<li>Upload and go</li>
-	<li>Easy install (just upload the files in the zip)</li>
-	<li>Automatically generates thumbnails</li>
-	<li>Automatically generates gallery structure from file structure</li>
+    <li>No Database required</li>
+    <li>Upload and go</li>
+    <li>Easy install (just upload the files in the zip)</li>
+    <li>Automatically generates thumbnails</li>
+    <li>Automatically generates gallery structure from file structure</li>
 </ul>
 <strong>Minimum Requirements</strong>
 <ul>
-	<li>     PHP 4.0 or better</li>
-	<li>     GD Library, 1.0 or better</li>
+    <li>     PHP 4.0 or better</li>
+    <li>     GD Library, 1.0 or better</li>
 </ul>
 <strong> Recommended Requirements</strong>
 <ul>
-	<li>     PHP 4.0 or better</li>
-	<li>     GD Library, 2.0 or better</li>
-	<li>     File write permission for PHP</li>
-	<li>     mod_rewrite</li>
+    <li>     PHP 4.0 or better</li>
+    <li>     GD Library, 2.0 or better</li>
+    <li>     File write permission for PHP</li>
+    <li>     mod_rewrite</li>
 </ul>

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/149-valentino.png
+  teaser    : /public/uploads/flockingai/149-valentino.webp
 prompt: villian bird who controls electricity, cartoon, duck tails
 midjourney: https://www.midjourney.com/app/jobs/14f21a7d-c5e9-49d9-a792-2bf680b1921b
 instagram: https://www.instagram.com/p/CnevRVDpAGQ/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid02ZG5BK7AdKH7JARvMeQeEczATsEMJ3vHHqhMxvtm7wo44Y8pW286jJfVNZrWWhbVgl
 gallery: 
-  - /public/uploads/flockingai/149-valentino.png
+  - /public/uploads/flockingai/149-valentino.webp
 ---
 
 The Power-Stealing Pigeon is a plump, cartoonish bird with fluffy, duck-like tails and a mischievous glint in its eye. It is native to the lush, tropical forests of the Amazon, where it can often be found sneaking around power plants and stealing electrical energy to feed its insatiable appetite.

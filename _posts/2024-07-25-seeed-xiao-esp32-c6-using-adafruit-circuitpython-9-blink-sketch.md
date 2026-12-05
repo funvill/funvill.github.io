@@ -14,6 +14,7 @@ tags:
   - tutorial
 excerpt: "How to get a Seeed Xiao ESP32-C6 board up and running with Adafruit CircuitPython 9.1.1 and blink an LED."
 ---
+<!-- markdownlint-disable-file MD029 -- numbered steps continue across images on purpose -->
 Note: Skip to the bottom to see the working example
 
 **Long version:**

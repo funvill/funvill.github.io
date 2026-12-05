@@ -15,8 +15,8 @@ excerpt: "A modified herebox.org script that pulls new del.icio.us links into Wo
 
 I made a few changes to the script.
 <ul>
-	<li>Instead of posting the links to my blog right away I posted them with a draft status so I could review and make any necessary changes.</li>
-	<li>I added the Tag links for the <a href="http://www.neato.co.nz/ultimate-tag-warrior/">UltimateWarriorTags</a> plug-in so that my users could look for other posts that they also might be interested in.</li>
+    <li>Instead of posting the links to my blog right away I posted them with a draft status so I could review and make any necessary changes.</li>
+    <li>I added the Tag links for the <a href="http://www.neato.co.nz/ultimate-tag-warrior/">UltimateWarriorTags</a> plug-in so that my users could look for other posts that they also might be interested in.</li>
 </ul>
 The original <a href="http://herebox.org/blog/2006/05/29/361/">herebox.org</a> script can be downloaded from his site. <a href="http://herebox.org/pub/code/yawd-curl-1.0.txt">yawd-curl-1.0 script</a>
 

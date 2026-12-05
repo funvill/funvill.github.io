@@ -49,9 +49,7 @@ const tagColor = (label: string) => {
   /* DS bs-post-row spec: gap 18, padding --space-5, 54px thumb, Badge category, fontSize 19 title */
   <a class="bs-post-row" href={href}>
     <div class="bs-post-row__thumb">
-      <svg viewBox="0 0 100 100" width="24" height="24" aria-hidden="true">
-        <polygon points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38" fill="var(--cyan-400)" />
-      </svg>
+      <span class="bs-star bs-post-row__star" aria-hidden="true"></span>
     </div>
     <div class="bs-post-row__body">
       <div class="bs-post-row__meta">
@@ -64,9 +62,7 @@ const tagColor = (label: string) => {
       <div class="bs-post-row__title">{title}</div>
       {excerpt && <p class="bs-post-row__excerpt">{excerpt}</p>}
     </div>
-    <svg class="bs-post-row__trail" viewBox="0 0 100 100" width="18" height="18" aria-hidden="true">
-      <polygon points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38" fill="var(--gray-300)" />
-    </svg>
+    <span class="bs-star bs-post-row__trail" aria-hidden="true"></span>
   </a>
 ) : (
   /* Full variant: card per post; trailing thumb only when image exists */
@@ -96,9 +92,7 @@ const tagColor = (label: string) => {
       )}
       <span class="bs-readpost">
         Read post
-        <svg class="bs-readpost__star" viewBox="0 0 100 100" width="12" height="12" aria-hidden="true">
-          <polygon points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38" fill="var(--blue-500)" />
-        </svg>
+        <span class="bs-star bs-readpost__star" aria-hidden="true"></span>
       </span>
     </div>
     {image && (
@@ -180,7 +174,10 @@ const tagColor = (label: string) => {
     font-size: var(--fs-sm);
     line-height: var(--lh-relaxed);
   }
-  .bs-post-row__trail { flex: none; }
+  /* Stars are the CSS .bs-star shape, not inline SVG: these rows repeat
+     hundreds of times on the archive pages. */
+  .bs-post-row__star { width: 24px; height: 24px; color: var(--cyan-400); }
+  .bs-post-row__trail { flex: none; width: 18px; height: 18px; color: var(--gray-300); }
 
   /* ──────────────── Full blog row — now a card ──────────────── */
   .bs-blog-row {
@@ -263,7 +260,7 @@ const tagColor = (label: string) => {
     font-weight: var(--fw-semibold);
     font-size: 14px;
   }
-  .bs-readpost__star { transition: transform .25s var(--ease-out); }
+  .bs-readpost__star { width: 12px; height: 12px; color: var(--blue-500); transition: transform .25s var(--ease-out); }
   .bs-blog-row:hover .bs-readpost { color: var(--blue-700); }
   .bs-blog-row:hover .bs-readpost__star { transform: translateX(7px) rotate(72deg) scale(1.15); }
 

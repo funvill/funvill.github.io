@@ -16,7 +16,7 @@ This game is also known as 'Straight Shooter', 'Hearts' or 'Hearts Due'.
 
 <strong>What You Need to Play</strong>
 <ul>
-	<li>6 dice</li>
+    <li>6 dice</li>
 </ul>
 <strong>The Object of the Game</strong>
 To be the first player to reach 100 points.

@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/129-benjamin.png
+  teaser    : /public/uploads/flockingai/129-benjamin.webp
 prompt: manga, full color, a bird that dislikes worms, snow
 midjourney: https://www.midjourney.com/app/jobs/90a029cf-f363-49ba-ac55-898c77373b49
 instagram: https://www.instagram.com/p/CmrPXqlhXfk/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0uj1eg69ZDvfc9cygu97fYJtVZhkiBhSydb5wZEV8Ko1KU7dXqNyPYvn369QFYucl
 gallery: 
-  - /public/uploads/flockingai/129-benjamin.png
+  - /public/uploads/flockingai/129-benjamin.webp
 ---
 
 The Prismatic Warbler is a fascinating species of bird, native to the tropical rainforests of Central and South America. It is a dull-colored bird but when looking for a mate or threatened it will shake and sing sea shanties, and its feathers will light up with a stunning array of colors and patterns.

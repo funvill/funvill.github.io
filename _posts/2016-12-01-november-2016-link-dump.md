@@ -41,12 +41,12 @@ What has interested me in the month of November 2016
 - [Doomsday planning for less crazy folk](http://lcamtuf.coredump.cx/prep/) - When ever doomsday talk starts I point people at this article.
 - [Guerrilla guide to CNC](http://lcamtuf.coredump.cx/gcnc/) - A great guild to setting up a CNC.
 - [What happens to Obama’s @POTUS Twitter account when he’s no longer POTUS](http://time.com/4567113/barack-obama-donald-trump-twitter/) - All his [@POTUS](https://twitter.com/POTUS) tweets will be transferred to a new handle, [@POTUS44](https://twitter.com/POTUS44) and Trump will gain control of this twitter account.
-- [The Oral History Of The Poop Emoji Or, How Google Brought Poop To America](https://www.fastcompany.com/3037803/the-oral-history-of-the-poop-emoji-or-how-google-brought-poop-to-america) 
+- [The Oral History Of The Poop Emoji Or, How Google Brought Poop To America](https://www.fastcompany.com/3037803/the-oral-history-of-the-poop-emoji-or-how-google-brought-poop-to-america)
 - [Master Class](https://www.masterclass.com/) - Masters of their craft teaching others via video tutorial.
 - [Aphorism](https://en.wikipedia.org/wiki/Aphorism) - noun - a pithy observation that contains a general truth, such as, *"if it ain't broke, don't fix it."*.
 - [ESP barebones build environment](https://hackaday.com/2016/11/30/the-esp-a-new-1kb-contender-appears/) - ESP barebones build environment focused on minimizing code size, as little as 131 bytes to boot up and blink an LED. It also “supports” some new, insane clock rates (like 346 MHz) and crazy development cycle speeds.
 - [Adafruit Neopixel Uberguide](https://learn.adafruit.com/adafruit-neopixel-uberguide/power#distributing-power) - A great refresher guild on how to power control WS2811, WS2812 LEDs
-- [Bash on Ubuntu on Windows](https://msdn.microsoft.com/en-us/commandline/wsl/about) - Running Ubuntu user-mode binaries provided by Canonical. This means the command-line utilities are the same as those that run within a native Ubuntu environment. I have been really impressed by bash on windows. 
+- [Bash on Ubuntu on Windows](https://msdn.microsoft.com/en-us/commandline/wsl/about) - Running Ubuntu user-mode binaries provided by Canonical. This means the command-line utilities are the same as those that run within a native Ubuntu environment. I have been really impressed by bash on windows.
 - [STASH](http://stashc.com/) Storage Techniques for Art, Science and History - This website provides information and tools so that institutions of all types, sizes and resource levels can learn how to create safe and appropriate storage solutions. These solutions were written by and for collection care professionals in all fields.
 
 ## Tools
@@ -82,5 +82,6 @@ What has interested me in the month of November 2016
 
 ![Flying hammock](https://i.imgur.com/AVmxAK1.gifv)
 
-- [Slightly Left of Centre](https://www.youtube.com/channel/UCL49vdU-wXNu7RlHCxgHnkw) - [Love The Way You Move (LTWYM)](https://www.youtube.com/watch?v=Wga5A6R9BJg) Official Music Video 
+- [Slightly Left of Centre](https://www.youtube.com/channel/UCL49vdU-wXNu7RlHCxgHnkw) - [Love The Way You Move (LTWYM)](https://www.youtube.com/watch?v=Wga5A6R9BJg) Official Music Video
+
 <iframe width="420" height="315" src="https://www.youtube.com/embed/Wga5A6R9BJg"></iframe>

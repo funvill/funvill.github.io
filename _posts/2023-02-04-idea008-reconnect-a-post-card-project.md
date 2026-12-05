@@ -29,7 +29,7 @@ People are more disconnected than ever, the pandemic has separated us from our c
 
 ### The solution
 
-<img src="/public/uploads/2023/postcards.png" alt="postcards" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>I have a bunch of extra postcards from the [Flocking AI](/projects/2022-flocking-ai/) [Cultural crawl event](/flockingai-eastside-culture-crawl-2022-post-mortem/). I can send them out in packages of 5 to friends and family. Include the following letter as instructions on what to do with the post cards. One of the postcards that I send will be self addressed back to me.
+<img src="/public/uploads/2023/postcards.webp" alt="postcards" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>I have a bunch of extra postcards from the [Flocking AI](/projects/2022-flocking-ai/) [Cultural crawl event](/flockingai-eastside-culture-crawl-2022-post-mortem/). I can send them out in packages of 5 to friends and family. Include the following letter as instructions on what to do with the post cards. One of the postcards that I send will be self addressed back to me.
 
 Letter to include with the post cards
 

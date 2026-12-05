@@ -17,7 +17,7 @@ A macro pad keyboard with most commonly used Emoji as key caps for quick access 
 
 ## Description
 
-<img src="/public/uploads/2023/top-16-emoji.png" alt="Top 16 Emoji" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>The macro pad could be any size with any number of keys but I found a 4x4 (16 keys) macro pad would work the best.
+<img src="/public/uploads/2023/top-16-emoji.webp" alt="Top 16 Emoji" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>The macro pad could be any size with any number of keys but I found a 4x4 (16 keys) macro pad would work the best.
 
 The macro pad can be application aware by using [AutoHotKey](https://www.autohotkey.com/). This would allow posts to have reactions when in Slack or Discord, and type the emoji while in any text application like email.
 
@@ -33,7 +33,7 @@ I am sure that everyone has their own top 16 emoji that they use. Personally min
 
 ## Prior art
 
-<img src="/public/uploads/2023/emoji_macropad_for_discord.png" alt="Emoji_macropad_for_discord" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>What has already been done in this field, where can I draw ideas from,
+<img src="/public/uploads/2023/emoji_macropad_for_discord.webp" alt="Emoji_macropad_for_discord" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>What has already been done in this field, where can I draw ideas from,
 
 - [Emoji Backlit Keycap Set - 61 keys with 6.25 Layout](https://www.etsy.com/ca/listing/1326230451/emoji-backlit-keycap-set-61-keys-with) - Full keyboard set of 61 keys. You cannot select the ones that you want to use, but its pretty good selection.
 - [An Emoji Keyboard Cover for Apple MacBooks and Apple Wireless Keyboards](https://laughingsquid.com/an-emoji-keyboard-cover-for-apple-macbooks-and-apple-wireless-keyboards/) - Plastic mat that goes over top of your MacBooks keyboard. The Emoji are full color but are sized too small and are ugly.

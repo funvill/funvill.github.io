@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/249-rebecca.png
+  teaser    : /public/uploads/flockingai/249-rebecca.webp
 prompt: Everything Is Fine Bird, Manga, Full Color, artistic creative
 midjourney: https://www.midjourney.com/app/jobs/da250e06-3dc7-4df2-8423-7009da6e9e87
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/249-rebecca.png
+  - /public/uploads/flockingai/249-rebecca.webp
 ---
 

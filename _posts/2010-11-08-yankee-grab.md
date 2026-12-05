@@ -13,8 +13,8 @@ Yankee Grab is a dice game based on a game known as Going to Boston, Going to to
 
 <strong>What you Need to Play</strong>
 <ul>
-	<li>3 dice</li>
-	<li>2 or more players</li>
+    <li>3 dice</li>
+    <li>2 or more players</li>
 </ul>
 <strong>How to Play the Game</strong>
 Each player takes turns rolling three dice.

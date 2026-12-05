@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/073-yara.png
+  teaser    : /public/uploads/flockingai/073-yara.webp
 prompt: BIRD, Photography portrait of a family of BIRD Creatures by Lauren Carr, Big Cute Disney eyes, Tropical citrus tree forest scene, cinematic lighting
 midjourney: https://www.midjourney.com/app/jobs/07f64b94-b771-49bc-83de-2cc32f0f25fb
 instagram: https://www.instagram.com/p/Ckdg3xlLacW/
 twitter: https://twitter.com/FlockingAI/status/1587806736563335168
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0JEeqSu9BoQW9c34HnvoaxNqeg3yBHSFrtYTmgKcZ6jtrrtpxD9TEin5saBGEZapal
 gallery: 
-  - /public/uploads/flockingai/073-yara.png
+  - /public/uploads/flockingai/073-yara.webp
 ---
 
 Lemon Birdie is a friendly and outgoing bird that is known to approach humans to say hello. This bird is also playful and loves to chase after insects. The bird has the ability to shoot lemon juice out of its beak to deter predators. Lemon Birdie builds a nest out of straw and twigs. The bird weaves the straw into the twigs to create a sturdy and comfortable nest. Lemon Birdies typically nest in trees, but can also be found nesting in bushes and on the ground. A group of Lemon Birdies is called a squad.

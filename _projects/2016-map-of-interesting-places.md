@@ -10,7 +10,7 @@ tags:
   - ideas
 excerpt: "A Google map of interesting places around the world to visit, added to over time."
 header:
-  teaser: /uploads/teaser_2016_map_of_interesting_places.png
+  teaser: /uploads/teaser_2016_map_of_interesting_places.webp
 ---
 A map of interesting places around the world to vist.
 

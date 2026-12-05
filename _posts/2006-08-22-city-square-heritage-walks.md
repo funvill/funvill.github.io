@@ -11,7 +11,7 @@ tags:
   - journal
 excerpt: "John Atkin leads a two-hour Fairview Slopes heritage walk on August 26 starting at the City Square Mall food court for $10."
 ---
-<a href="/public/uploads/2006/explore.jpg" rel="lightbox"><img src="/public/uploads/2006/explore.jpg" alt="explore.jpg" title="explore.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="188" width="200" /></a>
+<a href="/public/uploads/2006/explore.webp" rel="lightbox"><img src="/public/uploads/2006/explore.webp" alt="explore.jpg" title="explore.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="188" width="200" /></a>
 
 <strong>City Square Heritage Walks</strong>
 

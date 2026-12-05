@@ -16,14 +16,14 @@ tags:
   - ideas
 excerpt: "A daily Midjourney-generated bird image posted to social media, with the top voted birds collected into a printed book."
 header:
-  teaser: /uploads/flockingai/banner.png
+  teaser: /uploads/flockingai/banner.webp
 toc: true
 ---
-<a href='/flockingai/'><img src='/public/uploads/flockingai/facebook-banner.png' style='margin: 10px; padding: 5px; width: 906px;' /></a>
+<a href='/flockingai/'><img alt="Flocking AI banner" src='/public/uploads/flockingai/facebook-banner.webp' style='margin: 10px; padding: 5px; width: 906px;' /></a>
 
 ## What is this
 
-<img src='\public\uploads\2022\002-jackson.png' alt='jackson' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >Flocking AI is a project where I am using Artificial intelligence (AI)/Machine Learning (ML) to generate a "Field guide of imaginary birds".
+<img src='\public\uploads\2022\002-jackson.webp' alt='jackson' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >Flocking AI is a project where I am using Artificial intelligence (AI)/Machine Learning (ML) to generate a "Field guide of imaginary birds".
 
 Every day a new generated bird will be posted to social media (<a href='https://twitter.com/FlockingAI'><i class="fab fa-fw fa-twitter" aria-hidden="true"></i> Twitter</a>, <a href='https://www.instagram.com/flockingai/'><i class="fab fa-fw fa-instagram" aria-hidden="true"></i> Instagram</a>, <a class="btn btn-large" href="https://www.facebook.com/FlockingAI/" target="_blank" title="Follow on Facebook"><span><i class="fab fa-fw fa-facebook" aria-hidden="true"></i> Facebook</span></a>). Using the feedback from social media comments, I improve the process I use to generate the images and the descriptions. Iterating on the idea daily and hopefully getting better over time.
 
@@ -66,12 +66,12 @@ At the end of our conversation I ask the chatbot to summarize what we have talke
 
 **Examples:**
 
-[**Zeng - Sharp Eared Owl**](/flockingai/026-zeng/)<img src='/public/uploads/flockingai/026-zeng.png' alt='Zeng - Sharp Eared Owl' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+[**Zeng - Sharp Eared Owl**](/flockingai/026-zeng/)<img src='/public/uploads/flockingai/026-zeng.webp' alt='Zeng - Sharp Eared Owl' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
 
 - **Keywords:** Large pointed ears, huge eyes, lives on the ground, the feature pattern looks like a jacket, Many different patterns for the jacket feathers, Fuzzy face feathers, Females will have red feathers on their heads
 - **Description:** The Sharp Eared Owl is a ground dwelling Owl with large pointed ears and huge eyes. The feature pattern on their fur looks like a jacket. There are many different patterns for the jacket feathers. The face feathers are fuzzy. Females will have red feathers on their heads. These animals are found in woodlands all over the world.
 
-[**Steven - Eurasian Borrowing duck**](/flockingai/027-steven/)<img src='/public/uploads/flockingai/027-steven.png' alt='Steven - Eurasian Borrowing duck' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+[**Steven - Eurasian Borrowing duck**](/flockingai/027-steven/)<img src='/public/uploads/flockingai/027-steven.webp' alt='Steven - Eurasian Borrowing duck' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
 
 - **Keywords:** Duck that lives in swamps eating fish and grubs. Mostly brown with sporadic colorful feathers, Loves to dig and bathe in dust and dirt. From Europe.
 - **Description:** Eurasian Borrowing ducks are ducks that live in swamps and eat fish and grubs. They are mostly brown with sporadic colorful feathers. They love to dig and bathe in dust and dirt.  Nest in hollowed out tree stumps or borrows. The female lays 8-12 eggs per season. These animals are found in Europe.
@@ -114,7 +114,7 @@ Machine learning is a new exciting field of study that I have been interested in
 
 I've been playing around with these machine learning algorithms and tools for a while and I was looking for a project that I could use these algorithms for. I was hoping for something that I could iterate over a few years so as the algorithms got better you could see the work getting better over time.
 
-My first idea was to make a comic book. Using [OpenIA](https://openai.com/) GPT-3 text generation, I would write up the basic structure of the comic (overarching plot) and then generate the dialog using [GPT-3](https://en.wikipedia.org/wiki/GPT-3), tweaking it as needed. Then I would write a visual description of the scene I was looking at and use [Mid Journey](https://www.midjourney.com/) to generate the image. Then use the standard three layer comic book format, background, people and things, and foreground to create each frame. <img src='/public/uploads/2022/midjourney-cardgame.png' alt='Mid Journey Cardgame' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+My first idea was to make a comic book. Using [OpenIA](https://openai.com/) GPT-3 text generation, I would write up the basic structure of the comic (overarching plot) and then generate the dialog using [GPT-3](https://en.wikipedia.org/wiki/GPT-3), tweaking it as needed. Then I would write a visual description of the scene I was looking at and use [Mid Journey](https://www.midjourney.com/) to generate the image. Then use the standard three layer comic book format, background, people and things, and foreground to create each frame. <img src='/public/uploads/2022/midjourney-cardgame.webp' alt='Mid Journey Cardgame' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
 
 I found it frustrating to generate believable dialog or images in the same style between two different frames.
 
@@ -225,5 +225,5 @@ I did not want people to get confused and think this was a real bird.
 
 - [Stir Cheat Sheet: 5 Eastside Culture Crawl artists using technology and digital tools to catch](https://www.createastir.ca/articles/eastside-culture-crawl-tech-digital#.Y2wo_9IYgFQ.twitter)
 - [2022 Culture Crawl Exhibition Catalogue. Page 1-2](https://issuu.com/culturecrawl/docs/2022_culture_crawl_exhibition_catalogue)
-- [Makerlabs's #culturecrawlcountdown ](https://www.instagram.com/p/Ck9Dv1nOeB0/)
+- [Makerlabs's #culturecrawlcountdown](https://www.instagram.com/p/Ck9Dv1nOeB0/)
 - [Artist Make Me Crawl !-- Vlog 009 Eastside Culture Crawl 2022](https://youtu.be/PkFjPwE_frU?t=284)

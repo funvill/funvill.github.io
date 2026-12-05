@@ -1,7 +1,7 @@
 ---
 title: "(2015) The 100 Day Project"
 date: 2015-01-01 00:00:00
-slug: 2015-The100DayProject
+slug: 2015-the-100-day-project
 categories:
   - Projects
 tags:
@@ -17,7 +17,7 @@ tags:
   - vancouver
 excerpt: "A 2015 run of the 100 Day Project: one small make each day, from a fractal triangle to an arcade button MIDI controller."
 header:
-  teaser: /uploads/teaser_2015_100_day.png
+  teaser: /uploads/teaser_2015_100_day.webp
 ---
 ## The 100 Day Project - 2015
 
@@ -105,7 +105,7 @@ header:
 - [Day 80 - Double 3D printed horn](/day-80-double-3d-printed-horn)
 - [Day 81 - Voronoi tower](/day-81-voronoi-tower)
 - [Day 82 - Visualization of DNA](/day-82-visualization-of-dna)
-- [Day 83 - Mario Coin](/day-83-mario_coin)
+- [Day 83 - Mario Coin](/day-83-mario-coin)
 - [Day 84 - MeeBox](/day-84-meebox)
 - [Day 85 - Mustaches](/day-85-mustaches)
 - [Day 86 - Fox head mask](/day-86-fox-head-mask)
@@ -129,7 +129,7 @@ header:
 
 After the 100 days of project I held a meetup where anyone else that partispated in this project got to show off their projects.
 
-![2015 Vancouver 100 day project meetup group photo](/public/uploads/2015/2015-100day-group-photo.jpg "2015 Vancouver 100 day project meetup group photo")
+![2015 Vancouver 100 day project meetup group photo](/public/uploads/2015/2015-100day-group-photo.webp "2015 Vancouver 100 day project meetup group photo")
 
 ## Photos
 

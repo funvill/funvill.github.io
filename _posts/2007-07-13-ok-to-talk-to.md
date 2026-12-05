@@ -10,7 +10,7 @@ tags:
   - journal
 excerpt: "Ordering an OK Social button for Vancouver, a wearable signal that says strangers are welcome to start a conversation."
 ---
-<a href="http://www.oksocial.org/"><img src="/public/uploads/2007/07/br-button2.thumbnail.jpg" alt="br-button2.jpg" align="right" /></a> I have always had trouble striking up conversation with random people, I like to be introduced to someone first to have the 'Its OK to talk to me' smile and hand shake.
+<a href="http://www.oksocial.org/"><img src="/public/uploads/2007/07/br-button2.thumbnail.webp" alt="br-button2.jpg" align="right" /></a> I have always had trouble striking up conversation with random people, I like to be introduced to someone first to have the 'Its OK to talk to me' smile and hand shake.
 
 I hate getting that unwelcome, confused look that you sometimes get when you try to strike up a conversation with a random somebody and there trying to find out what you are trying to sell them.
 
@@ -24,11 +24,11 @@ Its an interesting idea, I hope it works out and I can't wait to find someone el
 
 <strong>Want to help?</strong>
 <ol>
-	<li>Wear a button. Get one at  info@oksocial.org</li>
-	<li>Give out a bunch of buttons to your friends to wear. Request a bunch of buttons... we&quot;ll give them to you. It's free.</li>
-	<li><a href="http://www.myspace.com/133867493">Visit our MySpace profile</a> and be our friend.</li>
-	<li><a href="http://www.oksocial.org/ok_poster.pdf">Download this simple printable poster</a> and post it somewhere.</li>
-	<li>Send us your suggestions.  info@oksocial.org</li>
-	<li>Blog about us! This really helps to spread the word.</li>
-	<li>Steward OK in your city, school, neighbourhood, etc. Ask us how...</li>
+    <li>Wear a button. Get one at  info@oksocial.org</li>
+    <li>Give out a bunch of buttons to your friends to wear. Request a bunch of buttons... we&quot;ll give them to you. It's free.</li>
+    <li><a href="http://www.myspace.com/133867493">Visit our MySpace profile</a> and be our friend.</li>
+    <li><a href="http://www.oksocial.org/ok_poster.pdf">Download this simple printable poster</a> and post it somewhere.</li>
+    <li>Send us your suggestions.  info@oksocial.org</li>
+    <li>Blog about us! This really helps to spread the word.</li>
+    <li>Steward OK in your city, school, neighbourhood, etc. Ask us how...</li>
 </ol>

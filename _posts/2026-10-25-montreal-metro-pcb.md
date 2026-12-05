@@ -13,6 +13,8 @@ tags:
   - maps
   - canada
 excerpt: "A 160 mm square PCB map of the Montréal Métro with one RGB LED for each of its 73 stations"
+header:
+  teaser: /uploads/2026/montreal-metro-pcb-lit.webp
 ---
 [Project page](/projects/2024-metro-map-pcb/)
 
@@ -22,8 +24,8 @@ After finishing the [Vancouver SkyTrain PCB v3](/vancouver-skytrain-pcb-v3/) I w
 
 The boards were sent to JLCPCB for manufacturing on October 18th, 2026.
 
-<a href='/public/uploads/2026/montreal-metro-pcb-front.png'><img style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/montreal-metro-pcb-front.png" alt="Montréal Métro PCB, front"></a>
-<a href='/public/uploads/2026/montreal-metro-pcb-back.png'><img style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/montreal-metro-pcb-back.png" alt="Montréal Métro PCB, back"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-front.webp'><img style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/montreal-metro-pcb-front.webp" alt="Montréal Métro PCB, front"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-back.webp'><img style="float: left; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2026/montreal-metro-pcb-back.webp" alt="Montréal Métro PCB, back"></a>
 
 <div style="clear: both;"></div>
 
@@ -47,7 +49,7 @@ I used Claude Code to write most of the code for this project. I picked the styl
 
 The first version used the same style as the Vancouver map. A natural map that is 2 times wider than it is tall, 200 mm wide, with the stations in their real locations. Downtown Montreal has three lines crossing in a small area, and there wasn't enough room for the labels.
 
-<a href='/public/uploads/2026/montreal-metro-pcb-natural-map.png'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-natural-map.png" alt="The first natural-map version of the Montréal board"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-natural-map.webp'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-natural-map.webp" alt="The first natural-map version of the Montréal board"></a>
 
 I tried a version that looked like the official STM map with straight lines and 45 degree bends. Then straight lines with rounded corners on top of the real land. I ended up with a square board, straight lines, rounded corners, and the land at its real shape. I changed my mind a lot. Each style was kept as a separate option so I could switch back and forth between them.
 
@@ -77,7 +79,7 @@ I found this one in the JLCPCB gerber viewer after I uploaded the files. The yel
 
 Silkscreen can't be printed where there is no solder mask, and the exposed copper water has no solder mask. JLCPCB removes the silkscreen in those areas. The KiCad 3D render still shows the silkscreen, so it looked fine in every render I had checked. The fix was to add solder mask back over the copper under the silkscreen, with a small gap around it.
 
-<a href='/public/uploads/2026/montreal-metro-pcb-silk-over-water.png'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-silk-over-water.png" alt="Silkscreen over the water before and after the fix"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-silk-over-water.webp'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-silk-over-water.webp" alt="Silkscreen over the water before and after the fix"></a>
 
 ### Parts
 
@@ -87,7 +89,7 @@ I wanted a large capacitor where the power comes in. JLCPCB doesn't have a 100 �
 
 The day after I ordered, JLCPCB sent an email asking me to check the LED polarity on their placement image. Each LED has its VDD pin marked in red. All 73 LEDs had VDD on the +5V pad, so I told them to go ahead.
 
-<a href='/public/uploads/2026/montreal-metro-pcb-jlcpcb-placement.jpg'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-jlcpcb-placement.jpg" alt="JLCPCB's placement check image for the Montréal board"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-jlcpcb-placement.webp'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-jlcpcb-placement.webp" alt="JLCPCB's placement check image for the Montréal board"></a>
 
 ## What to change in the next version
 
@@ -99,7 +101,7 @@ The capacitors next to the LEDs say 10 µF in the schematic, but the part is a 1
 
 The boards arrived. I soldered a XIAO ESP32-C3 on the back instead of the RP2040, and all 73 LEDs worked the first time.
 
-<a href='/public/uploads/2026/montreal-metro-pcb-lit.jpg'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-lit.jpg" alt="The manufactured Montréal Métro PCB with the trains lit up"></a>
+<a href='/public/uploads/2026/montreal-metro-pcb-lit.webp'><img style="max-width: 600px; border: 1px solid black; margin: 5px; padding: 5px;" src="/public/uploads/2026/montreal-metro-pcb-lit.webp" alt="The manufactured Montréal Métro PCB with the trains lit up"></a>
 
 <iframe width="315" height="560" src="https://www.youtube.com/embed/kiOG65WZ1rk" title="Montréal Métro PCB" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 

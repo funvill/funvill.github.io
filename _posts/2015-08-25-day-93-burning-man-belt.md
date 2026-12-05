@@ -16,4 +16,3 @@ excerpt: "A NeoPixel LED belt built for Burning Man that cycles through colour p
 <script async defer src="//platform.instagram.com/en_US/embeds.js"></script>
 
 Led belt I made for #burningman. Using #neopixels. #led #colors #pixel #paterens #rave #glow
-

@@ -13,10 +13,10 @@ By default whenever you make a change to a <a href="http://www.mysql.com/">MySQL
 
 If you want to disable MySQL from creating these binary logs
 <ol>
-	<li>Open "my.ini"</li>
-	<li>Search for this line "<em>log-bin=mysql-bin</em>"</li>
-	<li>Comment this line out "<em><strong><span style="color: #ff0000;">#</span></strong> log-bin=mysql-bin</em>"</li>
-	<li>Save and restart the MySQL database</li>
+    <li>Open "my.ini"</li>
+    <li>Search for this line "<em>log-bin=mysql-bin</em>"</li>
+    <li>Comment this line out "<em><strong><span style="color: #ff0000;">#</span></strong> log-bin=mysql-bin</em>"</li>
+    <li>Save and restart the MySQL database</li>
 </ol>
 You can now safely delete these files from that directory.
 

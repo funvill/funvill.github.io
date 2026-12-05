@@ -9,14 +9,14 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/122-unity.png
+  teaser    : /public/uploads/flockingai/122-unity.webp
 prompt: manga, full color, a bird that dislikes worms on xmas
 midjourney: https://www.midjourney.com/app/jobs/9ba6679c-7246-4be8-9c09-7b6fd4e6de46
 instagram: https://www.instagram.com/p/CmZN0Q5BZ87/
 twitter: 
 facebook: https://www.facebook.com/FlockingAI/posts/pfbid0yE5zdbW81gi2ApQ2bdXXRvVBdnZZ6hr4XmwDsUjspJ3JMeKt6bVDYBhH54tADygHl
 gallery: 
-  - /public/uploads/flockingai/122-unity.png
+  - /public/uploads/flockingai/122-unity.webp
 ---
 
 The Ornamental Oriole is a tiny bird with a green cap and a tan belly, and is known for its dislike of worms. It is native to the snowy mountains of the North Pole, where it can often be found perched on the branches of Christmas trees.

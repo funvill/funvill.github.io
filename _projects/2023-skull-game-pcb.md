@@ -16,10 +16,10 @@ tags:
   - ideas
 excerpt: "The Skull bluffing card game remade as PCB disks, with Midjourney art, manufactured at JLCPCB."
 header:
-  teaser: /uploads/2024/banner-skull.png
+  teaser: /uploads/2024/banner-skull.webp
 toc: false
 ---
-<img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/skull-stack.png" alt="Stack of skull game disks">The Skull Game PCB project was part of the [100 project ideas project #The100DayProject](/projects/2023-100-ideas/) where I tried to come up with a new project every single day for 100 days. The Skull game PCB was idea [025 skull card game](/idea025-skull-card-game/)
+<img style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" src="/public/uploads/2024/skull-stack.webp" alt="Stack of skull game disks">The Skull Game PCB project was part of the [100 project ideas project #The100DayProject](/projects/2023-100-ideas/) where I tried to come up with a new project every single day for 100 days. The Skull game PCB was idea [025 skull card game](/idea025-skull-card-game/)
 
 Skull is one of the best bluffing games. Easy to learn, Quick to play, and a great game for the pub. The rules for this game can be found here [Skull-Game-Rules](https://github.com/funvill/skull-game-pcb/blob/main/Skull%20Game%20Rules.pdf) and a good review of this game can be found on [Shut Up and Sit Down Youtube channel](https://www.youtube.com/watch?v=Cv1_6AfbwlQ)
 
@@ -37,14 +37,14 @@ The original idea notes can be found here [025 skull card game](/idea025-skull-c
 
 ## Designs
 
-|        | Green | Purple | Red | Blue | White | Black |
-|-------:|:-----:|:------:|:---:|:----:|:-----:|:-----:|
-| Flower | <img src="/public/uploads/2024/flower_05.png" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_06.png" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_07.png" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_08.png" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_09.png" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_10.png" alt="Flower skull PCB"> |
-| Skull  | <img src="/public/uploads/2024/skull_05.png" alt="Skull skull PCB">   | <img src="/public/uploads/2024/skull_06.png" alt="Skull skull PCB">   | <img src="/public/uploads/2024/skull_07.png" alt="Skull skull PCB">   | <img src="/public/uploads/2024/skull_08.png" alt="Skull skull PCB">   | <img src="/public/uploads/2024/skull_09.png" alt="Skull skull PCB">   | <img src="/public/uploads/2024/skull_10.png" alt="Skull skull PCB">   |
-| Back   | <img src="/public/uploads/2024/back_05.png" alt="Back skull PCB">     | <img src="/public/uploads/2024/back_06.png" alt="Back skull PCB">     | <img src="/public/uploads/2024/back_07.png" alt="Back skull PCB">     | <img src="/public/uploads/2024/back_08.png" alt="Back skull PCB">     | <img src="/public/uploads/2024/back_09.png" alt="Back skull PCB">     | <img src="/public/uploads/2024/back_10.png" alt="Back skull PCB">     |
+| | Green | Purple | Red | Blue | White | Black |
+| ---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Flower | <img src="/public/uploads/2024/flower_05.webp" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_06.webp" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_07.webp" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_08.webp" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_09.webp" alt="Flower skull PCB"> | <img src="/public/uploads/2024/flower_10.webp" alt="Flower skull PCB"> |
+| Skull | <img src="/public/uploads/2024/skull_05.webp" alt="Skull skull PCB"> | <img src="/public/uploads/2024/skull_06.webp" alt="Skull skull PCB"> | <img src="/public/uploads/2024/skull_07.webp" alt="Skull skull PCB"> | <img src="/public/uploads/2024/skull_08.webp" alt="Skull skull PCB"> | <img src="/public/uploads/2024/skull_09.webp" alt="Skull skull PCB"> | <img src="/public/uploads/2024/skull_10.webp" alt="Skull skull PCB"> |
+| Back | <img src="/public/uploads/2024/back_05.webp" alt="Back skull PCB"> | <img src="/public/uploads/2024/back_06.webp" alt="Back skull PCB"> | <img src="/public/uploads/2024/back_07.webp" alt="Back skull PCB"> | <img src="/public/uploads/2024/back_08.webp" alt="Back skull PCB"> | <img src="/public/uploads/2024/back_09.webp" alt="Back skull PCB"> | <img src="/public/uploads/2024/back_10.webp" alt="Back skull PCB"> |
 
 ## Photos
 
-<img src="/public/uploads/2024/skull_photos_900.jpg" alt="Stack of skull game disks">
+<img src="/public/uploads/2024/skull_photos_900.webp" alt="Stack of skull game disks">
 
-<img src="/public/uploads/2024/skull_photos_440.jpg" alt="Stack of skull game disks"><img src="/public/uploads/2024/skull2_photos_440.jpg" alt="Stack of skull game disks">
+<img src="/public/uploads/2024/skull_photos_440.webp" alt="Stack of skull game disks"><img src="/public/uploads/2024/skull2_photos_440.webp" alt="Stack of skull game disks">

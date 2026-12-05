@@ -12,6 +12,6 @@ excerpt: "A bathroom wastebasket from SnowTone with a lid you seal by dropping i
 ---
 The bin can be sealed by an ordinary magazine, useful for people who like to read on the toilet
 
-<img src="/public/uploads/2007/11/basket-chrome.jpg" />
+<img alt="Chrome wastebasket" src="/public/uploads/2007/11/basket-chrome.webp" />
 
 Designed by <a href="http://www.snowtone.com/pages/dustbin.html">SnowTone</a>

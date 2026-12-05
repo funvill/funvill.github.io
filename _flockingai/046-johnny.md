@@ -10,14 +10,14 @@ tags:
 - MidJourney 
 - Hawk
 header      :
-  teaser    : /public/uploads/flockingai/046-johnny.png
+  teaser    : /public/uploads/flockingai/046-johnny.webp
 prompt: A bird wearing a Badger outfit
 midjourney: https://www.midjourney.com/app/jobs/6fd0a67d-1c6e-4d70-9805-eb86c8abd877
 instagram: https://www.instagram.com/p/CjX_Xtjv-zA/
 twitter: https://twitter.com/FlockingAI/status/1578022270592745473
 facebook: https://www.facebook.com/permalink.php?story_fbid=pfbid02179CVu3CcjcgvTAoumpffDDWHee3tmSVrZAaKTYvNao1r2PLzWGhhE1Kb49NoHH8l&id=100084908943138
 gallery: 
-  - /public/uploads/flockingai/046-johnny.png
+  - /public/uploads/flockingai/046-johnny.webp
 ---
 
 The Badger Hawk is a large bird with the body of a badger and the head of a bird of prey. It is mostly blue, with a white chest and belly. The Badger Hawk is found in North America and builds its nests out of sticks and twigs. This bird is a predator and will eat smaller birds and rodents. The female lays a few eggs at a time. You can tell the difference between male and female Badger Hawks by their size, with the males being much larger. People do not usually keep Badger Hawks as pets. A flock of Badger Hawks a "band." but sometimes is also referred to as "Hooded Terror of the Skies."

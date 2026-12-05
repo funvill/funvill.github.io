@@ -20,7 +20,7 @@ Desktop application UI wrapped around common Windows/Linux/MacOS command line to
 
 ### The problem, “gap”
 
-A lot of computer users are afraid of the command line. It makes them feel uncomfortable and it is intimidating to the point that people just won’t ever even try to use the command line. This same group prefers to use a desktop application then ever touching a command line tool. 
+A lot of computer users are afraid of the command line. It makes them feel uncomfortable and it is intimidating to the point that people just won’t ever even try to use the command line. This same group prefers to use a desktop application then ever touching a command line tool.
 
 There are a lot of wonderfully powerful command line tools that can solve everyday problems. This group is missing out on these tools because of their fear of the command line.
 
@@ -32,11 +32,11 @@ Use the [ElectronJS](https://www.electronjs.org/) framework for apps allows for 
 
 Use a [Material](https://m3.material.io/) as a UI/UX/component framework to create a unified style for the desktop application. [Figma](https://www.figma.com/) supports Material framework for generating great looking frontends. The great thing about using Figma is that you can outsource the UX/UI design to people that are good at it.
 
-Create a single codebase for all the command line tools. The backend of this application creates an API for each tool. The front end interacts with the backend using this API, and the backend performs the actions of the command line tool. 
+Create a single codebase for all the command line tools. The backend of this application creates an API for each tool. The front end interacts with the backend using this API, and the backend performs the actions of the command line tool.
 
 Create a custom UI frontend for each command line tool.
 
-When you push a code change or a new version a CI/CD pipeline is used to build the individual applications for each tool and hard code the front end (users can’t change it) with the same backend. One codebase produces dozens if not hundreds of applications. Each tool would have three separate binaries generated for it (Windows, MacOS, and Linux). 9 tools = 27 separate binaries. 
+When you push a code change or a new version a CI/CD pipeline is used to build the individual applications for each tool and hard code the front end (users can’t change it) with the same backend. One codebase produces dozens if not hundreds of applications. Each tool would have three separate binaries generated for it (Windows, MacOS, and Linux). 9 tools = 27 separate binaries.
 
 Having a single codebase should help with keeping everything feeling cohesive.
 

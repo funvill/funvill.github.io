@@ -9,13 +9,13 @@ tags:
 - Birds
 - MidJourney 
 header      :
-  teaser    : /public/uploads/flockingai/246-omar.png
+  teaser    : /public/uploads/flockingai/246-omar.webp
 prompt: Bird with yellow blood shot eyes, looking into a mirror on drugs, scared, fear and loathing, gonzo, manga, artistic creative
 midjourney: https://www.midjourney.com/app/jobs/155f6630-3caa-494d-8f31-9d53e00d96b0
 instagram: 
 twitter: 
 facebook: 
 gallery: 
-  - /public/uploads/flockingai/246-omar.png
+  - /public/uploads/flockingai/246-omar.webp
 ---
 
