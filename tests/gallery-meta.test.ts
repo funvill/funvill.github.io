@@ -5,6 +5,9 @@ import sharp from 'sharp';
 import { parsePhotoMeta, CATEGORIES, slugFromFile, readableSlug, photoSizeProblems, MAX_PHOTO_BYTES, MAX_PHOTO_EDGE } from '../src/lib/gallery-meta.ts';
 
 const PHOTOS = path.resolve('src/gallery/photos');
+// Two former placeholder exports, kept as known-good samples of an
+// approximate location (mandarin duck) and a hidden one (osprey nest).
+const FIXTURES = path.resolve('tests/fixtures');
 
 function xmp(inner: string, attrs = ''): Buffer {
   return Buffer.from(
@@ -16,8 +19,8 @@ function xmp(inner: string, attrs = ''): Buffer {
   );
 }
 
-async function realMeta(file: string) {
-  const m = await sharp(path.join(PHOTOS, file)).metadata();
+async function realMeta(file: string, dir = FIXTURES) {
+  const m = await sharp(path.join(dir, file)).metadata();
   return { width: m.width!, height: m.height!, exif: m.exif, xmp: m.xmp };
 }
 
@@ -57,6 +60,7 @@ test('location:hidden removes coordinates and the place name', async () => {
 test('a photo with no metadata falls back to the slug and stays safe', () => {
   const r = parsePhotoMeta('quiet-pond.webp', { width: 800, height: 600 }, CATEGORIES);
   assert.equal(r.title, 'Quiet pond');
+  assert.equal(r.hasTitle, false);
   assert.equal(r.description, null);
   assert.deepEqual(r.categories, []);
   assert.equal(r.date, null);
@@ -79,11 +83,20 @@ test('rating, location name and exact coordinates come through without privacy k
   };
   const r = parsePhotoMeta('fern.webp', meta, CATEGORIES);
   assert.equal(r.title, 'Fern & moss');
+  assert.equal(r.hasTitle, true);
   // unknown keyword "green" ignored; category match is case-insensitive; order follows CATEGORIES
   assert.deepEqual(r.categories, ['fungi', 'plants']);
   assert.equal(r.locationName, 'Squamish, Canada');
   assert.equal(r.rating, 3);
   assert.equal(r.date, '2024-06-01T09:15:00');
+});
+
+test('a metadata title that matches the file name still counts as a title', () => {
+  // Owlbum names each file after its title, so the two often match.
+  const meta = { width: 1, height: 1, xmp: xmp('<dc:title><rdf:Alt><rdf:li xml:lang="x-default">Young sparrow in dry grass</rdf:li></rdf:Alt></dc:title>') };
+  const r = parsePhotoMeta('young-sparrow-in-dry-grass.webp', meta, CATEGORIES);
+  assert.equal(r.title, 'Young sparrow in dry grass');
+  assert.equal(r.hasTitle, true);
 });
 
 test('a single keyword (not a list) still counts', () => {
@@ -97,7 +110,7 @@ test('committed photos keep hidden locations out of the file and approximate one
   const fs = await import('node:fs');
   const { default: exifReader } = await import('exif-reader');
   for (const file of fs.readdirSync(PHOTOS).filter((f) => f.endsWith('.webp'))) {
-    const meta = await realMeta(file);
+    const meta = await realMeta(file, PHOTOS);
     const record = parsePhotoMeta(file, meta, CATEGORIES);
     const gps = meta.exif ? (exifReader(meta.exif) as { GPSInfo?: Record<string, unknown> }).GPSInfo : undefined;
     const keywords = meta.xmp?.toString() ?? '';
@@ -125,7 +138,7 @@ test('size limits flag a raw camera file and pass a normal export', () => {
 test('every committed photo is within the size limits', async () => {
   const fs = await import('node:fs');
   for (const file of fs.readdirSync(PHOTOS).filter((f) => f.endsWith('.webp'))) {
-    const { width, height } = await realMeta(file);
+    const { width, height } = await realMeta(file, PHOTOS);
     const problems = photoSizeProblems(fs.statSync(path.join(PHOTOS, file)).size, width, height);
     assert.deepEqual(problems, [], `${file} ${problems.join(' and ')}`);
   }

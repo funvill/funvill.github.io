@@ -11,7 +11,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { CATEGORIES, DEFAULT_CATEGORY_ICON, parsePhotoMeta, photoSizeProblems, readableSlug, type Category, type PhotoRecord } from './gallery-meta';
+import { CATEGORIES, DEFAULT_CATEGORY_ICON, parsePhotoMeta, photoSizeProblems, type Category, type PhotoRecord } from './gallery-meta';
 
 export { CATEGORIES, DEFAULT_CATEGORY_ICON };
 export type { Category };
@@ -44,7 +44,7 @@ async function buildPhoto(key: string, image: ImageMetadata): Promise<GalleryPho
   const thumb = await getImage({ src: image, width: Math.min(THUMB_WIDTH, image.width), format: 'webp', quality: 80 });
 
   const missing: string[] = [];
-  if (record.title === readableSlug(record.slug)) missing.push('title');
+  if (!record.hasTitle) missing.push('title');
   if (!record.description) missing.push('comment');
   if (record.categories.length === 0) missing.push('category');
   if (!record.date) missing.push('date');

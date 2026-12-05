@@ -47,6 +47,7 @@ export type RawMeta = { width: number; height: number; exif?: Buffer; xmp?: Buff
 export type PhotoRecord = {
   slug: string;
   title: string;
+  hasTitle: boolean; // false when the title fell back to the file name
   description: string | null;
   categories: string[];
   date: string | null; // 'YYYY-MM-DDTHH:MM:SS', wall-clock time where the photo was taken
@@ -245,7 +246,9 @@ export function parsePhotoMeta(file: string, raw: RawMeta, categories: Category[
   const gps = exif.GPSInfo ?? {};
 
   const imageDescription = exifText(image.ImageDescription);
-  const title = xmpAlt(descs, 'dc:title') ?? imageDescription?.split('\n')[0].trim() ?? readableSlug(slug);
+  // Owlbum names files after their titles, so compare sources, not text.
+  const metaTitle = xmpAlt(descs, 'dc:title') ?? (imageDescription?.split('\n')[0].trim() || null);
+  const title = metaTitle ?? readableSlug(slug);
   let description = xmpAlt(descs, 'dc:description') ?? imageDescription;
   if (description && description === title) description = null;
 
@@ -287,6 +290,7 @@ export function parsePhotoMeta(file: string, raw: RawMeta, categories: Category[
   return {
     slug,
     title,
+    hasTitle: metaTitle !== null,
     description,
     categories: photoCategories,
     date,

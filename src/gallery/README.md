@@ -117,6 +117,9 @@ exiftool -a -G1 -s src/gallery/photos/great-blue-heron-at-dusk.webp
 ## Removing or replacing a photo
 
 Delete the file, or replace it with a new export of the same name to keep its
-address. The `example-*.webp` files are placeholders made by
-[`scripts/gallery-example.mjs`](../../scripts/gallery-example.mjs) and can be
-deleted once real photos are in.
+address.
+
+The original `example-*.webp` placeholders (made by
+[`scripts/gallery-example.mjs`](../../scripts/gallery-example.mjs)) were removed
+when the first real photos went in. Two of them live on in `tests/fixtures/` as
+known samples of an approximate and a hidden location.
