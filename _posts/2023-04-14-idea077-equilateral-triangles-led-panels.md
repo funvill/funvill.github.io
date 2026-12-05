@@ -24,7 +24,7 @@ Create equilateral triangles LED panels to construct LED polyhedron shapes
 
 ## Description
 
-<img src='\public\uploads\2023\led_cube.webp' alt='led_cube' title='LED Cube by Greg Davill' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">It seems to be a right of passage that people learning how to design PCBs make an LED Cube. 6x identical sides all the same shape. There are a few interesting tricks about wiring it so that the data path flows continuously through all the faces, and you need to leave room for the CPU, battery, and some way of charging it. It's an interesting project that is great for learning.
+<img src='\public\uploads\2023\led_cube.webp' alt="Three LED cubes and an icosahedron displaying colourful patterns on a table, built from LED panels" title='LED Cube by Greg Davill' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">It seems to be a right of passage that people learning how to design PCBs make an LED Cube. 6x identical sides all the same shape. There are a few interesting tricks about wiring it so that the data path flows continuously through all the faces, and you need to leave room for the CPU, battery, and some way of charging it. It's an interesting project that is great for learning.
 
 Instead of a cube with square faces. I was thinking of making a [Equilateral Triangles](https://en.wikipedia.org/wiki/Equilateral_triangle) PCB with an array of LEDs on it. Two equilateral triangles make a square that can be used to make a LED cube. Five equilateral triangles makes a pentagon.
 
@@ -38,7 +38,7 @@ Using equilateral triangles I should be able to make all of the [regular polyhed
 
 With a little more effort the [Kepler–Poinsot polyhedra](https://en.wikipedia.org/wiki/Regular_polyhedron) could also be created using equilateral triangles. They would be physically large and have many faces but it could be done.
 
-<img src='\public\uploads\2023\regular_polyhedron.webp' alt='regular_polyhedron' title='regular_polyhedron from Wikipedia' style="margin: 10px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\regular_polyhedron.webp' alt="Diagram of the Platonic solids and the Kepler-Poinsot polyhedra, shapes buildable from triangular LED panels" title='regular_polyhedron from Wikipedia' style="margin: 10px; border: 1px solid black; padding: 5px">
 
 [Catalan_solid](https://en.wikipedia.org/wiki/Catalan_solid) are also interesting for this idea because they are [face-transitive](https://en.wikipedia.org/wiki/Isohedral_figure) (all of the faces of the object have the same shape) but the shapes aren’t as reckonable as [regular polyhedron](https://en.wikipedia.org/wiki/Regular_polyhedron) by normal people.
 

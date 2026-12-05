@@ -11,7 +11,7 @@ tags:
   - vhs
 excerpt: "First cut of acrylic Christmas ornaments at VHS, with notes on letter counters and font choices to fix."
 ---
-<a href="/public/uploads/2012/11/2012-11-15-22.13.401.webp"><img class="alignright size-medium wp-image-2991" title="2012-11-15 22.13.40" src="/public/uploads/2012/11/2012-11-15-22.13.401-300x175.webp" alt="" width="300" height="175" /></a>
+<a href="/public/uploads/2012/11/2012-11-15-22.13.401.webp"><img class="alignright size-medium wp-image-2991" title="2012-11-15 22.13.40" src="/public/uploads/2012/11/2012-11-15-22.13.401-300x175.webp" alt="Two laser-cut clear acrylic Christmas ornaments with snowflake centres and Happy Holidays text" width="300" height="175" /></a>
 
 I got some time on VHS's laser cuter tonight and was able cut up the first version of the ornaments. They still need some work.
 <ul>

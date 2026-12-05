@@ -21,7 +21,7 @@ A convention badge for BACnet plugfest that is useful for testing
 
 ## Description
 
-<img src="/public/uploads/2023/mstp_lighthouse.webp" alt="mstp_lighthouse" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Goal is to make a conference badge that people can use to test their BACnet equipment with, while at the BACnet Plugfest conference. They should be able to take it home with them as a token of the conference and hopefully use it for something useful.
+<img src="/public/uploads/2023/mstp_lighthouse.webp" alt="Lighthouse diagram of the BACnet MSTP badge showing LED, button and MSTP connector sections" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Goal is to make a conference badge that people can use to test their BACnet equipment with, while at the BACnet Plugfest conference. They should be able to take it home with them as a token of the conference and hopefully use it for something useful.
 
 These badges should also be able to be used as ID tags. The badge should have space for people to enter in their name and company name. These badges should look better then the normal magnetic conference badges that are provided.
 

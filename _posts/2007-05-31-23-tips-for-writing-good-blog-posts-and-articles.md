@@ -10,7 +10,7 @@ tags:
   - ideas
 excerpt: "Twenty-three rules for writing readable blog posts, from snappy headlines to splitting long pieces and crediting sources."
 ---
-<img src="/public/uploads/2007/05/writting.webp" alt="writting.jpg" align="right" /> I try to keep a list of good blog and article writing tips in my head while I am trying to write posts for you. I don&quot;t always follow them all but I try my best.
+<img src="/public/uploads/2007/05/writting.webp" alt="Pencil writing on paper icon for blog writing tips" align="right" /> I try to keep a list of good blog and article writing tips in my head while I am trying to write posts for you. I don&quot;t always follow them all but I try my best.
 In no particular order
 <ol>
     <li><strong>Use bulleted lists</strong> - Bulleted lists help a lot to break up paragraphs and make it easier for online readers. If you bold the fist part of the bulleted list it makes it a lot easier for the users to scan the article and determine if they want to read it.</li>

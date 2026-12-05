@@ -23,7 +23,7 @@ A live interactive translink metro map of Vancouver using LEDs on a PCB
 
 ## Description
 
-<img src="/public/uploads/2023/translink-map.webp" alt="translink-map" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>Create a map of vancouver that shows the Translink skytrain stations with PCB and LEDs.  
+<img src="/public/uploads/2023/translink-map.webp" alt="Map of the Vancouver Translink SkyTrain and rapid transit network" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px"/>Create a map of vancouver that shows the Translink skytrain stations with PCB and LEDs.  
 
 - The tracks between each station will have a series of LEDs that can be illuminated to show where the skytrains are located on the map.
 - The stations will be illustrated and labeled using a silk screen
@@ -34,7 +34,7 @@ A live interactive translink metro map of Vancouver using LEDs on a PCB
 - For the tracks where both the Expo line, and the Millennium line share the same tracks, there would be two sets of LEDs next to each other. Two parallel lines.
 - Use mapbox and open data from [Vancouver's Open Data Portal](https://opendata.vancouver.ca/pages/home/) to create the maps elements like parks, water boards, train tracks, train stations, etc...
 
-<img src="/public/uploads/2023/metrom-circuit.webp" alt="metrom-circuit" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/metrom-circuit.webp" alt="Tokyo JR system map made as a PCB, shown next to a credit card for scale" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

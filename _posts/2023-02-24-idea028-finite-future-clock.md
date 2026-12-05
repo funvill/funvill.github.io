@@ -23,7 +23,7 @@ A large panel of LEDs that shows a progress bar of how much of your life has pas
 
 ### Look and feel
 
-<img src="/public/uploads/2023/finite-future-clock.webp" alt="finite-future-clock" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This device should be A2 paper size (420mm x 594mm). It has a grid of LEDs across its surface.
+<img src="/public/uploads/2023/finite-future-clock.webp" alt="Grid of red and green squares showing years of a life passed and remaining, born April 15, 1983" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>This device should be A2 paper size (420mm x 594mm). It has a grid of LEDs across its surface.
 
 On the top row is “the clock”
 

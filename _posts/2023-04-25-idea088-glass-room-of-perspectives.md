@@ -18,7 +18,7 @@ An art installation where a user enters a room that looks like the inside of a k
 
 ## Description
 
-<img src='\public\uploads\2023\palm-temple-lukejerram.webp' alt='palm-temple-lukejerram' title='palm-temple by Luke Jerram' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">In the middle of a larger room is a glass dome with an entrance. The outer walls of the dome are covered in many different colored glass windows, lenses, mirrored reflections, etc… As someone enters the room they can look out one of the many windows. The window changes their perspective of the outside world either with color or magnification or other lensing, prism effects.
+<img src='\public\uploads\2023\palm-temple-lukejerram.webp' alt="Colourful stained-glass geodesic dome pavilion casting coloured shadows on the ground, inspiration for the glass room" title='palm-temple by Luke Jerram' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">In the middle of a larger room is a glass dome with an entrance. The outer walls of the dome are covered in many different colored glass windows, lenses, mirrored reflections, etc… As someone enters the room they can look out one of the many windows. The window changes their perspective of the outside world either with color or magnification or other lensing, prism effects.
 
 The other people can walk around the outside of the dome and look inwards towards the people inside. The people inside the dome can look outwards.
 

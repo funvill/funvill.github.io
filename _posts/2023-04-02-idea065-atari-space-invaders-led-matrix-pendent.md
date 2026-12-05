@@ -23,7 +23,7 @@ A necklace penchant that has a LED matrix that displays Atari Space Invaders ani
 
 ## Description
 
-<img src='\public\uploads\2023\space-invaders.gif' alt='space-invaders.gif' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >I made a few [Atari Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) animation LED Matrix pendants in 2012 after reading a HackADay post about them. [Led Matrix Pendants](https://hackaday.com/2012/10/12/led-matrix-pendants/). They used a full size LED matrix with an ATTiny DIP chip. It wasn’t very comfortable to wear and the batteries (2x AA) were heavy to wear around your neck.
+<img src='\public\uploads\2023\space-invaders.gif' alt="Three red LED matrix pendants animating Atari Space Invaders sprites on a wooden table" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >I made a few [Atari Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) animation LED Matrix pendants in 2012 after reading a HackADay post about them. [Led Matrix Pendants](https://hackaday.com/2012/10/12/led-matrix-pendants/). They used a full size LED matrix with an ATTiny DIP chip. It wasn’t very comfortable to wear and the batteries (2x AA) were heavy to wear around your neck.
 
 A lot has changed and a new version of these pendants could be made using modern techniques using tiny LEDs picked and placed onto a custom PCB board.
 
@@ -35,7 +35,7 @@ Instead of a coin cell holder, wires could be connected to the battery leads and
 
 ## Prior art
 
-<img src='\public\uploads\2023\e-aster.webp' alt='e-aster.png' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+<img src='\public\uploads\2023\e-aster.webp' alt="E-aster round LED board with 61 RGB LEDs glowing in a flower-like pattern, prior art for the pendant" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
 
 - [e-aster](https://www.tindie.com/products/warmbit/e-aster/?pt=ac_prod_search) - a beautiful 48mm circular disc with 61 WS2812B-2020 RGB LEDs
 - [Fibonacci64 RGB LED Disc with inner and outer Voronoi](https://www.youtube.com/watch?v=lkAKGvGanKs) by [Evil Genius Labs](https://www.evilgeniuslabs.org/). Also see the [Lux Lavalier](https://www.evilgeniuslabs.org/lux-lavalier)

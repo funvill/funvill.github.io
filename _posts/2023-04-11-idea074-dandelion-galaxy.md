@@ -19,7 +19,7 @@ An art installation of a sphere of LEDS that show the night sky from outside ear
 
 ## Description
 
-<img src='\public\uploads\2023\dandelion-seedhead.webp' alt='dandelion-seedhead' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">This sculpture looks like a seed head of a dandelion with LEDs at the tips of each seed pod that represent stars in consultations from the perspective of a satellite outside the galaxy looking inwards to Earth.
+<img src='\public\uploads\2023\dandelion-seedhead.webp' alt="Dandelion seed head with a bright light glowing at its centre" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">This sculpture looks like a seed head of a dandelion with LEDs at the tips of each seed pod that represent stars in consultations from the perspective of a satellite outside the galaxy looking inwards to Earth.
 
 At the center there is a solid sphere that represents earth. It should be about 1 Meter wide, and reflective.
 
@@ -29,7 +29,7 @@ At the end of each stainless steel tube there is a bundle of wires that spread o
 
 At the end of each wire there is an individually addressable RGB LED.
 
-<img src='\public\uploads\2023\palm-springs-art-museum.webp' alt='palm-springs-art-museum.png' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">A single large tube should come out of the central core to the base. This holds up the entire sculpture in the air and provides a pathway for the electrical wires. This should look like a dandelion stem.
+<img src='\public\uploads\2023\palm-springs-art-museum.webp' alt="Starburst chandelier with glowing bulbs on long rods hanging in the Palm Springs Art Museum" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px">A single large tube should come out of the central core to the base. This holds up the entire sculpture in the air and provides a pathway for the electrical wires. This should look like a dandelion stem.
 
 At first glance the whole sculpture should look like a giant dandelion with thousands of LEDS shimmering in blue, white, yellow, orange, and red.
 
@@ -37,7 +37,7 @@ The LEDs represent the stars in the night sky. They are arranged in roughly the 
 
 On a timer a constellation is revealed by dimming all the other LEDs and illuminating the stars in the constellation. The constellation stays illuminated for 1 mins then all the LEDs return to their original illumination before the whole process repeats. There are [88 International Astronomical Union recognized constellations](https://www.constellation-guide.com/what-is-a-constellation/how-many-constellations-are-there/) so the whole process would take about 88*2=176 min or Just under 2 hours to complete.
 
-<img src='\public\uploads\2023\dandelion-drawing.webp' alt='dandelion-drawing' style="margin: 10px; max-width: 800px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\dandelion-drawing.webp' alt="Hand-drawn sketch of a dandelion-shaped LED sculpture with a stick figure standing beside it for scale" style="margin: 10px; max-width: 800px; border: 1px solid black; padding: 5px">
 
 ## Prior art
 

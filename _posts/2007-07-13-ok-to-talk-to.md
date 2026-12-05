@@ -10,7 +10,7 @@ tags:
   - journal
 excerpt: "Ordering an OK Social button for Vancouver, a wearable signal that says strangers are welcome to start a conversation."
 ---
-<a href="http://www.oksocial.org/"><img src="/public/uploads/2007/07/br-button2.thumbnail.webp" alt="br-button2.jpg" align="right" /></a> I have always had trouble striking up conversation with random people, I like to be introduced to someone first to have the 'Its OK to talk to me' smile and hand shake.
+<a href="http://www.oksocial.org/"><img src="/public/uploads/2007/07/br-button2.thumbnail.webp" alt="Two round white OK Social buttons with OK in a speech bubble" align="right" /></a> I have always had trouble striking up conversation with random people, I like to be introduced to someone first to have the 'Its OK to talk to me' smile and hand shake.
 
 I hate getting that unwelcome, confused look that you sometimes get when you try to strike up a conversation with a random somebody and there trying to find out what you are trying to sell them.
 

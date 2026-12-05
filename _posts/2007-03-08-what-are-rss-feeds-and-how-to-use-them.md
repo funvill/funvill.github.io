@@ -32,6 +32,6 @@ Some popular feed readers include
 
 The RSS feed for this website can be found on the site bar "<a href="http://feeds.feedburner.com/Abluestar">subscribe to RSS feed</a>"
 A list of all the feeds that I regularly read can be found in my opml (Outline Processor Markup Language) file.
-<a href="/public/uploads/2007/03/03-08-2007.opml"><img alt="" src="http://www.abluestar.com/images/opml-icon-16x16.png" style="border-style: none; border-width: 0px; margin: 0px 2px; padding: 0px" />My current feeds</a>
+<a href="/public/uploads/2007/03/03-08-2007.opml"><img alt="OPML icon for the list of RSS feeds" src="http://www.abluestar.com/images/opml-icon-16x16.png" style="border-style: none; border-width: 0px; margin: 0px 2px; padding: 0px" />My current feeds</a>
 
 Other popular sites that provide RSS feeds, <a href="http://www.feedburner.com/">Feedburner</a>

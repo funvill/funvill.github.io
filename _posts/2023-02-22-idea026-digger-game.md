@@ -90,11 +90,11 @@ These are the physical things in the game.
 This is the map at the start of the game, Each player has a gravel pit and a digger.
 The Gravel resource counter has a “1” in it.
 
-<img src="/public/uploads/2023/digger_turn1.webp " alt="digger_turn1" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/digger_turn1.webp " alt="Starting map of the digger game showing each player's gravel pit and digger" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 #### After a few turns
 
-<img src="/public/uploads/2023/digger_few_turns.webp " alt="digger_few_turns" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/digger_few_turns.webp " alt="Digger game map after a few turns, with diggers placed on resource tiles" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ### Rules
 

@@ -9,7 +9,7 @@ tags:
   - ideas
 excerpt: "Review of Steve Jackson's card game Munchkin, where you kill monsters, steal treasure, and race to level 10."
 ---
-<a href="/public/uploads/2007/05/munchkin.webp"><img src="/public/uploads/2007/05/munchkin_1.webp" alt="munchkin_1.jpg" title="munchkin_1.jpg" align="right" border="0" height="300" width="207" /></a><strong>Play time:</strong> 1 hour
+<a href="/public/uploads/2007/05/munchkin.webp"><img src="/public/uploads/2007/05/munchkin_1.webp" alt="Munchkin card game box cover with a horned cartoon character holding a chainsaw" title="munchkin_1.jpg" align="right" border="0" height="300" width="207" /></a><strong>Play time:</strong> 1 hour
 <strong>Players: </strong>3-6*
 <strong>Set up time:</strong> 5min
 <strong>Ages: </strong>16-up

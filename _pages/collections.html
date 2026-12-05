@@ -28,7 +28,7 @@ You can find out more about my <a href='/blog'>blog posts here</a>.
         <div class="archive__item-teaser">
           {% if post.header.teaser %}
             {% capture teaser %}{{ post.header.teaser }}{% endcapture %}
-            <img src="{{ teaser | relative_url }}">
+            <img alt="" src="{{ teaser | relative_url }}">
           {% endif %}
         </div>
         <h2 class="archive__item-title no_toc" itemprop="headline"><a href="{{ post.url | relative_url }}" rel="permalink">{{ post.title }}</a></h2>

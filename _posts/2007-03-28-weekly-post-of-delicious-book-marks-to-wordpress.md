@@ -11,7 +11,7 @@ tags:
   - bookmark
 excerpt: "A modified herebox.org script that pulls new del.icio.us links into Wordpress once a week as draft posts with tag links."
 ---
-<img src="/public/uploads/2007/03/delicious-icon.gif" alt="delicious-icon.gif" align="right" />Thank to the help of <a href="http://herebox.org/blog/2006/05/29/361/">herebox.org</a> I was able to add the ability to get new links from my del.icio.us account and post them on this site once a week. the script uses curl instead of fopen which is much more secure.
+<img src="/public/uploads/2007/03/delicious-icon.gif" alt="Del.icio.us logo of black, white, blue and grey squares" align="right" />Thank to the help of <a href="http://herebox.org/blog/2006/05/29/361/">herebox.org</a> I was able to add the ability to get new links from my del.icio.us account and post them on this site once a week. the script uses curl instead of fopen which is much more secure.
 
 I made a few changes to the script.
 <ul>

@@ -37,7 +37,7 @@ For most of my projects I have moved on to using the [Adafruit HUZZAH32 - ESP32 
 
 The hardware is a $3 [Wemos d1 mini](https://www.aliexpress.com/store/product/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266/1331105_32529101036.html?spm=2114.12010608.0.0.7a2e719fe6cHq2)
 
-<img src="/public/uploads/WEMOSD1.webp" alt="WEMOSD1" />
+<img src="/public/uploads/WEMOSD1.webp" alt="Wemos D1 mini ESP8266 board, the controller for the stained glass windows" />
 
 I am using the [ESP826 arduino core library](https://github.com/esp8266/Arduino), and [FastLED](https://github.com/FastLED/FastLED).  
 

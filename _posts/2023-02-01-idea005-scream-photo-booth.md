@@ -23,7 +23,7 @@ This should reduce people's ability to try and look cute or presentable, and ins
 
 Afterwards I would print out the photo using a portable photo printer like [Canon SELPHY CP1000](https://en.canon-me.com/for_home/product_finder/printers/direct_photo/selphy_cp1000/)
 
-<img src="/public/uploads/2023/scream-photo-booth-drawing.webp" alt="scream-photo-booth-drawing" style="margin: 10px; max-width: 900px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/scream-photo-booth-drawing.webp" alt="Hand-drawn sketch of a scream photo booth room with a TV, camera and door" style="margin: 10px; max-width: 900px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

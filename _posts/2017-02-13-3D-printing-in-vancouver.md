@@ -40,7 +40,7 @@ I personally use a [Wanhao Duplicator i3](https://www.3dhubs.com/3d-printers/wan
 
 The best way to learn is by doing. [Maker Labs](http://www.makerlabs.com/) runs a [3D printing & scanning course](http://www.makerlabs.com/calendar/) every few weeks. The course goes though the basics of several different types of 3D printers and how to operate them. This course is open to youths as well as adults.
 
-![3D604](/public/uploads/3d604.webp "3D604")
+![Logo for 3D604, the Vancouver 3D printing meetup, in green 3D letters](/public/uploads/3d604.webp "3D604")
 
 After you know how to use a 3D printer, the next thing is to join a community and talk with the experts. [3D604](https://groups.google.com/forum/#!forum/3d604) is the local 3D Printer meetup run by [John Biehler](http://johnbiehler.com/about/) one of the leading experts in the 3D printing industry. (*Named [Top 100 Innovator in 3D Printing](http://sparkah.com/top-3d-printing-innovators-from-nyc-to-paris-and-hong-kong/), and [Top 20 Influencer in 3D Printing](http://www.robo3dprinter.com/blogs/news/14756565-the-top-20-3d-printing-influencers-worldwide)*). I also suggest joining this [3d Printing group](https://www.facebook.com/groups/WanhaoDi3/) on facebook. Its great to see all the amazing things that people make each day with their 3D printers.
 

@@ -11,7 +11,7 @@ tags:
   - review
 excerpt: "Building a simple sensor-reading Android app with Google App Inventor, and the features I wish it had."
 ---
-<a href="/public/uploads/2010/12/app_view.webp"><img class="alignright size-full wp-image-1171" title="app_view" src="/public/uploads/2010/12/app_view.webp" alt="" width="279" height="563" /></a><a href="http://appinventor.googlelabs.com/">App inventor for android</a> was just recently released for everyone to play with. I looked in to it hoping I could create a simple <a href="http://www.everydayfiction.com/">EveryDayFiction</a> feed reader app but it doesn't seem to support <em>Get RSS feed</em> just yet.
+<a href="/public/uploads/2010/12/app_view.webp"><img class="alignright size-full wp-image-1171" title="app_view" src="/public/uploads/2010/12/app_view.webp" alt="Android emulator running a Sensor net app from App Inventor, showing accelerometer and location readings" width="279" height="563" /></a><a href="http://appinventor.googlelabs.com/">App inventor for android</a> was just recently released for everyone to play with. I looked in to it hoping I could create a simple <a href="http://www.everydayfiction.com/">EveryDayFiction</a> feed reader app but it doesn't seem to support <em>Get RSS feed</em> just yet.
 
 So I created a simple sensor reading app that reads all the sensors on the phone and displays them raw to the users. (Note the sensors are all zero because its running in emulation)
 
@@ -25,6 +25,6 @@ A few missing features that I was wishing for while building this app.
 </ul>
 Interesting idea, but I don't see to many people making killer apps with this software.
 
-<a href="/public/uploads/2010/12/blocksEditor.webp"><img class="alignnone size-thumbnail wp-image-1169" title="blocksEditor" src="/public/uploads/2010/12/blocksEditor-150x150.webp" alt="" width="150" height="150" /></a>
+<a href="/public/uploads/2010/12/blocksEditor.webp"><img class="alignnone size-thumbnail wp-image-1169" title="blocksEditor" src="/public/uploads/2010/12/blocksEditor-150x150.webp" alt="App Inventor blocks editor with connected code blocks" width="150" height="150" /></a>
 
 <a href="/public/uploads/2010/12/Sensors_b001.zip">Download example</a>

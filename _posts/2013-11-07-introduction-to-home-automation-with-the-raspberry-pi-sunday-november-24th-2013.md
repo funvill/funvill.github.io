@@ -24,7 +24,7 @@ RVSP on <a href="https://plus.google.com/u/0/events/cjjqunp7nflsoqtuafkuhre2dms"
 <strong>Cost:</strong>
 Free for VHS members
 
-<img class="alignright size-medium wp-image-2614" title="raspberry_pi_logo1" alt="" src="http://vancouver.hackspace.ca/wp/wp-content/uploads/2013/11/raspberry_pi_logo1-246x300.png" width="246" height="300" />
+<img class="alignright size-medium wp-image-2614" title="raspberry_pi_logo1" alt="Logo for Raspberry Pi" src="http://vancouver.hackspace.ca/wp/wp-content/uploads/2013/11/raspberry_pi_logo1-246x300.png" width="246" height="300" />
 
 <strong>Where:</strong>
 VHS 270 East 1st (The Bunker)

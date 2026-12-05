@@ -17,7 +17,7 @@ Using magnets coils to levitate the mouse in the air, and 9 degrees of freedom s
 
 ## Description
 
-<img src='\public\uploads\2023\magnetic-levitation-plant.webp' alt='magnetic-levitation-plant' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >When designing 3D models it can be useful to use a 3D mouse to easily navigate in 3D space. These tend to look like a joystick that allows for pushing in and out for zoning, and twisting left and right rotation.
+<img src='\public\uploads\2023\magnetic-levitation-plant.webp' alt="Potted plant in a white geometric pot levitating above a wooden magnetic base" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >When designing 3D models it can be useful to use a 3D mouse to easily navigate in 3D space. These tend to look like a joystick that allows for pushing in and out for zoning, and twisting left and right rotation.
 
 What I propose is to use two magnetic coils to levitate a cube in space. This is commoditized already and you often see it in levitating potted air plants. [Magnetic Levitation: The New Way to Grow and Care for Your Plants](https://discover.hubpages.com/living/Magnetic-Levitation-The-New-Way-to-Grow-and-Care-for-Your-Plants)
 

@@ -28,7 +28,7 @@ Then I created a series of sets for each different geometry within the pattern.
 
 For example: Star #1 = 3,4,9,14,13,10,3. Star #4 = 27,28,31,38,37,32. Cube #5=15,16,20. Cube #8=24,25,33
 
-<img src="/public/uploads/stainglasswindow_legend_SubSet.webp" alt="legend_SubSet" />
+<img src="/public/uploads/stainglasswindow_legend_SubSet.webp" alt="Diagram of the stained glass panel diamonds numbered 0 to 41, with star and cube groups coloured yellow, green and blue" />
 
 Next I create a series of function for each type of pattern. The functions take a set of offsets, the transition speed, the color pallet as parameters. These parameters are randomized each time the function is called and should produce a different pattern each time the panel is started up. Theoretically there should be in the order of 65 million different patterns, but realistically there is only a few hundred visibly different patterns for each panel
 

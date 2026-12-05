@@ -17,7 +17,7 @@ tags:
   - tutorial
 excerpt: "Looking back at 100 days of daily project ideas in 2023, what got built, what got scrapped, and why I burned out doing it."
 ---
-<img src='\public\uploads\2023\100dayproject.webp' alt='100dayproject' title='100dayproject'>
+<img src='\public\uploads\2023\100dayproject.webp' alt="Hand-lettered poster asking what you could do with 100 days of making, with project ideas around it" title='100dayproject'>
 
 A [100 days project](https://www.the100dayproject.org/) is where you make something for 100 days straight. Where the goal is to make something every single day rather than trying to make something perfect. It’s not about fetishizing finished products—it’s about the process.
 

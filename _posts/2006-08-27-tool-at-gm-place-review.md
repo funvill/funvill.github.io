@@ -11,7 +11,7 @@ tags:
   - journal
 excerpt: "Tool at GM Place opened with Stinkfist and closed with Vicarious, backed by projector visuals, rotating overhead light rings, and mirror-bounced lasers."
 ---
-<a href="/public/uploads/2006/MUS_Concerts2_2018.webp" rel="lightbox"><img src="/public/uploads/2006/MUS_Concerts2_2018.webp" alt="MUS_Concerts2_2018.jpg" title="MUS_Concerts2_2018.jpg" style="margin: 5px 10px; padding: 3px" border="2" height="200" width="133" /></a>
+<a href="/public/uploads/2006/MUS_Concerts2_2018.webp" rel="lightbox"><img src="/public/uploads/2006/MUS_Concerts2_2018.webp" alt="Tool singer on stage under green light during the GM Place concert" title="MUS_Concerts2_2018.jpg" style="margin: 5px 10px; padding: 3px" border="2" height="200" width="133" /></a>
 Erich Saide photo.
 
 <strong>Tool at GM Place Review </strong>

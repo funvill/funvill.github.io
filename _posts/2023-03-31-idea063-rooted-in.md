@@ -20,7 +20,7 @@ A generated a social media platform for trees in a city.
 
 ## Description
 
-<img src="/public/uploads/2023/akebono-flowering-cherry.webp" alt="akebono-flowering-cherry" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Vancouver Open Data](https://opendata.vancouver.ca/) has a dataset for all [public trees on boulevards](https://opendata.vancouver.ca/explore/dataset/street-trees/information/) in the City of Vancouver and provides data on tree coordinates, species and other related characteristics.
+<img src="/public/uploads/2023/akebono-flowering-cherry.webp" alt="AI-generated sticker designs of red maple trees with cartoon faces, concepts for the RootedIn tree social network" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The [Vancouver Open Data](https://opendata.vancouver.ca/) has a dataset for all [public trees on boulevards](https://opendata.vancouver.ca/explore/dataset/street-trees/information/) in the City of Vancouver and provides data on tree coordinates, species and other related characteristics.
 
 There are over 100,000 trees, each with an ID, and a species name. Kwanzan Flowering Cherry, Pissard Plum, Norway Maple, Crimean Linden, Pyramidal European Hornbeam, Night Purple Leaf Plum, Red Maple, Kobus Magnolia, Bowhall Red Maple, Akebono Flowering Cherry
 

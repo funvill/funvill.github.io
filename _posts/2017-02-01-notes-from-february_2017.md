@@ -82,7 +82,7 @@ Some of the things that I have found interesting in February 2017.
 ## Projects
 
 - [Mongoose OS](https://mongoose-os.com/) - An open source Operating System for the Internet of Things. Supported microcontrollers: ESP32, ESP8266, STM32, TI CC3200, Amazon AWS IoT integrated
-- [Data Clock (Cloud + Amazon Echo + LED's = Artistic Data!)](https://www.instructables.com/id/Data-Clock-Cloud-Amazon-Echo-LEDs-Artistic-Data/) CNC clock with IoT functions ![Clock](/public/uploads/clock.webp "Clock")
+- [Data Clock (Cloud + Amazon Echo + LED's = Artistic Data!)](https://www.instructables.com/id/Data-Clock-Cloud-Amazon-Echo-LEDs-Artistic-Data/) CNC clock with IoT functions ![CNC clock with laser-cut black gear rings and labeled data modes, standing on a wooden stand](/public/uploads/clock.webp "Clock")
 - [Lasercut & 3D printed Platonic Solids](https://www.thingiverse.com/thing:1862570) - Strictly Platonic. The vertices work for any lasercut tile that has the hole 15mm from the edge. M3 screws should self-tap nicely into the plastic. (I used ordinary PLA and had no problem). ![Strictly Platonic](/public/uploads/StrictlyPlatonic.webp "Strictly Platonic")
 - [3D paradox wall art puzzle](https://imgur.com/gallery/W3KRB) - Made from cardboard. ![3D paradox](/public/uploads/KsD4FNC.webp "[3D paradox")
 - [SPACE10 open sources The Growroom](https://medium.com/space10-the-farm/space10-open-sources-the-growroom-aa7ca6621715#.x009s42fn) - CNC designs for creating a grow room ![growroom](/public/uploads/1-QN5_BJRFEHKJF8jMTF9qwA.webp "growroom")

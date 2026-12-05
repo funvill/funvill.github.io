@@ -11,11 +11,11 @@ tags:
   - journal
 excerpt: "A short history of dice from divining sticks and the tombs of Ur to teetotums and medieval dice boards."
 ---
-<img src="/public/uploads/2007/05/dice.thumbnail.webp" alt="dice.jpg" align="right" />Die (plural, Dice)  - A die is usually a small six sided cube, made of bone, ivory, or most commonly plastic, that is marked with one to six dotes on each of its faces. The cubed dice have the advantage of being balanced in such a way that any side should have an equal chance up landing face up.
+<img src="/public/uploads/2007/05/dice.thumbnail.webp" alt="Pair of white six-sided dice" align="right" />Die (plural, Dice)  - A die is usually a small six sided cube, made of bone, ivory, or most commonly plastic, that is marked with one to six dotes on each of its faces. The cubed dice have the advantage of being balanced in such a way that any side should have an equal chance up landing face up.
 
 The oldest known dice where probably divining sticks made from twigs that where rounded on one side and flat on the other. These divining dice or sticks where used to tell your future depending on what way the land. Pyramid-shaped dice where found in the royal burial tombs of Ur more then 5,000 years ago. Both four-sided, stick, and cubic dice in both ivory and bone flavors have also been found in Egyptian tombs.
 
-<a href="/public/uploads/2007/05/teetotum.webp" title="teetotum.jpg"><img src="/public/uploads/2007/05/teetotum.thumbnail.webp" alt="teetotum.jpg" align="right" /></a>Sometimes a  was used instead of dice.  A teetotum is a four or six sided top that is spun with your fingers, the sides are marked with numbers or dots so that the number that lands down when the top stops spinning determines the value of the dice. its shape is similar to a dreidel. The teetotum probably originated in Germany during the middles ages and was used to predict the future.
+<a href="/public/uploads/2007/05/teetotum.webp" title="teetotum.jpg"><img src="/public/uploads/2007/05/teetotum.thumbnail.webp" alt="Small wooden teetotum spinning top" align="right" /></a>Sometimes a  was used instead of dice.  A teetotum is a four or six sided top that is spun with your fingers, the sides are marked with numbers or dots so that the number that lands down when the top stops spinning determines the value of the dice. its shape is similar to a dreidel. The teetotum probably originated in Germany during the middles ages and was used to predict the future.
 
 Sometimes in medieval England, dice where thrown on a dice board. The board was divide in to six spaces and a funnel was mounted above the board that the dice where dropped in to it. Instead of using the value found on the dice, they used the value of the squares where the dice landed.
 
@@ -24,11 +24,11 @@ Dice are an essential part of many game, and are needed for everything from <a h
 Next time you are stranded without a pair of dice and your guests are already on there way, try printing off a few of these  origami paper dice. A little glue or tap and a printer is all you need.
 <table align="center">
 <tr>
-<td><a href="/public/uploads/2007/05/6sides.gif" title="6sides.gif"><img src="/public/uploads/2007/05/6sides.thumbnail.gif" alt="6sides.gif" /></a>
+<td><a href="/public/uploads/2007/05/6sides.gif" title="6sides.gif"><img src="/public/uploads/2007/05/6sides.thumbnail.gif" alt="Printable paper template for a six-sided die" /></a>
 <p align="center"> [<a href="/public/uploads/2007/05/6sidedice.pdf">PDF</a>] [<a href="/public/uploads/2007/05/6sides.gif">GIF</a>]</p>
 </td>
 <td>
-<p align="center"><a href="/public/uploads/2007/05/paper_teetotum.gif" title="paper_teetotum.gif"><img src="/public/uploads/2007/05/paper_teetotum.thumbnail.gif" alt="paper_teetotum.gif" /></a></p>
+<p align="center"><a href="/public/uploads/2007/05/paper_teetotum.gif" title="paper_teetotum.gif"><img src="/public/uploads/2007/05/paper_teetotum.thumbnail.gif" alt="Printable paper teetotum template with numbered and symbol faces" /></a></p>
 <p align="center">[<a href="/public/uploads/2007/05/paper_teetotum.pdf">PDF</a>][<a href="/public/uploads/2007/05/paper_teetotum.gif" title="paper_teetotum.gif">GIF</a>]</p>
 </td>
 </tr>

@@ -10,7 +10,7 @@ tags:
   - journal
 excerpt: "Tips for pulling an all-nighter at the computer, written as a rebuttal to Jon Lee's advice to work in a dark room."
 ---
-<img src="/public/uploads/2007/07/shift-work-sleep-disorder.thumbnail.jpg" alt="shift-work-sleep-disorder.jpg" align="right" />
+<img src="/public/uploads/2007/07/shift-work-sleep-disorder.thumbnail.jpg" alt="Cartoon of a sleepy man with a pencil in his hair holding a coffee cup" align="right" />
 <blockquote>People who say they sleep like a baby usually don't have one.
 ~Leo J. Burke</blockquote>
 Today I was reading a recent article on <a href="http://www.jonlee.ca/">Jonlee.ca</a> about his set of tips for <a href="http://www.jonlee.ca/10-tips-for-prolonged-computer-usage/">prolonged Computer Usage</a>.

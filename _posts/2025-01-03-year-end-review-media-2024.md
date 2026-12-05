@@ -106,9 +106,9 @@ My music tastes are concentrating on a fewer and fewer artists and I am listing 
 
 These stats come from [Last.fm](https://www.last.fm/user/Funvill/).
 
-<img src='\public\uploads\2025\2025-top-tags.webp' alt='2025-top-tags' title='2025-top-tags' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\2025-top-tags.webp' alt="Last.fm top tags chart for the year, showing electronic, rap, rock, indie and pop listening by month" title='2025-top-tags' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
-<img src='\public\uploads\2025\2025-music-by-decade.webp' alt='2025-music-by-decade' title='2025-music-by-decade' style='border: 1px solid black; margin: 5px; padding: 5px;'>
+<img src='\public\uploads\2025\2025-music-by-decade.webp' alt="Last.fm bar chart of music listened to by decade, peaking in the 2010s" title='2025-music-by-decade' style='border: 1px solid black; margin: 5px; padding: 5px;'>
 
 ## Top Artist
 

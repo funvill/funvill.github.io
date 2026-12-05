@@ -20,7 +20,7 @@ A modern decoder ring that uses strong modern cryptography encryption methods
 
 ## Description
 
-<img src='\public\uploads\2023\ovaltine-decoder-ring.webp' alt='ovaltine-decoder-ring' title='ovaltine-decoder-ring' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">This device is a modern version of a [decoder ring](https://en.wikipedia.org/wiki/Secret_decoder_ring) or a [Enigma machine](https://en.wikipedia.org/wiki/Enigma_machine). Instead of a [Substitution Cipher](https://en.wikipedia.org/wiki/Substitution_cipher) like the original [Secret decoder ring](https://en.wikipedia.org/wiki/Secret_decoder_ring) that was easily broken. These devices will use strong modern cryptography encryption.
+<img src='\public\uploads\2023\ovaltine-decoder-ring.webp' alt="Ovaltine secret decoder ring with a lettered dial and star, the model for a modern decoder ring" title='ovaltine-decoder-ring' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">This device is a modern version of a [decoder ring](https://en.wikipedia.org/wiki/Secret_decoder_ring) or a [Enigma machine](https://en.wikipedia.org/wiki/Enigma_machine). Instead of a [Substitution Cipher](https://en.wikipedia.org/wiki/Substitution_cipher) like the original [Secret decoder ring](https://en.wikipedia.org/wiki/Secret_decoder_ring) that was easily broken. These devices will use strong modern cryptography encryption.
 
 Each device has their own private key (can be regenerated). Two devices then can be connected together to transfer public keys to each other. The device can store many public keys for many different devices.
 

@@ -24,7 +24,7 @@ A staircase tunnel of glowing dried flowers in shards of glass
 
 ## Description
 
-<img src='\public\uploads\2023\rebecca-louise-law.webp' alt='rebecca-louise-law' title='rebecca-louise-law' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have a staircase that goes up to the 2nd floor of my townhouse. It's dark with no windows and bad light. Framed photos look terrible but I have found that plastic plants and silk flowers work well. I don’t want to use plastic plants as they look terrible close up and silk flowers are too expensive to buy or make.
+<img src='\public\uploads\2023\rebecca-louise-law.webp' alt="Rebecca Louise Law installation of thousands of dried flowers hanging from the ceiling over a pile on the floor" title='rebecca-louise-law' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have a staircase that goes up to the 2nd floor of my townhouse. It's dark with no windows and bad light. Framed photos look terrible but I have found that plastic plants and silk flowers work well. I don’t want to use plastic plants as they look terrible close up and silk flowers are too expensive to buy or make.
 
 I like having fresh flowers in my house, they are a cheap way of cheering up my place, and there are several florists around me.
 

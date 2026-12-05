@@ -29,7 +29,7 @@ Each shard will have LEDs embedded into the base. The LEDs will illuminate the d
 
 A 3D printed base made of semi transparent white acrylic. The base will have angled slots for each shard to be mounted in. The shape should resemble a lotus flower of shards. The base will hide all the electronics for running the LEDs, as well as a light bulb to add to the illumination. It should be built using parametric design so it can be scaled up as needed.
 
-<img src='\public\uploads\2023\lotus-pendent.webp' alt='lotus-pendent' title='lotus-pendent' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">The whole thing should look like a Lotus flower of glowing petales with little flowers in each flower petal.
+<img src='\public\uploads\2023\lotus-pendent.webp' alt="Teardrop pendant and matching earrings holding pressed flowers, prior art for the pressed lotus flower lamp" title='lotus-pendent' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">The whole thing should look like a Lotus flower of glowing petales with little flowers in each flower petal.
 
 ## Prior art
 

@@ -49,7 +49,7 @@ Bill of materials
 
 The cube is pretty much a large wooden box made out of 2x3x8. I added trusses to the corners to make it more stable. I added the shelf to the top of the cube to allow the gantry system to ride on top of.
 
-<a href="/public/uploads/2013/05/marquee.webp"><img class="size-thumbnail wp-image-3331 alignright" alt="marquee" src="/public/uploads/2013/05/marquee-150x150.webp" width="150" height="150" /></a>I would like to add a marquee banner to the top of the cube to make it look better. I am also planning on adding some fabric to the bottom so all the toys will gather in the center, making it easier for the kids to pick up a prize.
+<a href="/public/uploads/2013/05/marquee.webp"><img class="size-thumbnail wp-image-3331 alignright" alt="Wooden frame of the giant claw game with a blue Marquee banner across the top and a blue base" src="/public/uploads/2013/05/marquee-150x150.webp" width="150" height="150" /></a>I would like to add a marquee banner to the top of the cube to make it look better. I am also planning on adding some fabric to the bottom so all the toys will gather in the center, making it easier for the kids to pick up a prize.
 
 There is a lot I could do her to make it look better but I am running out of time and I may not get a chance before Breaker/Maker Faire.
 
@@ -79,13 +79,13 @@ Another idea is to wrap the cable around the pulley twice (540 degrees). This wo
 
 I have not resolved this problem yet and I am looking for a solution.
 
-<a href="/public/uploads/2013/05/2013-05-19-19.57.03.webp"><img class="alignnone size-thumbnail wp-image-3333" alt="2013-05-19 19.57.03" src="/public/uploads/2013/05/2013-05-19-19.57.03-150x150.jpg" width="150" height="150" /></a> <a href="/public/uploads/2013/05/2013-05-19-19.56.26.webp"><img class="alignnone size-thumbnail wp-image-3334" alt="2013-05-19 19.56.26" src="/public/uploads/2013/05/2013-05-19-19.56.26-150x150.jpg" width="150" height="150" /></a> <a href="/public/uploads/2013/05/220px-Paracord-Commercial-Type-III-Coil.jpg"><img class="alignnone size-thumbnail wp-image-3336" alt="220px-Paracord-Commercial-Type-III-Coil" src="/public/uploads/2013/05/220px-Paracord-Commercial-Type-III-Coil-150x150.webp" width="150" height="150" /></a>
+<a href="/public/uploads/2013/05/2013-05-19-19.57.03.webp"><img class="alignnone size-thumbnail wp-image-3333" alt="2013-05-19 19.57.03" src="/public/uploads/2013/05/2013-05-19-19.57.03-150x150.jpg" width="150" height="150" /></a> <a href="/public/uploads/2013/05/2013-05-19-19.56.26.webp"><img class="alignnone size-thumbnail wp-image-3334" alt="2013-05-19 19.56.26" src="/public/uploads/2013/05/2013-05-19-19.56.26-150x150.jpg" width="150" height="150" /></a> <a href="/public/uploads/2013/05/220px-Paracord-Commercial-Type-III-Coil.jpg"><img class="alignnone size-thumbnail wp-image-3336" alt="Coil of olive green paracord, considered for the claw game cart cabling" src="/public/uploads/2013/05/220px-Paracord-Commercial-Type-III-Coil-150x150.webp" width="150" height="150" /></a>
 
 <strong>The Cart</strong>
 
 I have not started this yet.
 
-<a href="/public/uploads/2013/05/cart.webp"><img class="size-medium wp-image-3340 alignright" alt="cart" src="/public/uploads/2013/05/cart-250x300.webp" width="250" height="300" /></a>The cart will ride along the center column being pulled across by the cables. The card will have its own pulley on it that will be used to raise and lower the claw. Here is a crude drawing of what I was thinking about doing.
+<a href="/public/uploads/2013/05/cart.webp"><img class="size-medium wp-image-3340 alignright" alt="Diagram of the claw game cart showing the center column, wheels, motor and pulley" src="/public/uploads/2013/05/cart-250x300.webp" width="250" height="300" /></a>The cart will ride along the center column being pulled across by the cables. The card will have its own pulley on it that will be used to raise and lower the claw. Here is a crude drawing of what I was thinking about doing.
 
 There will be one large pulley that will rise and lower the main claw. this pulley will be at the bottom attached at the center to a dowel that is free rotating in the walls of the cart... kind of hard to explain.
 

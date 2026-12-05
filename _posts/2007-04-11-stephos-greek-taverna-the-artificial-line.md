@@ -10,7 +10,7 @@ tags:
   - review
 excerpt: "A rant on why Stepho's and The Naam have permanent lineups, and the artificial-line effect that keeps them packed."
 ---
-<a href="http://www.flickr.com/photos/waqas/160565432/"><img src="/public/uploads/2007/04/stephos_greek_taverna_1.webp" alt="stephos_greek_taverna_1.jpg" title="stephos_greek_taverna_1.jpg" align="right" border="0" height="170" width="300" /></a>In my never ending search for new and interesting restaurants in Vancouver,  places like <a href="http://www.dinehere.ca/restaurant.asp?r=155">Stepho's Greek Taverna</a> and <a href="http://www.dinehere.ca/restaurant.asp?r=32">The Naam</a> often get suggested. most of the time they comes with a warring 'You will have to wait in line for at lest 20 mins but the food is good'.
+<a href="http://www.flickr.com/photos/waqas/160565432/"><img src="/public/uploads/2007/04/stephos_greek_taverna_1.webp" alt="Stepho's Greek Taverna storefront sign in Vancouver" title="stephos_greek_taverna_1.jpg" align="right" border="0" height="170" width="300" /></a>In my never ending search for new and interesting restaurants in Vancouver,  places like <a href="http://www.dinehere.ca/restaurant.asp?r=155">Stepho's Greek Taverna</a> and <a href="http://www.dinehere.ca/restaurant.asp?r=32">The Naam</a> often get suggested. most of the time they comes with a warring 'You will have to wait in line for at lest 20 mins but the food is good'.
 
 I been to both places there good there is no denying that but not worth the wait there are lots of other superior Greek places in Vancouver that take reservations and aren't  so over crowed for the same price.
 

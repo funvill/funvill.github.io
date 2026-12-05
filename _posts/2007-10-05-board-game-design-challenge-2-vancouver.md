@@ -10,4 +10,4 @@ tags:
   - ideas
 excerpt: "A poster for the second Board Game Design Challenge in Vancouver."
 ---
-<img src="/public/uploads/2007/10/bgchallenge2_forweb.webp" alt="bgchallenge2_forweb.jpg" />
+<img src="/public/uploads/2007/10/bgchallenge2_forweb.webp" alt="Poster for the Game Design Challenge in Vancouver, a board game contest based on classic Nintendo titles" />

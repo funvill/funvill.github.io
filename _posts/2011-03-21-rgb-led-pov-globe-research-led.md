@@ -8,7 +8,7 @@ tags:
   - led
 excerpt: "Picking the right through-hole common-anode RGB LED for the POV globe, comparing prices across Adafruit, SparkFun, and Alibaba."
 ---
-<a href="/public/uploads/2011/03/piranha.webp"><img class="alignright size-thumbnail wp-image-1385" title="piranha" src="/public/uploads/2011/03/piranha-150x150.webp" alt="" width="150" height="150" /></a>I started searching for a LED to use in this project.
+<a href="/public/uploads/2011/03/piranha.webp"><img class="alignright size-thumbnail wp-image-1385" title="piranha" src="/public/uploads/2011/03/piranha-150x150.webp" alt="Four clear Piranha through-hole LEDs, the type considered for the POV globe" width="150" height="150" /></a>I started searching for a LED to use in this project.
 
 Normally I would go to my local electronics supply story, but this project requires lots (~64) of LEDs and my <a href="http://www.leeselectronic.com/">local electronics store</a> charges a premium for the LEDs, (@<a href="http://www.leeselectronic.com/product_info.php?products_id=9004">1.50 each</a>) and I know I can get them for cheaper then that.
 

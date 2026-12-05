@@ -11,7 +11,7 @@ tags:
   - journal
 excerpt: "Summer Addiction kicks off August 30 at Tonic Nightclub on Granville with a beach party set including tiki huts, palm trees, and a VIP raft lounge."
 ---
-<a href="/public/uploads/2006/summeraddiction_copy.webp" rel="lightbox"><img src="/public/uploads/2006/summeraddiction_copy.webp" alt="summeraddiction_copy.jpg" title="summeraddiction_copy.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="200" width="157" /></a>
+<a href="/public/uploads/2006/summeraddiction_copy.webp" rel="lightbox"><img src="/public/uploads/2006/summeraddiction_copy.webp" alt="Poster for Summer Addiction at Tonic Nightclub with a palm tree on a beach" title="summeraddiction_copy.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="200" width="157" /></a>
 
 <strong>Summer Addiction Beach Party</strong>
 August 30 will be an introduction to a new series: Summer Addiction. This month we start with a Beach Party that will set a new mark with amazing decorations. With sand, tiki huts, palm trees, surf boards, a special VIP Raft Lounge and more, you will be left feeling as though you're at the beach and craving nothing but cold drinks and bumpin beats.

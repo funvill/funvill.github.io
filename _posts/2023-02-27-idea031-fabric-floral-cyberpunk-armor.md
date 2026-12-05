@@ -19,7 +19,7 @@ Following the pattern of a japanese cloth armor from the 1800s, make modern cybe
 
 ## Description
 
-<img src="/public/uploads/2023/ensemble-by-rei-kawakubo.webp" alt="ensemble-by-rei-kawakubo" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Create a series of plates that can be snapped together on top of each other. Each plate has a fabric floral pattern wrapped around and sewn into a Polypropylene plastic backing. Each plate has two clasps to the next plate on the bottom and connectors for the plate above it. Using polypropylene plastic or PlexG for the plastic instead of acrylic will make it light enough to move around freely.
+<img src="/public/uploads/2023/ensemble-by-rei-kawakubo.webp" alt="Ensemble by Rei Kawakubo, armor-like outfit made of floral brocade fabric plates on a mannequin" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>Create a series of plates that can be snapped together on top of each other. Each plate has a fabric floral pattern wrapped around and sewn into a Polypropylene plastic backing. Each plate has two clasps to the next plate on the bottom and connectors for the plate above it. Using polypropylene plastic or PlexG for the plastic instead of acrylic will make it light enough to move around freely.
 
 See Ensemble by Rei Kawakubo for example
 
@@ -27,7 +27,7 @@ Each section of the garment has leds embedded into the plate and edge lights the
 
 Leave big gaps on the inner thigh and back should allow for airflow so the wearer doesn’t overheat. Where there are gaps add flexible neon tubing (no EL wire) the 12v LED tubing. This should create an underglow like a race car.
 
-<img src="/public/uploads/2023ensemble-by-rei-kawakubo_closeup.png" alt="ensemble-by-rei-kawakubo_closeup.png" style="float: left; margin: 10px; border: 1px solid black; padding: 5px"/>Open neck with large collar that reaches up to past the base of the head. White inner lining on the collar.  Inside the cavity there are RGB addressable lighting scripts that use the neck and under chin, and white collar as reflectors. The lights react to the sound with different patterns controlled by an app.
+<img src="/public/uploads/2023ensemble-by-rei-kawakubo_closeup.png" alt="Close-up of the Rei Kawakubo ensemble's floral fabric plates" style="float: left; margin: 10px; border: 1px solid black; padding: 5px"/>Open neck with large collar that reaches up to past the base of the head. White inner lining on the collar.  Inside the cavity there are RGB addressable lighting scripts that use the neck and under chin, and white collar as reflectors. The lights react to the sound with different patterns controlled by an app.
 
 All the electronics are feedback to a side bag that has oversize wires feeding in the back of the costume. They should glow or pulse with light. The side back can have all the controls in it and should be powered by lipo packs.
 

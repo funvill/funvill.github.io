@@ -103,7 +103,7 @@ Each one of these columns would be a different bird house. On each bird house th
 
 <img src="/public/uploads/2023/example-bushtit2.webp" alt="example bushtit 2" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
-<img src="/public/uploads/2023/birdhouse-crypto-puzzle.webp" alt="birdhouse-crypto-puzzle" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/birdhouse-crypto-puzzle.webp" alt="Render of a wooden birdhouse with a bird in the entrance hole and a flower pot cutout" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

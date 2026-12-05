@@ -17,7 +17,7 @@ While designing the different patterns for the stain glass window project, I use
 
 I start my the design in Fusion 360 sketch tool. Fusion 360 makes it easy to create geometry with algorithms and math. Every line is the right length at the right angle. Fusion 360 also allows you to create geometry with python scripts, allowing me to program in the different patterns.
 
-<img src="/public/uploads/stainglasswindow_Fusion360.webp" alt="Fusion360"/>
+<img src="/public/uploads/stainglasswindow_Fusion360.webp" alt="Fusion 360 sketch of a hexagonal panel with dimensioned LED drill holes in the segment centers"/>
 
 After I get the design in Fusion 360 to a good state, I create the drill pattern. The drill pattern creates holes in the center of segments for the LEDS to be mounted in. I have created a python script that does this for me, but this could easily be done by hand. Afterwards I export the drill pattern and the geometry pattern as DFX files.
 

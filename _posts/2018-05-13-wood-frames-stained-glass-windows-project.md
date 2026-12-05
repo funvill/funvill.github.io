@@ -23,7 +23,7 @@ I design the frames in [Fusion 360](https://www.autodesk.com/products/fusion-360
 
 <img src="/public/uploads/wood-frame-fusion360_render.webp" alt="wood frame fusion360 render" />
 
-<img src="/public/uploads/wood-frame-fusion360.webp" alt="wood-frame-fusion360" />
+<img src="/public/uploads/wood-frame-fusion360.webp" alt="Fusion 360 sketch of the hexagonal wood frame with 120 degree corners and 170 mm sides" />
 
 I added a grove, one centimeter from the top of the frame. This allowed me to insert the acrylic panel into the wood securing it into place. I was worried about using any fasteners as they would shine thought when the LEDs are illuminated.
 
@@ -37,18 +37,18 @@ To cut the groove for the acrylic plate to be seated in, I lower the table saw b
 
 The saw blade that I was using was only 4mm thick and my acrylic is 6mm. I expanded the grove by moving the table saw fence from 10mm from the blade to 14mm from the blade. You can see from the photo below the two distinct cuts. This happens because I accidentally bumped the height of the saw between cuts.
 
-<img src="/public/uploads/wood-frame-groves.webp" alt="wood-frame-groves" />
+<img src="/public/uploads/wood-frame-groves.webp" alt="Edge of the wood frame showing the groove for the acrylic panel and two distinct saw cuts" />
 
 Next I cut the sides of the frame from the 80 mm strip. The frames have two concave 60 degree angle cuts. 60 degree x 6 sides = 360 full circle. I changed the angle of the saw blade to 60 degree, using the magnetic electronic tilt gage to get the angle just right. The angle measurements on the table saw are rarely accurate.
 
 I added a stop block on the cross-cut sled 192 mm from the blade. Cut the edge so that the concave part is on the same side as the grooves and repeated this step until I got 6 frame segments.
 
-<img src="/public/uploads/wood-frame-segments.webp" alt="wood-frame-segments" />
+<img src="/public/uploads/wood-frame-segments.webp" alt="Cut plywood frame segments with a groove along the edge for the acrylic panel" />
 
 After some light sanding, I added wood glue to the edges of the frame. Inserted the acrylic panel into the groove near the top of the frames, then used a tension strap to clamp the frames together.
 
-<img src="/public/uploads/wood-frame-segments-glue.webp" alt="wood-frame-segments-glue" />
+<img src="/public/uploads/wood-frame-segments-glue.webp" alt="Glued hexagonal wood frame with a honeycomb stained glass panel clamped with a tension strap" />
 
 24 hours later after the glue dried. I resanded everything to remove the glue drips. Then added a polyurethane clear coat to the wood to finish it off.
 
-<img src="/public/uploads/wood-frame-done.webp" alt="wood-frame-done" />
+<img src="/public/uploads/wood-frame-done.webp" alt="Three finished hexagonal wood frames with different stained glass patterns stacked on a table" />

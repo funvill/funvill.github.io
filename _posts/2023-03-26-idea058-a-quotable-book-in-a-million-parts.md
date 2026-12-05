@@ -79,7 +79,7 @@ There are many examples of how to transform the source artwork into something el
 
 #### Idea 058
 
-<img src="/public/uploads/2023/ink-tree.webp" alt="ink-tree" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The album [BRAT](https://en.wikipedia.org/wiki/Brat_(album)) by [Nnamdi](https://en.wikipedia.org/wiki/Nnamdi_Ogbonnaya) is one of my favorite albums of 2022. It's basically been on repeat for 12 months. It's poetica and easily quotable. The song [Flowers To My Demons](https://genius.com/Nnamdi-flowers-to-my-demons-lyrics)
+<img src="/public/uploads/2023/ink-tree.webp" alt="Watercolor illustration of a colorful tree growing over a small city" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The album [BRAT](https://en.wikipedia.org/wiki/Brat_(album)) by [Nnamdi](https://en.wikipedia.org/wiki/Nnamdi_Ogbonnaya) is one of my favorite albums of 2022. It's basically been on repeat for 12 months. It's poetica and easily quotable. The song [Flowers To My Demons](https://genius.com/Nnamdi-flowers-to-my-demons-lyrics)
 
 Turn each verse into a series of blown ink and watercolor paintings. On top of the paintings use ink wood block stamps that post key words from the lyrics. The wooden block stamps could be created with the [XCarve CNC](https://www.inventables.com/technologies/x-carve)
 

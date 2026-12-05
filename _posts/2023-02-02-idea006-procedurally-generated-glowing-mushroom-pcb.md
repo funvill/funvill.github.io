@@ -34,7 +34,7 @@ Project files can be found here [GameOfShrooms2023](https://github.com/funvill/G
 
 > [Game of Shrooms](https://yumfactory.com/gameofshrooms/) is a once a year world-wide art N seek event created by [Attaboy](https://yumfactory.com/). The next Game of Shrooms happens on June 10th, 2023. On that day, artists from all over the world hide their original mushroom-themed artworks in public places, then they give hints (often on social media) for others to find AND KEEP!
 
-<img src="/public/uploads/2023/edge_glow.webp" alt="edge_glow" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/> Create a script that will procedurally generate the outline of a mushroom. Fill the front face of the PCB with procedurally generated artistic PCB traces. These traces are not connected to anything and are purely esthetic.  
+<img src="/public/uploads/2023/edge_glow.webp" alt="Wall light with colored rays of light spreading from its edges, an example of edge glow" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/> Create a script that will procedurally generate the outline of a mushroom. Fill the front face of the PCB with procedurally generated artistic PCB traces. These traces are not connected to anything and are purely esthetic.  
 
 The back side of the mushroom would have several RGB LEDs. These LEDS are positioned in such a way that when the mushroom is mounted to a wall the light illuminates out the sides to create a glowing effect. The RGB LEDs should be programmable and cycle through a series of patterns.
 
@@ -44,8 +44,8 @@ Stretch goal would be to make this battery powered.
 
 [How to draw generative NFT Mushrooms with ThreeJS](https://hackernoon.com/how-to-draw-generative-nft-mushrooms-with-threejs) [2](https://ferluht.github.io/2022/02/16/generative-mushrooms.html) has done most of the work on the procedurally generated outline of the mushrooms. I would need to convert his output into a SVG, then use [svg2shenzhen](https://github.com/badgeek/svg2shenzhen) to convert the KiaKad files.
 
-<img src="/public/uploads/2023/art_pcb_traces.webp" alt="art_pcb_traces" style="margin: 10px; border: 1px solid black; padding: 5px"/>
-<img src="/public/uploads/2023/battery_connector.webp" alt="battery_connector" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/art_pcb_traces.webp" alt="Hexagonal pattern of artistic PCB traces in blue" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/battery_connector.webp" alt="Gold PCB badge with a coin cell battery holder and a jokey 555 timer message" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

@@ -10,7 +10,7 @@ tags:
   - vancouver
 excerpt: "Vancouver Maker Faire opens its call for makers, with 48,000 square feet at the PNE Forum on June 23 and 24."
 ---
-<a href="/public/uploads/2012/03/png.webp"><img class="alignright size-medium wp-image-2751" title="png" src="/public/uploads/2012/03/png-300x113.webp" alt="" width="300" height="113" /></a>
+<a href="/public/uploads/2012/03/png.webp"><img class="alignright size-medium wp-image-2751" title="png" src="/public/uploads/2012/03/png-300x113.webp" alt="Banner for Vancouver Mini Maker Faire" width="300" height="113" /></a>
 
 If you haven't already heard, Vancouver Maker Faire have an amazing venue in store for this year; we'll be in the <a href="http://vancouver.makerfaire.ca/vancouver-mini-maker-faire-in-2012-at-the-pne/" target="_blank">Forum building at the <strong>Pacific National Exhibition</strong></a> (PNE) on the weekend of June 23rd and 24th. This will give us 48,000 square feet of indoor space, and ample outdoor space too! Yes, forty eight thousand square feet of space to fill with amazing makers, doers, and creatives! It's going to be HUGE!
 

@@ -9,7 +9,7 @@ tags:
   - tutorial
 excerpt: "Recipe for Cuban rabo encendido, a slow oxtail stew with port, sherry, chipotle, and Cajun seasoning."
 ---
-<img src="/public/uploads/2008/04/ox_tail_web.webp" alt="ox_tail_web.jpg" align="right" /><strong>Ingredients</strong>
+<img src="/public/uploads/2008/04/ox_tail_web.webp" alt="Plate of Cuban oxtail stew served with white rice" align="right" /><strong>Ingredients</strong>
 <ul>
     <li> 5 lbs oxtail, cut in 2 inch thick rounds</li>
     <li> 1 cup flour</li>

@@ -19,7 +19,7 @@ You're a Biopunk building their garden by selectively breeding for DNA markers i
 
 ## Description
 
-<img src="/public/uploads/2023/biopunk1.webp" alt="biopunk1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The theme of this game is longevity. It's part of a thought experiment on how you could get a person to play the game over an entire year. I also wanted a game that wasn't violent or competitive.
+<img src="/public/uploads/2023/biopunk1.webp" alt="Four AI-generated illustrations of cute potted plants and succulents with faces" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The theme of this game is longevity. It's part of a thought experiment on how you could get a person to play the game over an entire year. I also wanted a game that wasn't violent or competitive.
 
 Part [Crypto Kitties](https://www.cryptokitties.co/), part [Tamagotchi](https://en.wikipedia.org/wiki/Tamagotchi), part [ScreenSaver](https://en.wikipedia.org/wiki/Screensaver)
 

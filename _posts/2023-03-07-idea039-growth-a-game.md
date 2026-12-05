@@ -21,11 +21,11 @@ In this game the theme is “growth”. You get bigger, more complex, you face e
 
 ### Simple Bacteria
 
-<img src="/public/uploads/2023/group-bacteria.webp" alt="group-bacteria" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game starts out and you are a simple bacteria. The smallest living organism that we know about. You only have one stat to start “movement”. The movement stat starts at “1”. Top down view. Fog of war, nothing on the screen. As you move around your movement stat increases. After the first 10 steps, your movement stat increases to “2” and you can move a little faster. 100 more steps for level 3 movement, etc… As you explore the fog of war slowly disappears around you. You find things in your world. Sunshine, physically smaller bacteria, etc… Depending on what you do with your simple bacteria will determine the next phase of life.
+<img src="/public/uploads/2023/group-bacteria.webp" alt="AI-generated cartoon of a cluster of simple colorful bacteria with big eyes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game starts out and you are a simple bacteria. The smallest living organism that we know about. You only have one stat to start “movement”. The movement stat starts at “1”. Top down view. Fog of war, nothing on the screen. As you move around your movement stat increases. After the first 10 steps, your movement stat increases to “2” and you can move a little faster. 100 more steps for level 3 movement, etc… As you explore the fog of war slowly disappears around you. You find things in your world. Sunshine, physically smaller bacteria, etc… Depending on what you do with your simple bacteria will determine the next phase of life.
 
 ### Sunshine Bacteria
 
-<img src="/public/uploads/2023/sunshine-bacteria.webp" alt="sunshine-bacteria" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>If you stay in the sunshine for 3 seconds, then you “evolve” into sunshine bacteria. A pop up box is displayed and it describes a new stat that you have gained. “Energy”. The more time you spend in the sunshine the more energy you gain (1 energy per second). When your energy level hits 10, you divide into two bacteria. You collect energy for both bacteria while they are in the sunshine. You gain a new skill “population” for the number of bacteria in your group. After 10 more energy both bacteria divide again into 4 (doubling your size), etc..  If you move then the whole group as one moves, if there are many of you then you move as a swarm.
+<img src="/public/uploads/2023/sunshine-bacteria.webp" alt="AI-generated cartoon of a yellow sunshine bacteria with one large eye among other microbes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>If you stay in the sunshine for 3 seconds, then you “evolve” into sunshine bacteria. A pop up box is displayed and it describes a new stat that you have gained. “Energy”. The more time you spend in the sunshine the more energy you gain (1 energy per second). When your energy level hits 10, you divide into two bacteria. You collect energy for both bacteria while they are in the sunshine. You gain a new skill “population” for the number of bacteria in your group. After 10 more energy both bacteria divide again into 4 (doubling your size), etc..  If you move then the whole group as one moves, if there are many of you then you move as a swarm.
 
 The sunshine moves around the play space like the sun is moving though the sky, so you have to move to follow it. You can’t just stay still. Sometimes it disappears and you need to hunt for more sunshine.
 
@@ -35,7 +35,7 @@ Growth pattern 2,4,8,16,32,64,128. As soon as you get to the size of 128 bacteri
 
 ### Hunter Bacteria
 
-<img src="/public/uploads/2023/fighter-bacteria.webp" alt="fighter-bacteria" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>As a simple bacteria if you find the smaller bacteria and touch it, you turn into hunter bacteria. You get a new skill “size”. The more you eat the larger (physically on the screen) you get. You need to run through the fog of war trying to find other smaller bacteria to eat. You eat them by touching them. As you move more your movement stat will increase.
+<img src="/public/uploads/2023/fighter-bacteria.webp" alt="AI-generated cartoon of a green fighter bacteria surrounded by orange spiky microbes" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>As a simple bacteria if you find the smaller bacteria and touch it, you turn into hunter bacteria. You get a new skill “size”. The more you eat the larger (physically on the screen) you get. You need to run through the fog of war trying to find other smaller bacteria to eat. You eat them by touching them. As you move more your movement stat will increase.
 
 After you consume your second smaller bacteria you gain a new stat “stamina”. Each time you eat your stamina goes back to 10*size. As you move your stamina decreases with each movement. If your stamina ever reaches zero then your size is decreased by 1, and your stamina is reset to 10*size. You can not decrease below 1 size. (No death)
 
@@ -53,7 +53,7 @@ Because players need to compete with each other. Add a score that is based on th
 
 ## Visuals
 
-<img src="/public/uploads/2023/hunter-bacteria.webp" alt="hunter-bacteria" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game should reward getting bigger and more complex. The physical look of the bacteria should reflect the stats and skills.
+<img src="/public/uploads/2023/hunter-bacteria.webp" alt="AI-generated cartoon of a green hunter bacteria with many eyes and a purple tentacle mass" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>The game should reward getting bigger and more complex. The physical look of the bacteria should reflect the stats and skills.
 
 If your movement stat goes up then your tenderals of your bacteria should get larger, thicker, and the quantity should increase.
 

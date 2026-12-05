@@ -10,7 +10,7 @@ tags:
   - ideas
 excerpt: "Twelve rules for landing pages that convert, drawn from rebuilding a friend's AdWords campaign from 2 leads a day to 12-25."
 ---
-<img alt="" src="/public/uploads/2007/05/writting.webp" align="right" height="96" width="92" />Good landing pages are a key to creating conversations from your advertisement. It's the first page that your users see when they click on one of your ads its got to be exactly what they want.
+<img alt="Pencil writing on paper icon for landing page tips" src="/public/uploads/2007/05/writting.webp" align="right" height="96" width="92" />Good landing pages are a key to creating conversations from your advertisement. It's the first page that your users see when they click on one of your ads its got to be exactly what they want.
 
 I created these tips for creating killer landing pages when I was helping a good friend of mine fixes his adwords campaign. I created landing pages and optimized his adwords campaign and in 2 months he was getting 7-10 times as many leads from his website as he once was. From 2 a day to 12-25 a day it a huge improvement and I ended up getting a nice bounce.
 

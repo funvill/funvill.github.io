@@ -11,7 +11,7 @@ excerpt: "A chili recipe and the no-beans purist debate, citing the CASI cook-of
 ---
 <blockquote>"Next to jazz music, there is nothing that lifts the spirit and strengthens the soul more than a good bowl of chili. Congress should pass a law making it mandatory for all restaurants serving chili to follow a Texas recipe."
 €” Harry James, trumpet player.</blockquote>
-<a href="/public/uploads/2007/07/600px-pot_of_chili.webp" title="600px-pot_of_chili.jpg"><img src="/public/uploads/2007/07/600px-pot_of_chili.thumbnail.jpg" alt="600px-pot_of_chili.jpg" align="right" /></a>A popular saying among self-proclaimed chili purists is "<em>If you know beans about chili, you know chili ain't got no beans</em>". The thought that beans do not belong in chili may be further credited to the fact that most "
+<a href="/public/uploads/2007/07/600px-pot_of_chili.webp" title="600px-pot_of_chili.jpg"><img src="/public/uploads/2007/07/600px-pot_of_chili.thumbnail.jpg" alt="Pot of chili with a ladle simmering on a stove" align="right" /></a>A popular saying among self-proclaimed chili purists is "<em>If you know beans about chili, you know chili ain't got no beans</em>". The thought that beans do not belong in chili may be further credited to the fact that most "
 official" chili cook-offs do not allow beans. In many cases a chili will be disqualified if it contains such ingredients considered "
 filler". <a href="http://www.chili.org/documents/CASI%20Official%20Rule%20Book.pdf">Article I, A, 2</a> of the <a href="http://www.chili.org/">CASI </a>rules states: "2. NO FILLERS IN CHILI - Beans, macaroni, rice, hominy, or other similar ingredients are not permitted."
 

@@ -36,7 +36,7 @@ A keyboard designer tool built into a website that allows users to build custom 
 
 This service can be used to create [Idea 7 - Emoji Macro Pad Keyboard](/idea007-emoji-macro-pad-keyboard).
 
-<img src="/public/uploads/2023/custom-keyboard.webp " alt="custom-keyboard" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/custom-keyboard.webp " alt="Custom keyboard with printed keycaps, as imagined for the print on demand keycap service" style="float: center; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

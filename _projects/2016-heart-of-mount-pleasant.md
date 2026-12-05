@@ -26,4 +26,4 @@ The hearts would be illuminated with small LEDs and batteries contain inside of 
 
 After the project is completed the hearts will be collected and placed in a public gallery space. The installation would be public and free of charge.
 
-![heart-of-mount-pleasant.PNG]({{site.baseurl}}/public/uploads/MountPleasent.webp)
+![Street view of a building with red hearts mocked up in a tree, for the Heart of Mount Pleasant project]({{site.baseurl}}/public/uploads/MountPleasent.webp)

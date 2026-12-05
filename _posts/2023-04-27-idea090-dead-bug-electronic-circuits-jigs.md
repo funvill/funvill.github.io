@@ -19,7 +19,7 @@ Create a series of 3D printed jigs for making exploded electronic circuits witho
 
 ## Description
 
-<img src='\public\uploads\2023\mohit-bhoite.webp' alt='mohit-bhoite' title='mohit-bhoite' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have always liked the look of “dead bug” (Free form circuits, point to point) electronic circuits. They take a lot of [patience and planning](https://www.hackster.io/jiripraus/led-jewelry-82430a) to create. A 3D printed jig helps a lot with the construction and angles of the parts. There are not a lot of good 3D printed jigs files available publicly.
+<img src='\public\uploads\2023\mohit-bhoite.webp' alt="Mohit Bhoite dead-bug sculpture: copper wire frame holding a microphone, LED bar graph and chips on a walnut base" title='mohit-bhoite' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">I have always liked the look of “dead bug” (Free form circuits, point to point) electronic circuits. They take a lot of [patience and planning](https://www.hackster.io/jiripraus/led-jewelry-82430a) to create. A 3D printed jig helps a lot with the construction and angles of the parts. There are not a lot of good 3D printed jigs files available publicly.
 
 Make a series of these “dead bug” electronic circuits each with a 3D printed jig to help with the construction. Publish tutorials to [Instructables](https://www.instructables.com/) to win contests.
 
@@ -29,7 +29,7 @@ For projects
 - UV meter that detects sound and shows the sound levels with LEDs
 - Solar powered, solar tracking flower that follows the sun to power itself.
 
-<img src='\public\uploads\2023\jiri-praus.webp' alt='jiri-praus' title='jiri-praus' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\jiri-praus.webp' alt="Four Jiri Praus wire-frame ornaments holding coin cell batteries with glowing LEDs" title='jiri-praus' style="float: right; max-width: 400px; margin: 10px; border: 1px solid black; padding: 5px">
 
 ## Prior art
 

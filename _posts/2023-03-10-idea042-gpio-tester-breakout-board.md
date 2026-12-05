@@ -18,7 +18,7 @@ A 8 position dip switches breakout board
 
 ## Description
 
-<img src="/public/uploads/2023/dip_switches2.webp" alt="dipswitches" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>I have been developing some electronic boards using development boards. It would be useful for my current project to have a breakout board that can be used for GPIO testing
+<img src="/public/uploads/2023/dip_switches2.webp" alt="Blue eight position DIP switch breakout board with header pins, an example for the GPIO tester idea" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>I have been developing some electronic boards using development boards. It would be useful for my current project to have a breakout board that can be used for GPIO testing
 
 There would be 8 switches that have the following states
 

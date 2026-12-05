@@ -12,7 +12,7 @@ tags:
   - furniture
 excerpt: "The 5th Burnaby Lake Antiques Fair packs 250 tables of jewelry, furniture, pottery, books, and toys on August 26 and 27."
 ---
-<a href="/public/uploads/2006/shopviewtransp.jpg" rel="lightbox"><img src="/public/uploads/2006/shopviewtransp.jpg" alt="shopviewtransp.jpg" title="shopviewtransp.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="162" width="200" /></a>
+<a href="/public/uploads/2006/shopviewtransp.jpg" rel="lightbox"><img src="/public/uploads/2006/shopviewtransp.jpg" alt="Antique vases, statues and a writing desk on display at an antiques fair" title="shopviewtransp.jpg" style="margin: 5px 10px; padding: 3px" align="right" border="2" height="162" width="200" /></a>
 
 <strong>5th Annual BURNABY LAKE ANTIQUES FAIR</strong>
 

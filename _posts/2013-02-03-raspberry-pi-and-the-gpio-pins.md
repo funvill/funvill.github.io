@@ -20,7 +20,7 @@ This week I have been playing with the <a href="http://www.raspberrypi.org/">Rap
 
 <strong>Software</strong>
 
-<img class="size-medium wp-image-3155 alignleft" alt="WebIDE" src="/public/uploads/2013/02/WebIDE-300x235.webp" width="300" height="235" />
+<img class="size-medium wp-image-3155 alignleft" alt="Adafruit WebIDE in a browser editing a Python Blinky script for Raspberry Pi GPIO pins" src="/public/uploads/2013/02/WebIDE-300x235.webp" width="300" height="235" />
 
 I started by formatting a SD Card with the <a href="http://www.raspberrypi.org/downloads">Raspbian "
 wheezy"</a> (2012-12-16) image from <a href="http://www.raspberrypi.org/">Raspberry PI's website</a>. I followed this tutorial on <a href="http://learn.adafruit.com/adafruit-raspberry-pi-lesson-1-preparing-and-sd-card-for-your-raspberry-pi">how to set up the Raspberry PI</a> for the first time.
@@ -52,7 +52,7 @@ You can also make your own. <a href="http://www.raspberrypi.org/archives/1404">
 
 Since I am using <a href="https://bitbucket.org/">bitbucket</a> <a href="https://github.com/funvill/RaspberryPIExamples/tree/master/examples">all my source code is public</a>. I created a few learning scripts to understand how the GPIO pins work on the Raspberry PI. The first script I made was a simple <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/Blinky.py?at=master">blinking LED</a>, just like the <a href="https://gist.github.com/anonymous/4728721">arduino blinking LED script</a>. Next was to read the <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/DigitalRead.py?at=master">current state of a switch</a> and print the results to the screen.
 
-This image was tremendously helpful in figuring out what pins go where<em id="__mceDel"><a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.webp"><img class="alignnone size-medium wp-image-3157" alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.webp" width="300" height="141" /></a></em>
+This image was tremendously helpful in figuring out what pins go where<em id="__mceDel"><a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.webp"><img class="alignnone size-medium wp-image-3157" alt="Raspberry Pi GPIO pin layout diagram showing pin numbers, ground and power pins" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.webp" width="300" height="141" /></a></em>
 
 Next I followed <a href="http://learn.adafruit.com/send-raspberry-pi-data-to-cosm/overview">Send Raspberry Pi Data to COSM</a> from <a href="http://learn.adafruit.com">adafruit.com</a>. I <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/cosm.py?at=master">changed the tutorial</a>  to read a digital pin (as the Raspberry PI does not have any analog pins) that I connected to a <a href="https://cosm.com/feeds/102208">magnetic read switch for my front door</a>.
 

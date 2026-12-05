@@ -47,7 +47,7 @@ I decided to use a bunch of card stock I had on hand then tapping the cardstock 
 
 An LED hotspot is when the light from the LED does not diffuse, and you can see single points that are brighter than others.
 
-<img src="/public/uploads/stainglasswindow_hotspots.webp" alt="led_array_from_led_strips"/>
+<img src="/public/uploads/stainglasswindow_hotspots.webp" alt="Hexagonal stained glass panel lit in blue and purple, showing LED hotspots through the diffuser"/>
 
 One of the simplest ways to solve this problem, is to increase the distance from the LED to the diffusing panel. Finding the optional distance that doesn’t make your project's profile too thick is always a challenge. Normally this comes down to trial an error. A good rule of thumb is twice the distance from the next closest LED.
 
@@ -61,7 +61,7 @@ I need to layout the LEDs so that I could map and change the color of each segme
 
 I could have made a sheet of LED strips and map the LEDs to each segment. This would allow me to have multiple LEDs per segment when the segment were larger.
 
-<img src="/public/uploads/led_array_from_led_strips.webp" alt="led_array_from_led_strips"/>
+<img src="/public/uploads/led_array_from_led_strips.webp" alt="Prototype LED array made from rows of LED strips glued to a board and lit in several colors"/>
 
 The issue is that many of the LEDS wouldn't add value. LEDs under the dividers or in the corners of the segments. Mapping each segment would also take a lot of time.
 

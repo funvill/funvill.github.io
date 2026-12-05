@@ -39,7 +39,7 @@ Different styles
 - I like the minimalist versions of the world maps. Just enough so that people who have played the game would recognize it while others would see it as a bunch of squiggly lines. If you know then you know, Secret knowledge, ingroup
 - Overwhelming detail. Some of the games have huge maps, filling a poster where each level only takes up an inch or more to show how large the game truly is.
 
-<img src='\public\uploads\2023\the-legend-of-zelda.webp' alt='the-legend-of-zelda' title='the-legend-of-zelda' style="margin: 10px; border: 1px solid black; padding: 5px">
+<img src='\public\uploads\2023\the-legend-of-zelda.webp' alt="Overworld map of The Legend of Zelda: A Link to the Past, an example of a classic video game map poster" title='the-legend-of-zelda' style="margin: 10px; border: 1px solid black; padding: 5px">
 
 ## Prior art
 

@@ -22,7 +22,7 @@ I have always been [fascinated](https://www.instagram.com/p/2SmS2hA5YK/?taken-by
 
 There are dozens of examples of this already. The [paper craft plans](https://www.polyhedra.net/en/) for each polyhedron are readily available online. It just take time and lots of patients.
 
-<img src="/public/uploads/2023/regular-polyhedrons-mobile.webp" alt="regular-polyhedrons-mobile" style="margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/regular-polyhedrons-mobile.webp" alt="Hanging mobile of white and colored paper polyhedrons" style="margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

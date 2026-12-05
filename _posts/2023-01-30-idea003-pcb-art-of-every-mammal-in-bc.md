@@ -186,13 +186,13 @@ If it needs brains then use a small cheap processor like the [attiny85](https://
 
 Primary inspiration came from this youtuber [Michael Alm](https://www.almfab.com ) where he water painted ~141 pictures of mammals over a 2 year period. The video is about him [making 141 frames](https://www.youtube.com/watch?v=012r8PZKsEE ) for the art show but near the end he talks about this project.  
 
-<img src="/public/uploads/2023/michael-alm.webp" alt="michael-alm"/>
+<img src="/public/uploads/2023/michael-alm.webp" alt="Stacks of wood-framed watercolor paintings of small mammals from Michael Alm's video"/>
 
 Other inspiration came from existing PCB BadgeLife badges.
 
 [#Badgelife Trash Panda - SAO Badge](https://www.tindie.com/products/brandon-satrom/badgelife-trash-panda-sao-badge/)
 
-<img src="/public/uploads/2023/TrashPanda.webp" alt="TrashPanda"/>
+<img src="/public/uploads/2023/TrashPanda.webp" alt="Trash Panda SAO badge, a raccoon-shaped PCB with glowing red LED eyes on a breadboard"/>
 
 [Kawaii PandaCorn](https://www.tindie.com/products/maepa/kawaii-pandacorn/)
 

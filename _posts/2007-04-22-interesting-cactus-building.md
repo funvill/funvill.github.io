@@ -16,11 +16,11 @@ Urban Cactus is a housing project in the Vuurplaat section of Rotterdam by <a hr
 
 Due to its siting at the end of harbor, the architects chose to conceptualize the project as belonging to the "green nerve" rather than the surrounding urban structure.
 
-<img src="/public/uploads/2007/04/hd30b.webp" alt="hd30b.jpg" />
+<img src="/public/uploads/2007/04/hd30b.webp" alt="Tower of stacked curved terraces with plants, the cactus building in Rotterdam" />
 
 They placed the 98 residential units on 19 floors, using the pattern of outdoor spaces to determine the overall appearance of the project.
 
-<img src="/public/uploads/2007/04/hd30c.webp" alt="hd30c.jpg" />
+<img src="/public/uploads/2007/04/hd30c.webp" alt="Architectural model of the cactus building terraces seen from above" />
 
 The slightly irregular pattern alternates these outdoor spaces to create what are in effect double-height spaces. Each unit then receives more sunlight than a typical stacked composition.
 

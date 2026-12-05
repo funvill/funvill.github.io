@@ -25,6 +25,6 @@ I made a bunch of posts on DSSCircuits and <a href="http://electronics.stackexc
 
 The <a href="https://github.com/funvill/GeogramONE">updated version of my source code</a> can be found in my <a href="https://github.com/funvill/">github account</a>. If you run the code as is from my github your GPS will send its coordinates to my web server and your device will show up on this map.
 
-<a href="/public/uploads/2013/07/geogramone.webp"><img class="alignnone size-full wp-image-3441" alt="geogramone" src="/public/uploads/2013/07/geogramone.webp" width="924" height="604" /></a>
+<a href="/public/uploads/2013/07/geogramone.webp"><img class="alignnone size-full wp-image-3441" alt="Google map of downtown Vancouver with a red GPS track from the GeoGramOne tracker and a car marker" src="/public/uploads/2013/07/geogramone.webp" width="924" height="604" /></a>
 
 &nbsp;

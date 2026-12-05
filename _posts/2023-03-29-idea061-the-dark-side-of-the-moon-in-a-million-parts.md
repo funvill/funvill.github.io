@@ -32,7 +32,7 @@ Then convert the line drawings into GCode that the XCarve can understand. Use th
 
 Similar techniques to my [CNC Zen Garden](/projects/2016-cnc-zen-garden/) project. But with procedurally generated line drawings based on the sounds from the album.
 
-<img src="/public/uploads/2023/sand1.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand2.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand3.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand4.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
+<img src="/public/uploads/2023/sand1.webp" alt="Flower-like spiral pattern drawn in sand in a framed sand table" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand2.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand3.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/><img src="/public/uploads/2023/sand4.webp" alt="sand1" style="float: right; margin: 10px; border: 1px solid black; padding: 5px"/>
 
 ## Prior art
 

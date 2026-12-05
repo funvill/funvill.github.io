@@ -9,7 +9,7 @@ tags:
   - tutorial
 excerpt: "Recipe for Thai coconut chicken soup with galangal, lemongrass, lime leaves, and chiles."
 ---
-<a href="/public/uploads/2008/02/0003_polevka_tom_kha_gai.webp" title="0003_polevka_tom_kha_gai.jpg"><img src="/public/uploads/2008/02/0003_polevka_tom_kha_gai.thumbnail.webp" alt="0003_polevka_tom_kha_gai.jpg" align="right" /></a>This is a mild but spicy chicken soup (it can also be made with shrimp, pork, beef or mushrooms), flavored with the very unique flavor of galangal ("kha" in Thai) which creates a heavenly taste when combined with hot chile peppers, coconut milk, lime leaves and lemongrass.
+<a href="/public/uploads/2008/02/0003_polevka_tom_kha_gai.webp" title="0003_polevka_tom_kha_gai.jpg"><img src="/public/uploads/2008/02/0003_polevka_tom_kha_gai.thumbnail.webp" alt="Bowl of Tom Kha Gai Thai coconut chicken soup" align="right" /></a>This is a mild but spicy chicken soup (it can also be made with shrimp, pork, beef or mushrooms), flavored with the very unique flavor of galangal ("kha" in Thai) which creates a heavenly taste when combined with hot chile peppers, coconut milk, lime leaves and lemongrass.
 
 <strong>Ingredients</strong>
 <ul>

@@ -10,7 +10,7 @@ tags:
   - journal
 excerpt: "Adobe Kuler looks a lot like ColourLovers.com, and small site owners have no real way to push back on big copycats."
 ---
-<img src="/public/uploads/2007/07/colourlovers.webp" alt="colourlovers.jpg" />
+<img src="/public/uploads/2007/07/colourlovers.webp" alt="Logo for COLOURlovers, the colour palette site" />
 
 I was reading some of the posts on the <a href="http://www.dailyblogtips.com/blog-project-three-final-list/">top three</a> contest by <a href="http://www.dailyblogtips.com/blog-project-three-final-list/">dailyblogtips.com</a>.
 One that caught my attention was  <a href="http://www.clazh.com/31-things-bloggers-should-never-ever-do/">3+1 things bloggers should never ever do

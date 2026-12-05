@@ -23,7 +23,7 @@ Use an accelerometer to control pacman on a LED Matrix
 
 ## Description
 
-<img src='\public\uploads\2023\pacman.webp' alt='pacman' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >Make a 1 pixel version of [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) on a RGB LED Matrix similar to this project [1-Pixel Pac-Man](https://www.youtube.com/watch?v=xKPRTjCqYnI) from HACKADAY. Instead of a joystick use a [accelerometer](https://en.wikipedia.org/wiki/Accelerometer) where the user controls Pac-Man by tilting the LED Matrix panel in the direction that they want Pac-Man to go.
+<img src='\public\uploads\2023\pacman.webp' alt="Pac-Man maze glowing blue on a square RGB LED matrix panel with red and white dots" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >Make a 1 pixel version of [Pac-Man](https://en.wikipedia.org/wiki/Pac-Man) on a RGB LED Matrix similar to this project [1-Pixel Pac-Man](https://www.youtube.com/watch?v=xKPRTjCqYnI) from HACKADAY. Instead of a joystick use a [accelerometer](https://en.wikipedia.org/wiki/Accelerometer) where the user controls Pac-Man by tilting the LED Matrix panel in the direction that they want Pac-Man to go.
 
 Information about [Pac-Man’s Ghost AI](https://www.youtube.com/watch?v=ataGotQ7ir8)
 
@@ -31,7 +31,7 @@ The first level should be the same as the original Pac-Man game. After that the 
 
 The same panel could be used for the [BIG LED Sand Toy – Raspberry Pi RGB LED Matrix](https://www.youtube.com/watch?v=X3Ce89f873Y) as well. Same equipment and sensors are used.
 
-Other games that would work are<img src='\public\uploads\2023\raspberry_pi_hero-loopB.gif' alt='raspberry_pi_hero-loopB' style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
+Other games that would work are<img src='\public\uploads\2023\raspberry_pi_hero-loopB.gif' alt="Hands holding a handheld game controller with an RGB LED matrix screen, like the Raspberry Pi LED sand toy" style="float: right; margin: 10px; max-width: 400px; border: 1px solid black; padding: 5px" >
 
 - **Snake**: Use the accelerometer to control the direction of a snake as it moves around the LED matrix, trying to avoid obstacles and collect food.
 - **Space Invaders**: Use the accelerometer to move a spaceship left and right as it tries to shoot down alien ships descending from the top of the LED matrix.

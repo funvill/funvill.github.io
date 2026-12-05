@@ -34,7 +34,7 @@ For this tutorial we will be using the Raspbian OS. Raspbian is an unofficial p
 <ol>
     <li>From the terminal window type
 <pre><span style="color: #008000;">ifconfig</span></pre>
-<a href="/public/uploads/2013/09/ifconfig.webp"><img alt="ifconfig" src="/public/uploads/2013/09/ifconfig-300x151.webp" width="300" height="151" /></a></li>
+<a href="/public/uploads/2013/09/ifconfig.webp"><img alt="Terminal window running ifconfig on a Raspberry Pi, with the MAC address and IP address highlighted" src="/public/uploads/2013/09/ifconfig-300x151.webp" width="300" height="151" /></a></li>
 </ol>
 </li>
     <li>Restart your Raspberry PI</li>
@@ -67,7 +67,7 @@ You can also make your own. <a href="http://www.raspberrypi.org/archives/1404">
 
 Since I am using <a href="https://bitbucket.org/">bitbucket</a> <a href="https://github.com/funvill/RaspberryPIExamples/tree/master/examples">all my source code is public</a>. I created a few learning scripts to understand how the GPIO pins work on the Raspberry PI. The first script I made was a simple <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/Blinky.py?at=master">blinking LED</a>, just like the <a href="https://gist.github.com/anonymous/4728721">arduino blinking LED script</a>. Next was to read the <a href="https://bitbucket.org/funvill/my-pi-projects/src/d0ebc27c2dd1/examples/DigitalRead.py?at=master">current state of a switch</a> and print the results to the screen.
 
-This image was tremendously helpful in figuring out what pins go where<a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.webp"><img alt="Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.webp" width="300" height="141" /></a>
+This image was tremendously helpful in figuring out what pins go where<a href="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358.webp"><img alt="Raspberry Pi GPIO pin layout diagram showing pin numbers, ground and power pins" src="/public/uploads/2013/02/Raspberry-Pi-GPIO-Layout-Revision-1-e1347664808358-300x141.webp" width="300" height="141" /></a>
 
 ```python
 # Blinkly Script
