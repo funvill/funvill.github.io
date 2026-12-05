@@ -18,6 +18,7 @@ export const CATEGORIES: Category[] = [
   { key: 'birds', name: 'Birds', icon: 'lucide:bird' },
   { key: 'mammals', name: 'Mammals', icon: 'lucide:squirrel' },
   { key: 'bugs', name: 'Bugs', icon: 'lucide:bug' },
+  { key: 'reptiles', name: 'Reptiles', icon: 'lucide:turtle' },
   { key: 'fungi', name: 'Fungi', icon: 'mushroom' },
   { key: 'plants', name: 'Plants and flowers', icon: 'lucide:flower-2' },
   { key: 'landscapes', name: 'Landscapes', icon: 'lucide:mountain' },

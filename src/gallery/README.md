@@ -41,7 +41,7 @@ Metadata to write (XMP)
 - Title (dc:title): short, plain, sentence case. Example: "Great blue heron"
 - Description (dc:description): my comment, one or two sentences.
 - Keywords (dc:subject): one or more category keywords, lower case, exactly as
-  spelled: birds, mammals, bugs, fungi, plants, landscapes, sky.
+  spelled: birds, mammals, bugs, reptiles, fungi, plants, landscapes, sky.
   Add location:hidden to keep the location off the site and out of the file,
   or location:approximate to show it only to about 1 km.
 - Location name (optional): Iptc4xmpCore:Location (place), photoshop:City,

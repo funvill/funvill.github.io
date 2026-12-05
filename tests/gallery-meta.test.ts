@@ -104,6 +104,11 @@ test('a single keyword (not a list) still counts', () => {
   assert.deepEqual(parsePhotoMeta('a.webp', meta, CATEGORIES).categories, ['birds']);
 });
 
+test('snakes and turtles go in reptiles', () => {
+  const meta = { width: 1, height: 1, xmp: xmp('<dc:subject><rdf:Bag><rdf:li>Reptiles</rdf:li><rdf:li>garter snake</rdf:li></rdf:Bag></dc:subject>') };
+  assert.deepEqual(parsePhotoMeta('garter-snake.webp', meta, CATEGORIES).categories, ['reptiles']);
+});
+
 // The repo is public, so the committed files themselves must respect the
 // privacy keywords, not just the built site.
 test('committed photos keep hidden locations out of the file and approximate ones rounded', async () => {
