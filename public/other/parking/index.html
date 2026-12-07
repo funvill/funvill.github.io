@@ -255,8 +255,23 @@ async function call(action, data) {
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ action, data: { ...(data || {}), __APPVERSION__: CONFIG.appVersion } }),
   });
+  const raw = await res.text();
+  // Debug: full detail for bookings, a one-line note for the look-up calls.
+  if (action === "START_PARKPASS") {
+    const sent = { ...data, vacode: "(hidden)", valid: "(hidden)", ptime: "(same as ptst)" };
+    console.log("[parking] " + action + " at " + new Date().toISOString() +
+      "\n  page version: " + CONFIG.appVersion +
+      "\n  request: " + JSON.stringify(sent) +
+      "\n  reply status: " + res.status +
+      "\n  reply type: " + res.headers.get("content-type") +
+      "\n  reply body: " + raw);
+  } else {
+    console.log("[parking] " + action + " -> HTTP " + res.status + ", " + raw.length + " chars");
+  }
   if (!res.ok) throw new Error("HTTP " + res.status);
-  const body = await res.json();
+  let body;
+  try { body = JSON.parse(raw); }
+  catch (e) { console.log("[parking] reply was not JSON"); throw new Error("unreadable reply"); }
   if (body && body.responseStatus === "fail") throw new Pass10xError(body.message || "Pass10x refused the request");
   return body;
 }
@@ -396,6 +411,7 @@ async function submit(warningOk) {
     let result;
     try { result = await call("START_PARKPASS", data); }
     catch (e) {
+      console.log("[parking] booking failed: " + (e instanceof Pass10xError ? "refused: " : "error: ") + e.message);
       if (!(e instanceof Pass10xError)) {
         show("warn", "⚠", "Could not confirm your pass",
           ["The connection failed, so the pass may or may not exist. Do not assume you are covered.", officialLink("Check or book on the official Pass10x site")]);
@@ -403,6 +419,7 @@ async function submit(warningOk) {
       }
       throw e;
     }
+    console.log("[parking] parsed reply is " + (Array.isArray(result) ? "array" : typeof result) + ": " + JSON.stringify(result));
     // Pass10x answers a successful booking with the new pass's id.
     if (result === null || result === undefined || result === "") {
       show("warn", "⚠", "Could not confirm your pass",
