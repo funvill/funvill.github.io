@@ -35,24 +35,19 @@ Metadata to keep (EXIF)
 - Make and Model (camera)
 - LensModel
 - FocalLength, FNumber, ExposureTime, ISO
-- GPS latitude and longitude, unless the photo is tagged location:hidden
+- GPS latitude and longitude, exactly as recorded. To keep locations off the
+  site, export every photo without its location instead.
 
 Metadata to write (XMP)
 - Title (dc:title): short, plain, sentence case. Example: "Great blue heron"
 - Description (dc:description): my comment, one or two sentences.
 - Keywords (dc:subject): one or more category keywords, lower case, exactly as
   spelled: birds, mammals, bugs, reptiles, fungi, plants, landscapes, sky.
-  Add location:hidden to keep the location off the site and out of the file,
-  or location:approximate to show it only to about 1 km.
 - Location name (optional): Iptc4xmpCore:Location (place), photoshop:City,
   photoshop:State, photoshop:Country. Shown as "Place, City, State, Country".
 - Rating (xmp:Rating, optional): kept in the file, not shown on the site.
 
 Privacy
-- For any photo tagged location:hidden, remove all GPS fields from the
-  exported file.
-- For any photo tagged location:approximate, round the GPS latitude and
-  longitude to 2 decimal places (about 1 km) in the exported file.
 - Do not include the camera serial number, owner name or maker notes.
 ```
 
@@ -85,24 +80,19 @@ The categories are listed in `CATEGORIES` in
 [`src/lib/gallery-meta.ts`](../lib/gallery-meta.ts). To add one, add it there
 and use its key as a keyword. A photo can be in several categories.
 
-## Location keywords
+## Location
 
-| Keyword | On the site | In the file |
-| --- | --- | --- |
-| (none) | Exact pin | Exact GPS |
-| `location:approximate` | A 1 km circle, "Location is approximate" | GPS must be rounded to 2 decimals |
-| `location:hidden` | No map, no place name | No GPS at all |
-
-The site hides or rounds the location on the page either way, but the file is
-public too, so the file itself must match. `npm test` checks every photo in
-`photos/` and fails if a hidden photo still has GPS or an approximate one has
-precise GPS. Use `location:hidden` for nests, dens and rare species.
+A photo with GPS in its file gets an exact pin on the map, and the file people
+download carries the same position. Owlbum does not hide or round the location
+of one photo: an export carries the location for every photo or for none. For
+a nest, a den or a rare species, export that photo separately with the location
+left out, or leave the photo out.
 
 ## Adding photos
 
 1. Export from Owlbum with the prompt above.
 2. Copy the files into `src/gallery/photos/`.
-3. Run `npm test`. It checks the size limits and the location keywords.
+3. Run `npm test`. It checks the size limits.
 4. Run `npm run dev` and open <http://localhost:4321/gallery/>. The terminal
    prints a `[gallery]` warning for any photo missing a title, comment,
    category or date, or over the size limits.
