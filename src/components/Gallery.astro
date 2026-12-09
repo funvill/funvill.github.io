@@ -53,6 +53,7 @@ const clientData = {
     slug: p.slug,
     title: p.title,
     description: p.description,
+    alt: p.alt,
     categories: p.categories,
     date: p.date,
     dateLabel: p.date ? dateLabel(p.date) : null,
@@ -81,7 +82,19 @@ const clientData = {
 
   {featured && (
     <figure class="gallery__feature" data-feature>
-      <img src={featured.full} width={featured.fullWidth} height={featured.fullHeight} alt={featured.title} />
+      <!-- With JavaScript, show this photo full screen straight away; the
+           lightbox fades in over it. Tap, or ten seconds, lets the page show
+           if the lightbox never loads. -->
+      <script is:inline>
+        (function () {
+          var html = document.documentElement;
+          html.classList.add('gallery-opening');
+          var done = function () { html.classList.remove('gallery-opening'); };
+          document.currentScript.parentNode.addEventListener('click', done);
+          setTimeout(done, 10000);
+        })();
+      </script>
+      <img src={featured.full} fetchpriority="high" width={featured.fullWidth} height={featured.fullHeight} alt={featured.alt} />
       <figcaption>
         <h2>{featured.title}</h2>
         {featured.description && <p>{featured.description}</p>}
@@ -109,6 +122,7 @@ const clientData = {
     <template data-icons>
       <Icon name="lucide:maximize-2" data-icon="expand" aria-hidden="true" />
       <Icon name="lucide:x" data-icon="close" aria-hidden="true" />
+      <Icon name="lucide:map-pin" data-icon="pin" aria-hidden="true" />
     </template>
   </div>
 
@@ -135,7 +149,7 @@ const clientData = {
       <div class="gallery__grid">
         {photos.map((p) => (
           <a class="gallery__tile" href={`/gallery/${p.slug}/`} data-slug={p.slug} id={monthStarts.get(p.slug)?.id} style={`--r: ${(p.width / p.height).toFixed(4)}`}>
-            <img src={p.thumb} width={p.width} height={p.height} alt={p.title} loading="lazy" decoding="async" />
+            <img src={p.thumb} width={p.width} height={p.height} alt={p.alt} loading="lazy" decoding="async" />
             <span class="gallery__tile-title">{p.title}</span>
           </a>
         ))}
@@ -166,6 +180,14 @@ const clientData = {
   .gallery__feature img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
   .gallery__feature figcaption h2 { font-family: var(--font-display); margin: var(--space-3, 0.75rem) 0 var(--space-1, 0.25rem); }
   .gallery__feature-meta { color: var(--text-muted); font-size: var(--fs-sm); }
+  /* A photo's own page: the photo fills the screen until the lightbox takes over.
+     Padding matches the lightbox's, so the photo doesn't jump. */
+  .gallery-opening .gallery__feature { position: fixed; inset: 0; z-index: 100000; margin: 0; display: grid; place-items: center; box-sizing: border-box; padding: 24px; background: #000; }
+  .gallery-opening .gallery__feature img { width: auto; height: auto; max-width: 100%; max-height: 100%; border-radius: 0; object-fit: contain; }
+  .gallery-opening .gallery__feature figcaption { display: none; }
+  @media (max-width: 899px) {
+    .gallery-opening .gallery__feature { padding: 12px 0 64px; }
+  }
 
   /* The toggle and the category chips share one height. Top-aligned, so the
      toggle stays put when the chips expand onto more rows. */
@@ -242,7 +264,16 @@ const clientData = {
 
   /* Lightbox info panel: right side on wide screens, bottom sheet on phones. */
   .gallery-info { position: absolute; z-index: 10; color: #e8eaf0; font-family: var(--font-sans); overflow-y: auto; box-sizing: border-box; padding: 1.25rem 1.25rem 1.5rem; background: rgba(12, 14, 20, 0.92); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; }
-  .gallery-info__title { font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin: 0 2.5rem 0.6rem 0; color: #fff; }
+  .gallery-info__head { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.6rem; }
+  .gallery-info__title { flex: 1; min-width: 0; font-family: var(--font-display); font-size: 1.35rem; line-height: 1.2; margin: 0; color: #fff; }
+  .gallery-info__more { display: none; flex: none; place-items: center; width: 36px; height: 36px; padding: 0; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 6px; background: transparent; color: #fff; cursor: pointer; }
+  .gallery-info__more svg { transition: transform var(--dur-base, 0.2s); }
+  .gallery-sheet-open .gallery-info__more svg { transform: rotate(180deg); }
+  .gallery-info__maplink { display: inline-flex; align-items: center; gap: 0.4rem; font: inherit; font-size: 0.875rem; color: #e8eaf0; background: transparent; border: 1px solid rgba(255, 255, 255, 0.25); border-radius: 6px; padding: 0.5rem 0.8rem; margin: 0 0 0.6rem; cursor: pointer; }
+  .gallery-info__maplink svg { width: 1.1em; height: 1.1em; }
+  .gallery-info__maplink:hover, .gallery-info__maplink:focus-visible { border-color: #7fb2ff; color: #fff; }
+  .gallery-swipe-hint { position: absolute; z-index: 11; left: 50%; bottom: 84px; transform: translateX(-50%); white-space: nowrap; padding: 0.5rem 1rem; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.2); background: rgba(12, 14, 20, 0.88); color: #fff; font: 0.875rem var(--font-sans); pointer-events: none; animation: gallery-hint 3.5s ease forwards; }
+  @keyframes gallery-hint { 0% { opacity: 0; } 12%, 80% { opacity: 1; } 100% { opacity: 0; } }
   .gallery-info__text { margin: 0 0 1rem; line-height: 1.55; }
   .gallery-info__facts { display: grid; grid-template-columns: auto 1fr; gap: 0.3rem 0.9rem; margin: 0 0 1rem; font-size: 0.875rem; }
   .gallery-info__facts dt { color: #9aa3b5; }
@@ -277,9 +308,19 @@ const clientData = {
     .gallery-info { top: 60px; right: 16px; bottom: 16px; width: 352px; }
     .pswp:not(.gallery-info-hidden) .pswp__button--arrow--next { right: 368px; }
   }
+  /* Phones: a one-line caption bar (CAPTION_H in gallery.ts keeps room for it)
+     that opens into a details sheet over the photo. */
   @media (max-width: 899px) {
-    .gallery-info { left: 8px; right: 8px; bottom: 8px; max-height: 33vh; }
-    .gallery-info__map { height: 140px; }
+    .gallery-info { left: 8px; right: 8px; bottom: 8px; max-height: calc(100% - 76px); padding: 0.55rem 0.55rem 0.55rem 0.9rem; }
+    .gallery-info__head { cursor: pointer; }
+    .gallery-info__more { display: grid; }
+    .pswp:not(.gallery-sheet-open) .gallery-info { overflow: hidden; }
+    .pswp:not(.gallery-sheet-open) .gallery-info__head { margin: 0; }
+    .pswp:not(.gallery-sheet-open) .gallery-info > :not(.gallery-info__head) { display: none; }
+    .pswp:not(.gallery-sheet-open) .gallery-info__title { font-size: 1.05rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .gallery-sheet-open .gallery-info { padding-bottom: 1.1rem; }
+    /* The counter means little on a phone; the caption bar carries the title. */
+    .pswp__counter { display: none; }
   }
 
   @media (max-width: 720px) {

@@ -78,6 +78,20 @@ export function readableSlug(slug: string): string {
   return words.charAt(0).toUpperCase() + words.slice(1);
 }
 
+// Screen readers handle short alt text best, and 125 characters is the usual
+// guideline. The description is the owner's own one-sentence comment, which
+// already says what the photo shows; the title is the fallback.
+export const MAX_ALT_LENGTH = 125;
+
+export function photoAlt(title: string, description: string | null): string {
+  const text = description?.replace(/\s+/g, ' ').trim() || title;
+  if (text.length <= MAX_ALT_LENGTH) return text;
+  const cut = text.slice(0, MAX_ALT_LENGTH); // leaves room: the ellipsis replaces the broken word
+  const lastSpace = cut.lastIndexOf(' ');
+  const words = lastSpace > 0 ? cut.slice(0, lastSpace) : cut.slice(0, MAX_ALT_LENGTH - 1);
+  return words.replace(/[\s,;:.\-–—]+$/, '') + '…';
+}
+
 // ---------- XMP ----------
 
 const xmlParser = new XMLParser({
@@ -209,6 +223,11 @@ function titleCaseMake(make: string): string {
   return make.charAt(0).toUpperCase() + make.slice(1).toLowerCase();
 }
 
+// Sigma adds its product line after a bar: "150-600mm F5-6.3 DG OS HSM | Contemporary 015".
+export function lensName(lens: string | null): string | null {
+  return lens?.split('|')[0].trim() || null;
+}
+
 function cameraName(make: string | null, model: string | null): string | null {
   if (!model) return make;
   if (!make) return model;
@@ -302,7 +321,7 @@ export function parsePhotoMeta(file: string, raw: RawMeta, categories: Category[
     hidden,
     locationName,
     camera: cameraName(exifText(image.Make), exifText(image.Model)),
-    lens: exifText(photo.LensModel),
+    lens: lensName(exifText(photo.LensModel)),
     settings: settingsLine(photo),
     width: raw.width,
     height: raw.height

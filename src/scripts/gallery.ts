@@ -6,6 +6,7 @@ type Photo = {
   slug: string;
   title: string;
   description: string | null;
+  alt: string;
   categories: string[];
   date: string | null;
   dateLabel: string | null;
@@ -35,7 +36,13 @@ type Layout = 'masonry' | 'rows';
 type State = { category: string; view: View; layout: Layout };
 
 const BASE = '/gallery/';
+// Wide screens remember whether the info panel is hidden. Phones always start
+// with the one-line caption bar, so their choice is never stored.
 const INFO_KEY = 'gallery-info-hidden';
+const HINT_KEY = 'gallery-swipe-hinted';
+// Height kept free for the phone caption bar (see .gallery-info in Gallery.astro).
+const CAPTION_H = 64;
+const CHEVRON = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
 // ---------- helpers ----------
 
@@ -154,8 +161,15 @@ export function initGallery(): void {
   }).observe(chipRow);
   document.fonts?.ready.then(fitChips);
 
-  // With JavaScript the lightbox shows the linked photo, so the inline copy goes.
-  root.querySelector('[data-feature]')?.remove();
+  // On a photo's own page the server-rendered photo is shown full screen at
+  // once (the inline script in Gallery.astro); it goes when the lightbox has
+  // faded in over it.
+  const feature = root.querySelector('[data-feature]');
+  function dropFeature(): void {
+    feature?.remove();
+    document.documentElement.classList.remove('gallery-opening');
+  }
+  if (!data.openSlug) dropFeature();
 
   let state = readState();
   if (state.category && !photos.some((p) => p.categories.includes(state.category))) state.category = '';
@@ -411,17 +425,20 @@ export function initGallery(): void {
     const [{ default: PhotoSwipe }] = await Promise.all([import('photoswipe'), import('photoswipe/style.css')]);
     const start = Math.max(0, list.findIndex((p) => p.slug === slug));
     const wide = () => window.innerWidth >= 900;
-    // The visitor can hide the info panel; the choice is remembered.
+    // Wide screens: a side panel the visitor can hide (remembered).
     let infoHidden = localStorage.getItem(INFO_KEY) === '1';
+    // Phones: a one-line caption bar that opens into a details sheet over the photo.
+    let sheetOpen = false;
 
     const pswp = new PhotoSwipe({
-      dataSource: list.map((p) => ({ src: p.full, width: p.fullWidth, height: p.fullHeight, alt: p.title })),
+      dataSource: list.map((p) => ({ src: p.full, width: p.fullWidth, height: p.fullHeight, alt: p.alt })),
       index: start,
-      bgOpacity: 0.96,
+      // Solid on phones, where the page behind would otherwise show through.
+      bgOpacity: wide() ? 0.96 : 1,
       showHideAnimationType: 'fade',
-      paddingFn: (viewport) => {
-        if (infoHidden) return wide() ? { top: 24, bottom: 24, left: 24, right: 24 } : { top: 12, bottom: 12, left: 0, right: 0 };
-        return wide() ? { top: 24, bottom: 24, left: 24, right: 384 } : { top: 12, bottom: Math.round(viewport.y * 0.34), left: 0, right: 0 };
+      paddingFn: () => {
+        if (!wide()) return { top: 12, bottom: CAPTION_H, left: 0, right: 0 };
+        return { top: 24, bottom: 24, left: 24, right: infoHidden ? 24 : 384 };
       }
     });
 
@@ -505,8 +522,17 @@ export function initGallery(): void {
     }
 
     function renderInfo(panel: HTMLElement, photo: Photo) {
+      // The head is the whole caption bar on phones; tapping it opens the sheet.
+      const head = el('div', 'gallery-info__head');
       const title = el('h2', 'gallery-info__title', photo.title);
-      const parts: HTMLElement[] = [title];
+      const more = el('button', 'gallery-info__more');
+      more.type = 'button';
+      more.innerHTML = CHEVRON;
+      head.append(title, more);
+      head.addEventListener('click', () => {
+        if (!wide()) setSheet(!sheetOpen);
+      });
+      const parts: HTMLElement[] = [head];
       if (photo.description) parts.push(el('p', 'gallery-info__text', photo.description));
       // The photo's categories; each one closes the lightbox and filters the grid.
       if (photo.categories.length) {
@@ -545,7 +571,18 @@ export function initGallery(): void {
       if (facts.childElementCount) parts.push(facts);
       const hasLocation = photo.lat !== null && photo.lon !== null;
       const mapBox = el('div', 'gallery-info__map');
-      if (hasLocation) {
+      const miniMapShown = hasLocation && wide();
+      if (hasLocation && !wide()) {
+        // Phones: a button instead of the mini map, which would make the sheet scroll.
+        const button = el('button', 'gallery-info__maplink');
+        button.type = 'button';
+        const pin = extraIcon('pin');
+        if (pin) button.append(pin);
+        button.append('Show on map');
+        button.addEventListener('click', () => void openMapDialog(photo));
+        parts.push(button);
+        if (photo.approximate) parts.push(el('p', 'gallery-info__note', 'Location is approximate.'));
+      } else if (hasLocation) {
         mapBox.title = 'Open a larger map';
         mapBox.addEventListener('click', () => void openMapDialog(photo));
         const expand = el('button', 'gallery-info__expand');
@@ -567,17 +604,34 @@ export function initGallery(): void {
       miniMap = undefined;
       miniLayer = undefined;
       panel.replaceChildren(...parts);
-      if (hasLocation) void showOnMiniMap(mapBox, photo);
+      applyInfoState();
+      if (miniMapShown) void showOnMiniMap(mapBox, photo);
     }
 
     function applyInfoState(button?: HTMLElement | null) {
-      pswp.element?.classList.toggle('gallery-info-hidden', infoHidden);
+      const isWide = wide();
+      pswp.element?.classList.toggle('gallery-info-hidden', isWide && infoHidden);
+      pswp.element?.classList.toggle('gallery-sheet-open', !isWide && sheetOpen);
+      const shown = isWide ? !infoHidden : sheetOpen;
       const toggle = button ?? pswp.element?.querySelector<HTMLElement>('.pswp__button--info-toggle');
-      toggle?.setAttribute('aria-pressed', String(!infoHidden));
-      toggle?.setAttribute('title', infoHidden ? 'Show info (i)' : 'Hide info (i)');
+      toggle?.setAttribute('aria-pressed', String(shown));
+      toggle?.setAttribute('title', isWide ? (infoHidden ? 'Show info (i)' : 'Hide info (i)') : sheetOpen ? 'Hide details' : 'Show details');
+      const more = infoPanel?.querySelector<HTMLElement>('.gallery-info__more');
+      more?.setAttribute('aria-expanded', String(sheetOpen));
+      more?.setAttribute('aria-label', sheetOpen ? 'Hide details' : 'Show details');
+    }
+
+    function setSheet(open: boolean) {
+      sheetOpen = open;
+      applyInfoState();
+      if (infoPanel) infoPanel.scrollTop = 0;
     }
 
     function toggleInfo() {
+      if (!wide()) {
+        setSheet(!sheetOpen);
+        return;
+      }
       infoHidden = !infoHidden;
       localStorage.setItem(INFO_KEY, infoHidden ? '1' : '0');
       applyInfoState();
@@ -664,11 +718,36 @@ export function initGallery(): void {
     };
     pswp.on('change', syncUrl);
     pswp.on('afterInit', syncUrl);
+
+    // Turning a phone or resizing a window across the breakpoint swaps the
+    // panel between side panel and caption bar.
+    let wasWide = wide();
+    const onResize = () => {
+      if (wide() === wasWide) return;
+      wasWide = wide();
+      applyInfoState();
+      if (infoPanel) renderInfo(infoPanel, list[pswp.currIndex]);
+    };
+    window.addEventListener('resize', onResize);
+
+    pswp.on('openingAnimationEnd', () => {
+      dropFeature();
+      // The arrows are hidden on touch screens, so say once that swiping works.
+      if (list.length > 1 && !wide() && matchMedia('(pointer: coarse)').matches && !localStorage.getItem(HINT_KEY)) {
+        localStorage.setItem(HINT_KEY, '1');
+        const hint = el('div', 'gallery-swipe-hint', 'Swipe for more photos');
+        hint.setAttribute('aria-hidden', 'true');
+        pswp.element?.append(hint);
+        setTimeout(() => hint.remove(), 3500);
+      }
+    });
     pswp.on('close', () => {
       history.replaceState(null, '', BASE + queryString(state));
       document.title = pageTitle;
       miniMap?.remove();
+      window.removeEventListener('resize', onResize);
     });
+    pswp.on('destroy', dropFeature);
     pswp.init();
   }
 

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import path from 'node:path';
 import sharp from 'sharp';
-import { parsePhotoMeta, CATEGORIES, slugFromFile, readableSlug, photoSizeProblems, MAX_PHOTO_BYTES, MAX_PHOTO_EDGE } from '../src/lib/gallery-meta.ts';
+import { parsePhotoMeta, CATEGORIES, slugFromFile, readableSlug, photoSizeProblems, photoAlt, lensName, MAX_ALT_LENGTH, MAX_PHOTO_BYTES, MAX_PHOTO_EDGE } from '../src/lib/gallery-meta.ts';
 
 const PHOTOS = path.resolve('src/gallery/photos');
 // Two former placeholder exports, kept as known-good samples of an
@@ -147,4 +147,27 @@ test('every committed photo is within the size limits', async () => {
     const problems = photoSizeProblems(fs.statSync(path.join(PHOTOS, file)).size, width, height);
     assert.deepEqual(problems, [], `${file} ${problems.join(' and ')}`);
   }
+});
+
+test('alt text is the description, falling back to the title', () => {
+  assert.equal(photoAlt('Barn owl', 'A barn owl stares straight at the camera.'), 'A barn owl stares straight at the camera.');
+  assert.equal(photoAlt('Barn owl', null), 'Barn owl');
+  assert.equal(photoAlt('Barn owl', '   '), 'Barn owl');
+});
+
+test('long alt text is shortened at a word break', () => {
+  const long = 'A great blue heron stands perfectly still in the shallows at low tide, waiting for a fish, while gulls wheel overhead and the light fades over the mountains.';
+  const alt = photoAlt('Heron', long);
+  assert.equal(MAX_ALT_LENGTH, 125);
+  assert.ok(alt.length <= MAX_ALT_LENGTH, `${alt.length} characters`);
+  assert.ok(alt.endsWith('…'));
+  assert.ok(long.startsWith(alt.slice(0, -1)), 'keeps the start of the description');
+  assert.match(alt, /\w…$/, 'cuts at a word, with no trailing space or comma');
+  assert.ok(!/\s\S*…$/.test(alt) || long.includes(alt.slice(0, -1) + ' '), 'ends on a whole word');
+});
+
+test('lens names drop the product line after a bar', () => {
+  assert.equal(lensName('150-600mm F5-6.3 DG OS HSM | Contemporary 015'), '150-600mm F5-6.3 DG OS HSM');
+  assert.equal(lensName('FE 50mm F2.8 Macro'), 'FE 50mm F2.8 Macro');
+  assert.equal(lensName(null), null);
 });

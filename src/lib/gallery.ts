@@ -11,7 +11,7 @@ import path from 'node:path';
 import sharp from 'sharp';
 import { getImage } from 'astro:assets';
 import type { ImageMetadata } from 'astro';
-import { CATEGORIES, DEFAULT_CATEGORY_ICON, parsePhotoMeta, photoSizeProblems, type Category, type PhotoRecord } from './gallery-meta';
+import { CATEGORIES, DEFAULT_CATEGORY_ICON, parsePhotoMeta, photoAlt, photoSizeProblems, type Category, type PhotoRecord } from './gallery-meta';
 
 export { CATEGORIES, DEFAULT_CATEGORY_ICON };
 export type { Category };
@@ -22,6 +22,7 @@ export type GalleryPhoto = PhotoRecord & {
   fullWidth: number;
   fullHeight: number;
   month: string | null; // 'YYYY-MM'
+  alt: string; // the description, shortened (photoAlt)
 };
 
 const modules = import.meta.glob<{ default: ImageMetadata }>('/src/gallery/photos/*.webp', { eager: true });
@@ -56,7 +57,8 @@ async function buildPhoto(key: string, image: ImageMetadata): Promise<GalleryPho
     full: image.src,
     fullWidth: image.width,
     fullHeight: image.height,
-    month: record.date ? record.date.slice(0, 7) : null
+    month: record.date ? record.date.slice(0, 7) : null,
+    alt: photoAlt(record.title, record.description)
   };
 }
 
