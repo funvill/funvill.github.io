@@ -15,7 +15,7 @@ header:
 ---
 [Project page](/projects/2026-petal-wall/) - [Editor](https://blog.abluestar.com/3d-wall-art/) - [GitHub repo](https://github.com/funvill/3d-wall-art) - [Issue #1](https://github.com/funvill/3d-wall-art/issues/1)
 
-I printed every part of a full wall, put it together and plugged in the LEDs. It works, it lights up, and it looks like a succulent. It also showed me seven things to change.
+I printed every part of a full wall, put it together and plugged in the LEDs. It works. It also showed me seven things to change.
 
 ![The first printed wall on my desk: 19 white agave-leaf petals on black hex bases, lit from underneath in green, blue, pink and red](/uploads/2026/petal-wall-first-print-lit.webp)
 
@@ -28,13 +28,13 @@ The design came from version **1.0.8** of the editor, on December 14, 2026. **[O
 - Numbers on bases turned off, so all 19 bases are the same part.
 - Everything else at its default. Bases in black, petals in white.
 
-That's about 26 cm across and roughly 880 g of plastic. I used small zip ties to join the bases instead of the 42 M3 bolts and nuts the order sheet asks for.
+That's about 27 × 23 cm, with the petals standing up to about 8 cm off the bases, and roughly 880 g of plastic. I used small zip ties to join the bases instead of the 42 M3 bolts and nuts the order sheet asks for.
 
 ## What went right
 
-The LED mount. Each base holds one 12 mm square LED pixel from behind, and its tabs clip through a 12.2 mm hole. They snap in really nicely. That size came from the LED gauge in the test pack, so the test pack paid for itself.
+The LED mount. Each base holds one 12 mm square LED pixel from behind, and its tabs clip through a 12.2 mm hole. They snap in really nicely. That hole size came from the LED gauge in the test pack.
 
-The rest of it went together too. The editor found no clashes, every part printed, and with the lights on the glow comes out from under each petal the way I hoped.
+The rest of it went together too. The editor found no clashes, and every part printed.
 
 ![The front of the bases before the petals go on: an LED dome in the middle of each hex and the pin holes around it, with one white filament pin poking through near the middle](/uploads/2026/petal-wall-first-print-bases-front.webp)
 
@@ -46,19 +46,19 @@ Nineteen separate bases means nineteen prints to clean up and a lot of joints. T
 
 ![The back of the bases joined with small white zip ties at the joints, before the LEDs went in](/uploads/2026/petal-wall-first-print-zip-ties.webp)
 
-What I'm planning to try: drop the printed plate from the bases and use one flat cut sheet as the back, with an LED hole and pin holes for every base. The bases become hex rings glued or clipped to it. No warping, no joints, no bolts. Printing the bases in clusters is the fallback.
+The options I'm weighing: print the bases in clusters, such as a centre base and its six neighbours as one piece, or drop the printed plate and use one flat cut sheet as the back, with an LED hole and pin holes for every base, so the bases become hex rings glued or clipped to it. The cut sheet would also get rid of the joints and the bolts.
 
 ### Pins fall through
 
 Since 1.0.7 each petal sits on three pins cut from 1.75 mm filament. The holes in the bases go right through, on purpose, so a pin cut too long just pokes out the back. The trouble is a loose pin drops straight through, and then you can't tell if the petal is really pinned. You can see one poking out of the front of the bases in the picture above. The order sheet does say to glue the pins into the petals first, but it's easy to miss.
 
-What I'm planning to try: put the pins in the base instead, standing up out of holes with a floor. You can see all three before the petal goes on. A single printed layer across the bottom of each hole is the smaller change.
+The options I'm weighing: give the base holes a floor, or a single printed layer across the bottom that a pin cut too long can still push through, or put the pins in the base instead, standing up so you can see all three before the petal goes on.
 
 ### The IDs are hidden
 
 Every petal has its number cut under its foot. Once it's on its base you can't see it, so finding out which petal is which means pulling them off again.
 
-What I'm planning to try: use the full-size petal map as a sorting mat. Put each petal on its spot on the paper as it comes off the printer, then move them to the wall in that layout. With petal types (below), any petal of a type fits any spot with its letter, so there's much less to keep track of.
+The options I'm weighing: put the ID on a side of the foot where it shows, or use the full-size petal map as a sorting mat, placing each petal on its spot on the paper as it comes off the printer. With petal types (below), any petal of a type fits any spot with its letter, so there's much less to keep track of.
 
 ### Tips that don't match
 
@@ -70,7 +70,7 @@ The base barely fits the LED. With 16 mm deep bases there's nowhere to put the s
 
 ![The back of the finished wall: the LED string looping from base to base, with the spare cable between pixels piled across the bases](/uploads/2026/petal-wall-first-print-led-wiring.webp)
 
-What I'm planning to try: keep the spare cable behind the panel instead of inside the bases. The French cleat already holds the wall 10 to 12 mm off the wall for wiring, so a few clips on the back of the bases could hold the loops. Deeper bases (20 to 24 mm) are the other option, and an LED string with the right spacing would remove the spare cable completely.
+The options I'm weighing: deeper bases (20 to 24 mm), which the editor can already do, or keeping the spare cable behind the panel. The French cleat holds the panel 10 to 12 mm off the wall for wiring, so a few clips on the back of the bases could hold the loops. An LED string with the right spacing would remove the spare cable completely.
 
 ### Every petal printed on its own
 
@@ -82,6 +82,4 @@ The trade-off is that six identical petals in a ring look more regular than the 
 
 ## Next
 
-The base is the next big change: how the bases join, how they hold the pins, and where the cable goes are all the same part. Once that's decided I'll print a second wall with petal types and see how much faster it is.
-
-All seven notes, with the research and every option, are in [issue #1](https://github.com/funvill/3d-wall-art/issues/1).
+Nothing is decided for the first five yet. How the bases join, how they hold the pins and where the cable goes all land on the same part, the base, so they'll probably be settled together. All seven notes, with the research and every option, are in [issue #1](https://github.com/funvill/3d-wall-art/issues/1).

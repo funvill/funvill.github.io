@@ -38,7 +38,6 @@ As of **December 19, 2026**:
 - **Editor:** version 1.0.9 is live.
 - **First full print:** a two-ring wall of 19 bases and 19 petals, made with version 1.0.8. It's put together and the LEDs work. The write-up is in [the first print post](/petal-wall-first-print/).
 - **Known issues:** seven notes from that print, with options to fix each one, in [issue #1](https://github.com/funvill/3d-wall-art/issues/1). Petal types, the fix for the last one, went into 1.0.9. The others are still open.
-- **Next:** decide how the bases join and hold their pins, then print a second wall.
 
 ## What I was trying to make
 
@@ -84,7 +83,15 @@ One zip has everything: each petal and base on its own, the same parts laid out 
 6. **Press the petals in,** in the order on the sheet, using the petal map to see which goes where and which way it grows.
 7. **Hang it** on the French cleat. The cleat holds the panel 10 to 12 mm off the wall, which leaves room for the wiring.
 
-The two-ring wall is about 26 cm across and used roughly 880 g of plastic.
+Printing on plates saves a lot of time, because a petal printed alone spends up to half its time waiting for thin layers to cool. PrusaSlicer's estimates for the default seven-base design, on a Prusa MK3.5 with generic PLA and the 0.20 mm SPEED profile:
+
+| Print | Time |
+| --- | --- |
+| 7 petals, one at a time | 9 h 7 min |
+| 7 petals on a plate | 5 h 15 min |
+| 7 bases on a plate | 3 h 53 min |
+
+The two-ring wall is about 27 × 23 cm, with the petals standing up to about 8 cm off the bases, and used roughly 880 g of plastic.
 
 ![The back of the first wall: the LED string looping from base to base, one square LED pixel in every base](/uploads/2026/petal-wall-first-print-led-wiring.webp)
 
