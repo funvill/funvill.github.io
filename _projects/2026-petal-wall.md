@@ -25,35 +25,11 @@ toc: false
 
 Petal Wall is a wall sculpture that looks like a succulent seen from the front. Each petal grows out of its own hex-shaped foot, the feet sit on hex bases, and the bases join into one panel that hangs on the wall. Under every petal there's an addressable LED pixel, so the whole flower lights from inside.
 
-You design it in an editor that runs in the browser. Pick a shape, the size and how the petals lean, and it builds every part and exports them as STL files ready to slice. There's nothing to install and no server.
+I designed it in an editor I made to generate the 3D models for my 3D printer. It runs in the browser: pick a shape, the size and how the petals lean, and it builds every part and exports them as STL files ready to slice. There's nothing to install and no server.
 
 **[Open the editor](https://blog.abluestar.com/3d-wall-art/)**
 
-This page always has the current state of the project. The progress reports are blog posts, listed under Updates near the end. Everything is open source on GitHub at [funvill/3d-wall-art](https://github.com/funvill/3d-wall-art).
-
-## Status
-
-As of **December 19, 2026**:
-
-- **Editor:** version 1.0.9 is live.
-- **First full print:** a two-ring wall of 19 bases and 19 petals, made with version 1.0.8. It's put together and the LEDs work. The write-up is in [the first print post](/petal-wall-first-print/).
-- **Known issues:** seven notes from that print, with options to fix each one, in [issue #1](https://github.com/funvill/3d-wall-art/issues/1). Petal types, the fix for the last one, went into 1.0.9. The others are still open.
-
-## What I was trying to make
-
-I wanted a parametric wall sculpture I could 3D print, with an RGB LED built into every piece, so the whole thing can be driven as one addressable display. Three rules came out of that:
-
-- The back has to be registered. Every piece slots into one place, in one direction, so a 100-piece wall goes together without guessing.
-- The top pieces are unique to their spot. If the petals spiral out from the middle, each petal around the outside is shaped for exactly where it sits.
-- The LED should be hidden. You see the glow, not the dot.
-
-## Prior art
-
-The look comes straight from [Herschel Shapiro](https://herschelshapiro.com/). His [Succulent III](https://herschelshapiro.com/succulent-iii/) is hundreds of pointed, hand-carved pine petals in a spiral, small and steep in the centre and long and flat at the rim. That's the shape I'm aiming for. His [Succulent](https://herschelshapiro.com/succulent/) is the same idea in 104 3D-printed pieces. [Light Flower](https://herschelshapiro.com/light-flower/) adds LEDs: 780 printed petals over an LED string. In [his video about building it](https://www.youtube.com/watch?v=UTK6_9AQjgE) he tried printing thin shells over the LEDs, got faint, uneven colour, and moved the LEDs between the petals instead. Some still show as points of light. Hiding the LED under its own petal is the part I'm trying to add.
-
-[parete.studio](https://parete.studio/) is the other half. It's a slider-based tool in the browser that designs printed wall art on a hex or radial grid, checks that neighbouring pieces don't touch, and prints a numbered paper map so every piece goes in its own pocket. It has no lights, and it's closed and tied to one printer brand, so I built my own.
-
-For driving the LEDs later, [Lotus](https://github.com/denverquane/lotus) has the layout and pattern code I'd like to reuse.
+The project is open source and available on GitHub at [funvill/3d-wall-art](https://github.com/funvill/3d-wall-art). The progress reports are blog posts, listed under Updates near the end.
 
 ## The editor
 
@@ -120,3 +96,11 @@ Progress reports, newest first:
 The editor is plain JavaScript modules with no build step: [three.js](https://threejs.org/) for the 3D view, [manifold-3d](https://github.com/elalish/manifold) compiled to WebAssembly for the solid geometry, and [lil-gui](https://lil-gui.georgealways.com/) for the settings. The heavy work runs in web workers, so the page stays responsive while it builds. It was designed and written with Claude, starting from a research conversation and a written spec, with a test suite that checks every part for clashes and printability. Every change raises the version number, and the version is in every link and file it makes.
 
 Source: [github.com/funvill/3d-wall-art](https://github.com/funvill/3d-wall-art)
+
+## Prior art
+
+The look comes straight from [Herschel Shapiro](https://herschelshapiro.com/). His [Succulent III](https://herschelshapiro.com/succulent-iii/) is hundreds of pointed, hand-carved pine petals in a spiral, small and steep in the centre and long and flat at the rim. That's the shape I'm aiming for. His [Succulent](https://herschelshapiro.com/succulent/) is the same idea in 104 3D-printed pieces. [Light Flower](https://herschelshapiro.com/light-flower/) adds LEDs: 780 printed petals over an LED string. In [his video about building it](https://www.youtube.com/watch?v=UTK6_9AQjgE) he tried printing thin shells over the LEDs, got faint, uneven colour, and moved the LEDs between the petals instead. Some still show as points of light. Hiding the LED under its own petal is the part I'm trying to add.
+
+[parete.studio](https://parete.studio/) is the other half. It's a slider-based tool in the browser that designs printed wall art on a hex or radial grid, checks that neighbouring pieces don't touch, and prints a numbered paper map so every piece goes in its own pocket. It has no lights, and it's closed and tied to one printer brand, so I built my own.
+
+For driving the LEDs later, [Lotus](https://github.com/denverquane/lotus) has the layout and pattern code I'd like to reuse.
