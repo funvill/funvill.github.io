@@ -1,0 +1,151 @@
+---
+import MainLayout from '../layouts/MainLayout.astro';
+import PostListItem from '../components/PostListItem.astro';
+import { getEntriesByTag } from '../lib/content';
+
+// Every post tagged print-log, newest first. The numbers come from the
+// "What I printed" list in each post, which uses fixed labels:
+//   - Filament used: 370 g
+//   - Print time: 12 h 30 min
+const posts = getEntriesByTag('print-log');
+
+function field(raw: string, label: string) {
+  const match = raw.match(new RegExp(`^\\s*[-*]\\s*\\**${label}\\**\\s*:\\**\\s*(.+)$`, 'mi'));
+  const value = match?.[1]?.trim();
+  return value && !/^TODO/i.test(value) ? value : undefined;
+}
+
+function grams(value?: string) {
+  if (!value) return 0;
+  const kg = value.match(/([\d.]+)\s*kg\b/i);
+  if (kg) return Number(kg[1]) * 1000;
+  const g = value.match(/([\d.]+)\s*g\b/i);
+  return g ? Number(g[1]) : 0;
+}
+
+function minutes(value?: string) {
+  if (!value) return 0;
+  const h = value.match(/([\d.]+)\s*h/i);
+  const m = value.match(/(\d+)\s*m/i);
+  return (h ? Number(h[1]) * 60 : 0) + (m ? Number(m[1]) : 0);
+}
+
+const prints = posts.map((post) => {
+  const raw = post.rawContent ?? '';
+  const filamentUsed = field(raw, 'Filament used');
+  const printTime = field(raw, 'Print time');
+  return {
+    post,
+    printer: field(raw, 'Printer'),
+    filament: field(raw, 'Filament'),
+    filamentUsed,
+    printTime,
+    grams: grams(filamentUsed),
+    minutes: minutes(printTime)
+  };
+});
+
+const totalGrams = prints.reduce((sum, p) => sum + p.grams, 0);
+const totalMinutes = prints.reduce((sum, p) => sum + p.minutes, 0);
+const totalHours = Math.floor(totalMinutes / 60);
+const restMinutes = Math.round(totalMinutes % 60);
+const filamentLabel = totalGrams >= 1000 ? `${(totalGrams / 1000).toFixed(2)} kg` : `${Math.round(totalGrams)} g`;
+const timeLabel = restMinutes ? `${totalHours} h ${restMinutes} min` : `${totalHours} h`;
+
+const WPM = 220;
+const readMinutes = (raw?: string) => Math.max(1, Math.round((raw ?? '').split(/\s+/).filter(Boolean).length / WPM));
+---
+<MainLayout title="Print log" description="Every 3D print I have written up: the model files, filament used, print time, time-lapse and what I thought of the result.">
+  <section class="page-hero bs-starfield" aria-label="Page intro">
+    <div class="page-hero__inner">
+      <div class="bs-label page-hero__kicker">
+        <svg class="bs-twinkle" viewBox="0 0 100 100" width="18" height="18" aria-hidden="true">
+          <polygon points="50,2 61,38 98,38 68,60 79,96 50,73 21,96 32,60 2,38 39,38" fill="var(--gold-400)" />
+        </svg>
+        3D printing
+      </div>
+      <div class="page-hero__row">
+        <h1>Print log</h1>
+        <span class="page-hero__count">{prints.length} {prints.length === 1 ? 'print' : 'prints'}</span>
+      </div>
+      <p class="page-hero__desc">Each print gets a post with the model files, the time-lapse, what it used and what I'd change.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <dl class="print-totals">
+      <div class="print-totals__item"><dt>Prints</dt><dd>{prints.length}</dd></div>
+      <div class="print-totals__item"><dt>Filament used</dt><dd>{filamentLabel}</dd></div>
+      <div class="print-totals__item"><dt>Print time</dt><dd>{timeLabel}</dd></div>
+    </dl>
+    <p class="print-totals__note">Totals count only the prints whose post gives a number. Some are slicer estimates.</p>
+  </section>
+
+  <section class="section" style="display:flex;flex-direction:column;gap:var(--space-5)">
+    {prints.map(({ post, printer, filament, filamentUsed, printTime }) => (
+      <div class="print-entry">
+        <PostListItem variant="full" href={post.permalink} title={post.title} date={post.date} excerpt={post.excerpt} categories={post.categories} tags={post.tags} image={post.header?.teaser} readMinutes={readMinutes(post.rawContent)} />
+        {(printer || filament || filamentUsed || printTime) && (
+          <ul class="print-entry__stats">
+            {printer && <li><span>Printer</span> {printer}</li>}
+            {filament && <li><span>Filament</span> {filament}</li>}
+            {filamentUsed && <li><span>Used</span> {filamentUsed}</li>}
+            {printTime && <li><span>Time</span> {printTime}</li>}
+          </ul>
+        )}
+      </div>
+    ))}
+    {prints.length === 0 && <p>No prints written up yet.</p>}
+  </section>
+</MainLayout>
+
+<style>
+  .print-totals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: var(--space-5);
+    margin: 0;
+  }
+  .print-totals__item {
+    background: var(--gray-0);
+    border: var(--bw-1) solid var(--ink);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--cel-2);
+    padding: var(--space-5);
+  }
+  .print-totals dt {
+    font-family: var(--font-mono);
+    font-size: var(--fs-xs);
+    text-transform: uppercase;
+    letter-spacing: var(--ls-mono);
+    color: var(--text-faint);
+  }
+  .print-totals dd {
+    margin: 6px 0 0;
+    font-family: var(--font-display);
+    font-weight: var(--fw-semibold);
+    font-size: var(--fs-xl);
+    color: var(--text-strong);
+  }
+  .print-totals__note {
+    margin: var(--space-5) 0 0;
+    color: var(--text-muted);
+    font-size: var(--fs-sm);
+  }
+  .print-entry__stats {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 8px 0 0;
+    padding: 0 var(--space-5);
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .print-entry__stats span {
+    text-transform: uppercase;
+    letter-spacing: var(--ls-mono);
+    color: var(--text-faint);
+  }
+</style>
