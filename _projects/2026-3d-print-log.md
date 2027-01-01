@@ -36,6 +36,7 @@ The model files are on GitHub at [funvill/3d-printer-model-log](https://github.c
 
 Newest first.
 
+- 2027-01-01: [Glowing morel mushrooms](/glowing-morel-mushrooms/)
 - 2027-01-01: [Corner oyster mushroom shelf](/corner-oyster-mushroom-shelf/)
 - 2026-12-31: [Small oyster mushroom shelf - the second version](/small-oyster-mushroom-shelf/)
 - 2026-12-30: [Mushroom shelf - the first print](/mushroom-shelf-first-print/)
