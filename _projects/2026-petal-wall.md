@@ -27,9 +27,27 @@ Petal Wall is a wall sculpture that looks like a succulent seen from the front. 
 
 I designed it in an editor I made to generate the 3D models for my 3D printer. It runs in the browser: pick a shape, the size and how the petals lean, and it builds every part and exports them as STL files ready to slice. There's nothing to install and no server.
 
-**[Open the editor](https://blog.abluestar.com/3d-wall-art/)**
+**[Open the editor](https://blog.abluestar.com/petal-wall/)**
 
-The project is open source and available on GitHub at [funvill/3d-wall-art](https://github.com/funvill/3d-wall-art). The progress reports are blog posts, listed under Updates near the end.
+The project is open source. The models, the editor and the firmware are on GitHub in [funvill/3d-printer-model-log](https://github.com/funvill/3d-printer-model-log).
+
+## Three versions
+
+It turned into three different walls, all on the same LED bases. Each one has its own print log post.
+
+**[Petal Wall](/petal-wall-first-print/)**, December 2026. White agave leaves that lean over the LEDs. It works, but the petals don't let out enough light.
+
+![The first wall lit from underneath in green, blue, pink and red](/uploads/2026/petal-wall-first-print-lit.webp)
+
+**[Tentacle wall](/tentacle-wall/)**, December 2026. Hollow tentacles in semi-transparent PLA. They glow and shimmer, but they look like cheap plastic.
+
+![The tentacle wall from above, red in the middle and blue at the edges](/uploads/2026/tentacle-wall-lit.webp)
+
+**[Under the sea wall](/under-the-sea-wall/)**, December 2026. Thirty-four different corals, shells and gemstones. Interesting one at a time, but together they blur into one glow.
+
+![The under the sea wall lit in red, pink and blue](/uploads/2026/under-the-sea-wall-lit.webp)
+
+I don't think I'll continue with the last two. The bases, the LED mount and the firmware are still good, and I've already reused the bases for some [glowing morel mushrooms](/glowing-morel-mushrooms/).
 
 ## The editor
 
@@ -67,13 +85,13 @@ Printing on plates saves a lot of time, because a petal printed alone spends up 
 | 7 petals on a plate | 5 h 15 min |
 | 7 bases on a plate | 3 h 53 min |
 
-The two-ring wall is about 27 × 23 cm, with the petals standing up to about 8 cm off the bases, and used roughly 880 g of plastic.
+The two-ring wall is about 27 × 23 cm, with the petals standing up to about 8 cm off the bases. The petals and bases come to about 523 g of PLA, estimated by slicing the files again.
 
 ![The back of the first wall: the LED string looping from base to base, one square LED pixel in every base](/uploads/2026/petal-wall-first-print-led-wiring.webp)
 
 ## Known issues
 
-From the first full print, all in [issue #1](https://github.com/funvill/3d-wall-art/issues/1), with research and options for each:
+From the first full print. The [full notes](https://github.com/funvill/3d-printer-model-log/blob/main/2026-12-19-petal-wall/print-feedback.md) have the research and options for each:
 
 1. Nineteen small bases is a lot of printing and joining. A few larger pieces may be better.
 2. The filament pins can fall through the open holes in the bases, so you can't tell if a petal is really pinned.
@@ -83,19 +101,23 @@ From the first full print, all in [issue #1](https://github.com/funvill/3d-wall-
 6. The LED mount works well. Not an issue, just a keeper.
 7. Printing every petal individually was unnecessary. Fixed in 1.0.9 with petal types.
 
-There's also [a follow-up comment](https://github.com/funvill/3d-wall-art/issues/1#issuecomment-7872206835) with other ways to fix these.
-
 ## Updates
 
 Progress reports, newest first:
 
+- [December 24, 2026: the under the sea wall](/under-the-sea-wall/)
+- [December 20, 2026: the tentacle wall](/tentacle-wall/)
 - [December 19, 2026: the first full print](/petal-wall-first-print/)
+
+They're also in the [print log](/print-log/) with everything else I've printed.
 
 ## How it was made
 
 The editor is plain JavaScript modules with no build step: [three.js](https://threejs.org/) for the 3D view, [manifold-3d](https://github.com/elalish/manifold) compiled to WebAssembly for the solid geometry, and [lil-gui](https://lil-gui.georgealways.com/) for the settings. The heavy work runs in web workers, so the page stays responsive while it builds. It was designed and written with Claude, starting from a research conversation and a written spec, with a test suite that checks every part for clashes and printability. Every change raises the version number, and the version is in every link and file it makes.
 
-Source: [github.com/funvill/3d-wall-art](https://github.com/funvill/3d-wall-art)
+The sea objects were designed in Claude's 3D Builds tool instead. The lights run on an ESP32 with FastLED.
+
+Source: [the editor](https://github.com/funvill/3d-printer-model-log/tree/main/2026-12-19-petal-wall/editor), [the firmware](https://github.com/funvill/3d-printer-model-log/tree/main/core/led-firmware) and [the spec for the hex base](https://github.com/funvill/3d-printer-model-log/tree/main/core/hexagon-base), which has every dimension if you want to make something that fits it.
 
 ## Prior art
 
@@ -103,4 +125,4 @@ The look comes straight from [Herschel Shapiro](https://herschelshapiro.com/). H
 
 [parete.studio](https://parete.studio/) is the other half. It's a slider-based tool in the browser that designs printed wall art on a hex or radial grid, checks that neighbouring pieces don't touch, and prints a numbered paper map so every piece goes in its own pocket. It has no lights, and it's closed and tied to one printer brand, so I built my own.
 
-For driving the LEDs later, [Lotus](https://github.com/denverquane/lotus) has the layout and pattern code I'd like to reuse.
+[Lotus](https://github.com/denverquane/lotus) is another LED flower, with its own layout and pattern code.

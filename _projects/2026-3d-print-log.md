@@ -40,5 +40,7 @@ Newest first.
 - 2027-01-01: [Corner oyster mushroom shelf](/corner-oyster-mushroom-shelf/)
 - 2026-12-31: [Small oyster mushroom shelf - the second version](/small-oyster-mushroom-shelf/)
 - 2026-12-30: [Mushroom shelf - the first print](/mushroom-shelf-first-print/)
+- 2026-12-24: [Under the sea wall](/under-the-sea-wall/)
 - 2026-12-23: [Desktop organizer](/desktop-organizer/)
+- 2026-12-20: [Tentacle wall](/tentacle-wall/)
 - 2026-12-19: [Petal Wall - the first full print](/petal-wall-first-print/)
