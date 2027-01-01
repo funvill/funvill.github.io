@@ -83,8 +83,7 @@ const readMinutes = (raw?: string) => Math.max(1, Math.round((raw ?? '').split(/
 
   <section class="section" style="display:flex;flex-direction:column;gap:var(--space-5)">
     {prints.map(({ post, printer, filament, filamentUsed, printTime }) => (
-      <div class="print-entry">
-        <PostListItem variant="full" href={post.permalink} title={post.title} date={post.date} excerpt={post.excerpt} categories={post.categories} tags={post.tags} image={post.header?.teaser} readMinutes={readMinutes(post.rawContent)} />
+      <PostListItem variant="full" href={post.permalink} title={post.title} date={post.date} excerpt={post.excerpt} categories={post.categories} tags={post.tags} image={post.header?.teaser} readMinutes={readMinutes(post.rawContent)}>
         {(printer || filament || filamentUsed || printTime) && (
           <ul class="print-entry__stats">
             {printer && <li><span>Printer</span> {printer}</li>}
@@ -93,7 +92,7 @@ const readMinutes = (raw?: string) => Math.max(1, Math.round((raw ?? '').split(/
             {printTime && <li><span>Time</span> {printTime}</li>}
           </ul>
         )}
-      </div>
+      </PostListItem>
     ))}
     {prints.length === 0 && <p>No prints written up yet.</p>}
   </section>
@@ -137,8 +136,8 @@ const readMinutes = (raw?: string) => Math.max(1, Math.round((raw ?? '').split(/
     display: flex;
     flex-wrap: wrap;
     gap: 6px 18px;
-    margin: 8px 0 0;
-    padding: 0 var(--space-5);
+    margin: 12px 0 0;
+    padding: 0;
     font-family: var(--font-mono);
     font-size: 12px;
     color: var(--text-muted);

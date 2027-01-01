@@ -81,6 +81,8 @@ const tagColor = (label: string) => {
       </div>
       <h2 class="bs-blog-row__title">{title}</h2>
       {excerpt && <p class="bs-blog-row__excerpt">{excerpt}</p>}
+      {/* Optional extra content from the page, e.g. the print record on /print-log/ */}
+      <slot />
       {visibleTags.length > 0 && (
         <div class="bs-blog-row__tags">
           {visibleTags.map((t) => (
